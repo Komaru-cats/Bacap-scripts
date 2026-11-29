@@ -51,7 +51,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git add .
             git commit -m "chore(release): sync from Bacap-scripts ($TAG_NAME)"
-            git push origin HEAD:main
+            git push origin HEAD:master
           else
             echo "No changes detected to commit in BACAP-Enhanced-Discoveries."
           fi
