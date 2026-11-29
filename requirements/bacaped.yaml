@@ -361,13 +361,14 @@ bacaped:building/chromatic_completion:
     Red: Poppy, Red Tulip, Rose Bush, Beetroot,
     Orange: Open Eyeblossom, Orange Tulip, Torchflower, Red Dye + Yellow Dye,
     Yellow: Dandelion, Sunflower, Wildflowers, Golden Dandelion,
-    Lime: Green Dye + White Dye,
+    Lime: Green Dye + White Dye, smelting Sea Pickle
     Cyan: Pitcher Plant, Green Dye + Blue Dye,
     Light Blue: Blue Orchid, Blue Dye + White Dye,
     Blue: Cornflower, Lapis Lazuli,
     Purple: Red Dye + Blue Dye,
     Magenta: Allium, Lilac, Purple Dye + Pink Dye, Blue Dye + Red Dye + Pink Dye, Blue Dye + Red Dye + White Dye
-    Pink: Pink Tulip, Peony, Pink Petals, Cactus Flower, Red+White
+    Pink: Pink Tulip, Peony, Pink Petals, Cactus Flower, Red + White
+    Green: smelting Cactus
 
 bacaped:building/potception:
   default: 
@@ -670,7 +671,7 @@ bacaped:end/the_void:
   default: 
 
 bacaped:farming/raising_canes:
-  default: Plant Sugarcane on Grass Block, Dirt, Coarse Dirt, Rooted Dirt, Podzol, Mycelium, Sand, Red Sand, Suspicious Sand, Moss Block, Mud
+  default: Plant Sugarcane on Grass Block, Dirt, Coarse Dirt, Rooted Dirt, Podzol, Mycelium, Sand, Red Sand, Suspicious Sand, Moss Block, Mud, Muddy Mangrove Roots
 
 bacaped:mining/batman:
   default: 
@@ -1275,7 +1276,7 @@ bacaped:weaponry/shield_of_achilles:
   default: 
 
 bacaped:enchanting/all_the_netherite_armor:
-  default: 
+  default: 'Enchant all of these Netherite items: 4 Helmets with Unbreaking 3, Mending, Respiration 3 and Aqua Affinity with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Chestplates with Unbreaking 3, Mending and Thorns 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Leggings with Unbreaking 3, Mending and Swift Sneak 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Boots with Unbreaking 3, Mending, Feather Falling 4, Soul Speed 3 and Depth Strider 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4 and 4 Boots with Unbreaking 3, Mending, Feather Falling 4, Soul Speed 3 and Frost Walker 2 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4'
 
 bacaped:farming/closed_loop_economy:
   default: 
@@ -1341,7 +1342,7 @@ bacaped:animal/i_am_a_train:
   default: 
 
 bacaped:end/void_hammer:
-  default: Hit a Mob that is below Y=-64 in the End
+  default: Hit a Mob while being below Y=-64 in the End
 
 bacaped:animal/back_to_basics:
   default: 
