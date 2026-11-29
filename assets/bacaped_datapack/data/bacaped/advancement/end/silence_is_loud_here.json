@@ -138,16 +138,17 @@
           }
         }
       }
-    },
-    "requirements": [
-      [
-        "east",
-        "west",
-        "south",
-        "north"
-      ]
-    ],
-    "rewards": {
-      "function": "bacaped_rewards:end/silence_is_loud_here"
     }
   },
+  "requirements": [
+    [
+      "east",
+      "west",
+      "south",
+      "north"
+    ]
+  ],
+  "rewards": {
+    "function": "bacaped_rewards:end/silence_is_loud_here"
+  }
+}
