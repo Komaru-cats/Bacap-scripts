@@ -59,7 +59,7 @@ jobs:
       - name: Checkout Pages repository
         uses: actions/checkout@v7
         with:
-          repository: 'Komaru-cats/Enhanced-Discoveries-Pages'
+          repository: 'Komaru-cats/Cats-Projects-Pages'
           token: ${{ secrets.ORG_TOKEN }}
           path: 'pages-repo'
 

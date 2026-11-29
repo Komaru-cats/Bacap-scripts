@@ -36,7 +36,7 @@ jobs:
           # and prune deleted files via --delete
           rsync -av --delete "assets/wb_addon_datapack/" "$TARGET/datapack/"
 
-      - name: Commit and push changes
+      - name: Commit and push datapack changes
         run: |
           cd target-repo
           git config user.name "github-actions[bot]"
@@ -49,5 +49,45 @@ jobs:
             git commit -m "chore(release): sync from Bacap-scripts ($TAG_NAME)"
             git push origin HEAD:main
           else
-            echo "No changes detected to commit."
+            echo "No changes detected to commit in WB-Addon-for-BACAP."
+          fi
+
+      - name: Checkout Pages repository
+        uses: actions/checkout@v7
+        with:
+          repository: 'Komaru-cats/Cats-Projects-Pages'
+          token: ${{ secrets.ORG_TOKEN }}
+          path: 'pages-repo'
+
+      - name: Copy documentation JSON
+        run: |
+          TAG_NAME="${{ github.event.release.tag_name || github.ref_name }}"
+          # Bash prefix removal: 'wb-v1.0.0' becomes '1.0.0'
+          VERSION="${TAG_NAME#wb-v}"
+
+          TARGET_DIR="pages-repo/public/data/wb_addon_versions"
+          mkdir -p "$TARGET_DIR"
+
+          if [ -f "wb_docs/wb_addon.json" ]; then
+            cp "wb_docs/wb_addon.json" "$TARGET_DIR/${VERSION}.json"
+            echo "Copied wb_docs/wb_addon.json -> $TARGET_DIR/${VERSION}.json"
+          else
+            echo "Error: wb_docs/wb_addon.json not found in source repository!"
+            exit 1
+          fi
+
+      - name: Commit and push documentation changes
+        run: |
+          cd pages-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          TAG_NAME="${{ github.event.release.tag_name || github.ref_name }}"
+
+          if [ -n "$(git status --porcelain)" ]; then
+            git add .
+            git commit -m "docs(wb-addon): add documentation for version $TAG_NAME"
+            git push origin HEAD:master
+          else
+            echo "No changes detected to commit in Pages repo."
           fi
