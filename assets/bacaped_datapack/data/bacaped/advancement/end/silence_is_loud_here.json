@@ -36,6 +36,13 @@
               }
             }
           }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
+          }
         }
       }
     },
@@ -59,6 +66,13 @@
                 }
               }
             }
+          }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
           }
         }
       }
@@ -84,6 +98,13 @@
               }
             }
           }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
+          }
         }
       }
     },
@@ -108,19 +129,25 @@
               }
             }
           }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
+          }
         }
       }
+    },
+    "requirements": [
+      [
+        "east",
+        "west",
+        "south",
+        "north"
+      ]
+    ],
+    "rewards": {
+      "function": "bacaped_rewards:end/silence_is_loud_here"
     }
   },
-  "requirements": [
-    [
-      "east",
-      "west",
-      "south",
-      "north"
-    ]
-  ],
-  "rewards": {
-    "function": "bacaped_rewards:end/silence_is_loud_here"
-  }
-}
