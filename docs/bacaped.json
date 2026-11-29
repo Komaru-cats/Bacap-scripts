@@ -11098,7 +11098,7 @@
     "description": "Brush 1000 Suspicious blocks",
     "frame": "challenge",
     "icon_id": "minecraft:sniffer_egg",
-    "tier": "challenge",
+    "tier": "hidden",
     "tab": "statistics",
     "mc_path": "bacaped:statistics/living_history",
     "parent": {
