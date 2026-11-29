@@ -154,7 +154,7 @@
   - Changed "You're Part of a Hive Mind Now" description to "Fill your inventory with Beehives, each with three Bees"
   - Changed "Accept Cookies" description to "Feed a Parrot a Cookie and see what happens next"
   - Changed "You're Bald" description to "Look at a Goat without both Horns by using a Spyglass"
-  - Changed "Advanced Horse Transport" description to "Swim in an Ocean with 3 or more Horses on a lead under the Dolphins Grace effect"
+  - Changed "Advanced Horse Transport" description to "Swim in an Ocean with 3 or more Horses on a lead under the Dolphin's Grace effect"
   - Changed "Unite Storm" description to "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear and a Goat in a Snow biome during snowfall (have them all within 16 blocks of you)"
   - Changed "Underwater Pirates" description to "Travel on a sunken Boat"
   - Changed "The Boatman" description to "Take a boat ride on Blue Ice"
