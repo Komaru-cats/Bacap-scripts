@@ -602,7 +602,7 @@
 - Changed "Delicious" description to "Feed a Brown Mooshroom with every Flower you can use in Suspicious Stews"
 - Changed "Eco Warrior" description to "Plant 100 Saplings of any one type"
 - Changed "High Risk" description to "Eat a Golden Carrot and Golden Apple while looking at the Piglin"
-- Changed "It's Midnight Already!?" description to "Place a Book with a undred pages on a Lectern and read it"
+- Changed "It's Midnight Already!?" description to "Place a Book with a hundred pages on a Lectern and read it"
 - Changed "Not Fireflies" description to "Have a stack of Melon Seeds"
 - Changed "Overpayment" description to "Craft Golden Carrot from Carrot and Golden Nuggets"
 - Changed "Plant Enthusiast" description to "Plant 800 Potatoes"
