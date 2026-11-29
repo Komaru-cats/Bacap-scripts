@@ -2,8 +2,13 @@ name: Sync WB Addon to Target Repo
 
 on:
   release:
-    types: [published] # Triggered when a GitHub Release is published
-  workflow_dispatch:   # Manual trigger from GitHub Actions tab
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Release tag (e.g. wb-v6.2.0)'
+        required: true
+        type: string
 
 jobs:
   sync:
@@ -42,7 +47,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          TAG_NAME="${{ github.event.release.tag_name || github.ref_name }}"
+          TAG_NAME="${{ github.event.release.tag_name || inputs.tag_name }}"
 
           if [ -n "$(git status --porcelain)" ]; then
             git add .
@@ -61,7 +66,7 @@ jobs:
 
       - name: Copy documentation JSON
         run: |
-          TAG_NAME="${{ github.event.release.tag_name || github.ref_name }}"
+          TAG_NAME="${{ github.event.release.tag_name || inputs.tag_name }}"
           # Bash prefix removal: 'wb-v1.0.0' becomes '1.0.0'
           VERSION="${TAG_NAME#wb-v}"
 
@@ -82,7 +87,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          TAG_NAME="${{ github.event.release.tag_name || github.ref_name }}"
+          TAG_NAME="${{ github.event.release.tag_name || inputs.tag_name }}"
 
           if [ -n "$(git status --porcelain)" ]; then
             git add .
