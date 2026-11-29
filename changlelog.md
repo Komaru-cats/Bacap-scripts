@@ -158,7 +158,7 @@
   - Changed "Unite Storm" description to "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear and a Goat in a Snow biome during snowfall (have them all within 16 blocks of you)"
   - Changed "Underwater Pirates" description to "Travel on a sunken Boat"
   - Changed "The Boatman" description to "Take a boat ride on Blue Ice"
-  - Changed "Stop There, You're Tall Enough" description to "Stop the growth of Kelp, Twisted Vines, Weeping Vines and Cave Vines"
+  - Changed "Stop There, You're Tall Enough" description to "Stop the growth of Kelp, Twisting Vines, Weeping Vines and Cave Vines"
   - Changed "Ready for Everything" description to "Wear a Turtle Shell, an Elytra, Golden Leggings and Leather Boots to be ready for everything"
   - Changed "Smoke Signal" description to "Place a Campfire on a Hay Bale to make its smoke rise higher into the sky"
   - Changed "Potception" description to "Put a Brown Shulker Box full of Decorated Pots inside a Decorated Pot"
