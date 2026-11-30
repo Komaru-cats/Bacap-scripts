@@ -7800,7 +7800,13 @@
       "tier": "task"
     },
     "rewards": {
-      "experience": 25
+      "experience": 25,
+      "items": [
+        {
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      ]
     }
   },
   {
@@ -9714,7 +9720,17 @@
       "tier": "goal"
     },
     "rewards": {
-      "experience": 100
+      "experience": 100,
+      "trophies": [
+        {
+          "id": "minecraft:potion",
+          "count": 1,
+          "title": "Elixir of Life",
+          "description": "Rids the drinker of aging, disease and\ninjury. Totally doesn't contain a lethal dose\nof mercury",
+          "title_color": "#381A60",
+          "unbreakable": false
+        }
+      ]
     }
   },
   {
