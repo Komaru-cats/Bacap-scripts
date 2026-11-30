@@ -1874,9 +1874,9 @@
   {
     "title": "Forbidden Flower",
     "description": "Feed a Bee a Wither Rose",
-    "frame": "goal",
+    "frame": "task",
     "icon_id": "minecraft:wither_rose",
-    "tier": "goal",
+    "tier": "task",
     "tab": "animal",
     "mc_path": "bacaped:animal/forbidden_flower",
     "parent": {
@@ -3442,7 +3442,7 @@
   },
   {
     "title": "Advanced Horse Transport",
-    "description": "Swim in an Ocean with 3 or more Horses on a lead under the Dolphins Grace effect",
+    "description": "Swim in an Ocean with 3 or more Horses on a lead under the Dolphin's Grace effect",
     "frame": "challenge",
     "icon_id": "minecraft:horse_spawn_egg",
     "tier": "challenge",
@@ -3778,7 +3778,7 @@
   },
   {
     "title": "Stop There, You're Tall Enough",
-    "description": "Stop the growth of Kelp, Twisted Vines, Weeping Vines and Cave Vines",
+    "description": "Stop the growth of Kelp, Twisting Vines, Weeping Vines and Cave Vines",
     "frame": "goal",
     "icon_id": "minecraft:twisting_vines",
     "tier": "goal",
@@ -4055,7 +4055,7 @@
       "experience": 70
     },
     "requirements": {
-      "default": "Craft all dye recipes: \nWhite: Bone Meal, Lily of the Valley \nLight Gray: Azure Bluet, Oxeye Daisy, White Tulip, Black Dye + White Dye, Gray Dye + White Dye,\nGray: Closed Eyeblossom, Black Dye + White Dye,\nBlack: Ink Sac, Wither Rose, \nBrown: Cocoa Beans, \nRed: Poppy, Red Tulip, Rose Bush, Beetroot,\nOrange: Open Eyeblossom, Orange Tulip, Torchflower, Red Dye + Yellow Dye,\nYellow: Dandelion, Sunflower, Wildflowers, Golden Dandelion,\nLime: Green Dye + White Dye,\nCyan: Pitcher Plant, Green Dye + Blue Dye,\nLight Blue: Blue Orchid, Blue Dye + White Dye,\nBlue: Cornflower, Lapis Lazuli,\nPurple: Red Dye + Blue Dye,\nMagenta: Allium, Lilac, Purple Dye + Pink Dye, Blue Dye + Red Dye + Pink Dye, Blue Dye + Red Dye + White Dye\nPink: Pink Tulip, Peony, Pink Petals, Cactus Flower, Red+White"
+      "default": "Craft all dye recipes: \nWhite: Bone Meal, Lily of the Valley \nLight Gray: Azure Bluet, Oxeye Daisy, White Tulip, Black Dye + White Dye, Gray Dye + White Dye,\nGray: Closed Eyeblossom, Black Dye + White Dye,\nBlack: Ink Sac, Wither Rose, \nBrown: Cocoa Beans, \nRed: Poppy, Red Tulip, Rose Bush, Beetroot,\nOrange: Open Eyeblossom, Orange Tulip, Torchflower, Red Dye + Yellow Dye,\nYellow: Dandelion, Sunflower, Wildflowers, Golden Dandelion,\nLime: Green Dye + White Dye, smelting Sea Pickle\nCyan: Pitcher Plant, Green Dye + Blue Dye,\nLight Blue: Blue Orchid, Blue Dye + White Dye,\nBlue: Cornflower, Lapis Lazuli,\nPurple: Red Dye + Blue Dye,\nMagenta: Allium, Lilac, Purple Dye + Pink Dye, Blue Dye + Red Dye + Pink Dye, Blue Dye + Red Dye + White Dye\nPink: Pink Tulip, Peony, Pink Petals, Cactus Flower, Red + White\nGreen: smelting Cactus"
     }
   },
   {
@@ -4677,7 +4677,7 @@
       ]
     },
     "requirements": {
-      "default": "Have all the effects of a certain level or higher at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphins Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1, Saturation 1"
+      "default": "Have all the effects of a certain level or higher at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1, Saturation 1"
     }
   },
   {
@@ -5588,6 +5588,9 @@
           "unbreakable": false
         }
       ]
+    },
+    "requirements": {
+      "default": "Enchant all of these Netherite items: 4 Helmets with Unbreaking 3, Mending, Respiration 3 and Aqua Affinity with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Chestplates with Unbreaking 3, Mending and Thorns 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Leggings with Unbreaking 3, Mending and Swift Sneak 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4; 4 Boots with Unbreaking 3, Mending, Feather Falling 4, Soul Speed 3 and Depth Strider 3 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4 and 4 Boots with Unbreaking 3, Mending, Feather Falling 4, Soul Speed 3 and Frost Walker 2 with Protection 4, Fire Protection 4, Blast Protection 4 and Projectile Protection 4"
     }
   },
   {
@@ -6661,7 +6664,7 @@
       "experience": 120
     },
     "requirements": {
-      "default": "Hit a Mob that is below Y=-64 in the End"
+      "default": "Hit a Mob while being below Y=-64 in the End"
     }
   },
   {
@@ -7038,7 +7041,7 @@
   },
   {
     "title": "It's Midnight Already!?",
-    "description": "Place a Book with a undred pages on a Lectern and read it",
+    "description": "Place a Book with a hundred pages on a Lectern and read it",
     "frame": "task",
     "icon_id": "minecraft:lectern",
     "tier": "task",
@@ -7241,7 +7244,7 @@
       ]
     },
     "requirements": {
-      "default": "Plant Sugarcane on Grass Block, Dirt, Coarse Dirt, Rooted Dirt, Podzol, Mycelium, Sand, Red Sand, Suspicious Sand, Moss Block, Mud"
+      "default": "Plant Sugarcane on Grass Block, Dirt, Coarse Dirt, Rooted Dirt, Podzol, Mycelium, Sand, Red Sand, Suspicious Sand, Moss Block, Mud, Muddy Mangrove Roots"
     }
   },
   {
@@ -9691,7 +9694,7 @@
       ]
     },
     "requirements": {
-      "default": "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphins Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1"
+      "default": "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1"
     }
   },
   {
