@@ -1562,7 +1562,7 @@
       "texture_hash": "b170299aae0f8a9b54580b612ff78b780a94d2d06b9b609e6743f62ecdf8d7aa"
     },
     "alternative_descriptions": {
-      "Hardcore": "Get hurt by a Bee over that is 350 blocks above the world"
+      "Hardcore": "Get hurt by a Bee that is over 350 blocks above the world"
     },
     "tier": "challenge",
     "tab": "animal",
@@ -7265,32 +7265,6 @@
     },
     "rewards": {
       "experience": 200
-    }
-  },
-  {
-    "title": "Bomb Has Been Defused",
-    "description": "Kill a primed Sulfur Cube before it explodes",
-    "frame": "task",
-    "icon_id": "minecraft:gunpowder",
-    "tier": "task",
-    "tab": "mining",
-    "mc_path": "bacaped:mining/bomb_has_been_defused",
-    "parent": {
-      "mc_path": "minecraft:husbandry/uh_oh",
-      "title": "Uh Oh",
-      "description": "Have a Sulfur Cube absorb a TNT block",
-      "frame": "task",
-      "icon_id": "minecraft:tnt",
-      "tier": "task"
-    },
-    "rewards": {
-      "experience": 10,
-      "items": [
-        {
-          "id": "minecraft:tnt",
-          "count": 3
-        }
-      ]
     }
   },
   {

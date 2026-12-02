@@ -1224,10 +1224,7 @@ bacaped:nether/the_infernal_cauldron:
   default: 
 
 bacaped:end/star_fisherman:
-  default: 
-
-bacaped:mining/bomb_has_been_defused:
-  default: 
+  default:
 
 bacaped:nether/big_pig_adventure:
   default: Visit Fortress, Ruined Portal, Bastion, Nether Wastes, Crimson Forest, Warped Forest, Soul Sand Valley, Basalt Deltas without dismounting from the Pig
