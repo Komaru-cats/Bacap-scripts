@@ -13,9 +13,9 @@ execute as @a[gamemode=!spectator,advancements={bacaped:end/universal_solitude=f
 execute as @a[gamemode=!spectator,advancements={bacaped:monsters/i_uh_forgot_a_composter=false}] at @s run function bacaped:mob_collections/ravager_count
 
 # Mob Universe
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={overworld=false}}] in minecraft:overworld run function bacaped:mob_universe/overworld_check
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={nether=false}}] in minecraft:the_nether run function bacaped:mob_universe/nether_check
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={end=false}}] in minecraft:the_end run function bacaped:mob_universe/end_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={overworld=false}}] at @s if dimension minecraft:overworld run function bacaped:mob_universe/overworld_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={nether=false}}] at @s if dimension minecraft:the_nether run function bacaped:mob_universe/nether_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={end=false}}] at @s if dimension minecraft:the_end run function bacaped:mob_universe/end_check
 
 # What are You Doing in My Swamp Check
 execute as @a[gamemode=!spectator,advancements={bacaped:animal/what_are_you_doing_in_my_swamp=false},predicate=bacaped:is_swamp] at @s run function bacaped:mob_collections/what_are_you_doing_in_my_swamp_check
