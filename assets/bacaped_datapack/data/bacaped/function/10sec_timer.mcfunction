@@ -35,9 +35,10 @@ execute as @a[gamemode=!spectator,advancements={bacaped:adventure/dual_reality=f
 scoreboard players set @a[gamemode=!spectator] bacaped_in_struct_summary 0
 
 # Ghast Squad
-execute as @a[predicate=bacaped:is_on_happy_ghast] run scoreboard players add @n[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 1
-execute as @a at @s run execute on vehicle if entity @s[type=minecraft:happy_ghast,scores={bacaped_ghast_passenger_count=4..}] run execute as @s on passengers run advancement grant @s only bacaped:nether/ghast_squad
-execute as @a[predicate=bacaped:is_on_happy_ghast] run scoreboard players set @n[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 0
+scoreboard players set @e[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 0
+execute as @a on vehicle if entity @s[type=minecraft:happy_ghast] run scoreboard players add @s bacaped_ghast_passenger_count 1
+execute as @e[type=minecraft:happy_ghast,scores={bacaped_ghast_passenger_count=4..}] on passengers if entity @s[type=minecraft:player] run advancement grant @s only bacaped:nether/ghast_squad
+
 
 # Mounted Menace
 execute as @a[gamemode=!spectator,advancements={bacaped:monsters/mounted_menace=false}] at @s if entity @e[predicate=bacaped:mounted_menace/is_husk_on_cold_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_witch_on_temperate_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_drowned_with_trident_on_warm_chicken,distance=..8] run advancement grant @s only bacaped:monsters/mounted_menace
