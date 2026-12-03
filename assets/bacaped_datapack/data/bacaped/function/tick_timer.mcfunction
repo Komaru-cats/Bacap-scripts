@@ -1,3 +1,6 @@
+# Air Battle
+execute as @a[gamemode=!spectator,scores={bacaped_air_battle=1..},advancements={bacaped:weaponry/air_battle=false}] at @s if predicate bacaped:reset_air_battle run scoreboard players set @s bacaped_air_battle 0
+
 # Secret Passage
 # Uses distance=..4 for reliable entity-section lookup on 4x4 paintings,
 # then delegates exact AABB overlap to secret_passage_check.
