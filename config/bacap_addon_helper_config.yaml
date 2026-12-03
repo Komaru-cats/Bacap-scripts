@@ -181,7 +181,7 @@ datapacks:
           hidden: exclude
 
       # Hidden advancements only
-      # Corresponds to this line in advancement made macro: $execute if score $(tier) bacaped_is_hidden matches 1 run scoreboard players add @s bacaped_advancements_only_hiddens 1
+      # Corresponds to this line in advancement made macro: $execute if score $(tier) bacaped_is_hidden matches 1 run scoreboard players add @s bacaped_advancements_only_hidden 1
       - id: "ed_advancements_only_hidden"
         scoreboard: "bacaped_advancements_only_hidden"
         file_path: "update_bacaped_score_only_hidden.mcfunction"
