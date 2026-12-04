@@ -37,7 +37,7 @@
               "predicate": {
                 "movement": {
                   "vertical_speed": {
-                    "min": 16700
+                    "min": 835
                   }
                 }
               }
@@ -49,7 +49,7 @@
                 "minecraft:vehicle": {
                   "minecraft:movement": {
                     "vertical_speed": {
-                      "min": 16700
+                      "min": 835
                     }
                   }
                 }
