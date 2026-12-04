@@ -41,7 +41,7 @@
           "type": {
             "tags": [
               {
-                "id": "#bacaped:is_fireworks",
+                "id": "minecraft:fireworks",
                 "expected": false
               }
             ]
