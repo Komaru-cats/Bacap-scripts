@@ -1,5 +1,5 @@
 
-function bacap_rewards:advancement_made_macro {adv_id:"blazeandcave:building/rock_collection",reward_id:"building/rock_collection",tier:"task"}
+function bacap_rewards:advancement_made_macro {adv_id:"blazeandcave:building/rock_collection",reward_id:"building/rock_collection",tier:"goal"}
 
 
 

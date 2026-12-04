@@ -442,6 +442,24 @@
 					}
 				}
 			}
+		},
+		"ice_ball": {
+			"trigger": "minecraft:player_hurt_entity",
+			"conditions": {
+				"damage": {
+					"type": {
+						"tags": [
+							{
+								"id": "#minecraft:is_projectile",
+								"expected": true
+							}
+						],
+						"direct_entity": {
+							"entity_type": "minecraft:ice_ball"
+						}
+					}
+				}
+			}
 		}
 	},
 	"requirements": [
@@ -502,6 +520,9 @@
 			"spear_jab",
 			"spear_charge",
 			"spear_charge_offhand"
+		],
+		[
+			"ice_ball"
 		]
 	]
 }

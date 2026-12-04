@@ -4,7 +4,7 @@
 			"id": "minecraft:sand"
 		},
 		"title": {"translate":"Melting"},
-		"description": {"color":"dark_purple","translate":"Bring a stray to a desert biome and then kill it"},
+		"description": {"color":"dark_purple","translate":"Bring a Stray or Frostbite to a Desert biome and then kill it"},
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
@@ -20,7 +20,10 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"entity_type": "minecraft:stray",
+						"entity_type": [
+							"minecraft:stray",
+							"minecraft:frostbite"
+						],
 						"location": {
 							"biomes": "desert",
 							"position": {

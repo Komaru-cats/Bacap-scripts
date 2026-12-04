@@ -1244,6 +1244,38 @@
 					}
 				}
 			}
+		},
+		"poplar_vote": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:biomes/poplar_vote": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"the_four_seasons": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:biomes/the_four_seasons": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

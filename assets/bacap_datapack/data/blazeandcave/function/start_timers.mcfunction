@@ -197,6 +197,9 @@ scoreboard objectives add bac_copper_golem_count dummy
 scoreboard objectives add bac_unwanted_passenger dummy
 scoreboard objectives add bac_sheep_count dummy
 scoreboard objectives add bac_scenic_route dummy
+scoreboard objectives add bac_couch_potato dummy
+scoreboard objectives add bac_pumpkin_pastures_count dummy
+scoreboard objectives add bac_four_seasons_timer dummy
 
 
 # If a setting for advancement message visibility is not found, it is set to its default (which is all on)
@@ -253,7 +256,7 @@ execute as @a run function blazeandcave:config/update_team_format
 
 # # These functions are run only if this is an Alpha or Beta Build, and give a warning to players based on the nature
 scoreboard players set alpha_build bac_settings 0
-scoreboard players set beta_build bac_settings 0
+scoreboard players set beta_build bac_settings 1
 
 execute if score alpha_build bac_settings matches 1 run schedule function blazeandcave:msg/alpha_build 3s replace
 execute if score beta_build bac_settings matches 1 run schedule function blazeandcave:msg/beta_build 3s replace

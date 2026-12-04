@@ -18830,7 +18830,7 @@
 				}
 			}
 		},
-		"pillow_fight": {
+		"balloon_battle": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player":  {
@@ -18839,7 +18839,7 @@
 					"predicate": {
 						"minecraft:type_specific/player": {
 							"advancements": {
-								"blazeandcave:nether/pillow_fight": true
+								"blazeandcave:nether/balloon_battle": true
 							}
 						}
 					}
@@ -19880,6 +19880,550 @@
 						"minecraft:type_specific/player": {
 							"advancements": {
 								"blazeandcave:end/taking_the_scenic_route": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jockey_jamboree": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:challenges/jockey_jamboree": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glaciator": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/glaciator": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"thinner_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/thinner_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"frostburn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/frostburn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"aracold": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/aracold": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"slide_on_by": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/slide_on_by": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"geothermal_spring": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/geothermal_spring": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"taking_a_break": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/taking_a_break": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"why_isnt_this_rainbow": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/why_isnt_this_rainbow": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"couch_potato": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/couch_potato": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"strawman_fallacy": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/strawman_fallacy": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"the_last_straw": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/the_last_straw": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"were_gonna_make_you_poplar": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/were_gonna_make_you_poplar": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fake_igloo": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/fake_igloo": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ice_sculptor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/ice_sculptor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deep_substrate_foliated_calcite": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/deep_substrate_foliated_calcite": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diorite_digger": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/diorite_digger": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"granite_grinder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/granite_grinder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"andesite_accumulator": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/andesite_accumulator": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"an_autumnal_equinox": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/an_autumnal_equinox": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sproing": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/sproing": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pumpkin_pastures": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/pumpkin_pastures": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mr_freeze": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:monsters/mr_freeze": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ice_ball_coming_up": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:weaponry/ice_ball_coming_up": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"what_goes_around_comes_around": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"minecraft:adventure/what_goes_around_comes_around": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pillow_fight": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:weaponry/pillow_fight": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_vote": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:biomes/poplar_vote": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"the_four_seasons": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:biomes/the_four_seasons": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"the_wolves_got_em": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/the_wolves_got_em": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"happy_camper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/happy_camper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mcflurry": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/mcflurry": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mixtape_maker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/mixtape_maker": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brain_freeze": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:potion/brain_freeze": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"freeze_ray": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:potion/freeze_ray": true
 							}
 						}
 					}

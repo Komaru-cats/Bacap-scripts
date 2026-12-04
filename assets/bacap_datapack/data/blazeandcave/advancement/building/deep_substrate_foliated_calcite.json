@@ -1,0 +1,172 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:calcite_pillar"
+		},
+		"title": {"translate":"Deep Substrate Foliated Calcite"},
+		"description": {"color":"green","translate":"Craft or collect all forms of Calcite, Polished Calcite and Polished Calcite Bricks"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:building/deepslate_conspiracy",
+	"rewards": {
+		"function": "bacap_rewards:building/deep_substrate_foliated_calcite"
+	},		
+	"criteria": {
+		"calcite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite"
+						]
+					}
+				]
+			}
+		},
+		"calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_slab"
+						]
+					}
+				]
+			}
+		},
+		"calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_stairs"
+						]
+					}
+				]
+			}
+		},
+		"calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_wall"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_slab"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_stairs"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_wall"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_bricks": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_bricks"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_slab"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_stairs"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_wall"
+						]
+					}
+				]
+			}
+		},
+		"calcite_pillar": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_pillar"
+						]
+					}
+				]
+			}
+		}
+	}
+}

@@ -4,7 +4,7 @@
 			"id": "minecraft:snow_block"
 		},
 		"title": {"translate":"Freezing"},
-		"description": {"color":"dark_purple","translate":"Bring a husk to a tundra biome and then kill it"},
+		"description": {"color":"dark_purple","translate":"Bring a Husk or Parched to a snowy biome and then kill it"},
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
@@ -20,11 +20,21 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"entity_type": "minecraft:husk",
+						"entity_type": [
+							"minecraft:husk",
+							"minecraft:parched"
+						],
 						"location": {
 							"biomes": [
 								"snowy_plains",
-								"ice_spikes"
+								"ice_spikes",
+								"frozen_river",
+								"frozen_ocean",
+								"deep_frozen_ocean",
+								"frozen_peaks",
+								"jagged_peaks",
+								"snowy_slopes",
+								"ice_caves"
 							],
 							"position": {
 								"y": {

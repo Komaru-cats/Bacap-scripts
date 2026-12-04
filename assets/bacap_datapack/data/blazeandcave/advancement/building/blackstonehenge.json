@@ -7,7 +7,7 @@
 		"description": {"color":"green","translate":"Craft or collect all forms of Blackstone, Polished Blackstone and Polished Blackstone Bricks"},
 		"announce_to_chat": true
 	},
-	"parent": "blazeandcave:building/no_chain_no_gain",
+	"parent": "blazeandcave:building/fake_fortress",
 	"rewards": {
 		"function": "bacap_rewards:building/blackstonehenge"
 	},		

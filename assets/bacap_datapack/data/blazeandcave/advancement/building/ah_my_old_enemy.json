@@ -1176,6 +1176,66 @@
 					}
 				]
 			}
+		},
+		"snow_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_stairs"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_stairs"
+						]
+					}
+				]
+			}
+		},
+		"calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_stairs"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_stairs"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_stairs"
+						]
+					}
+				]
+			}
 		}
 	}
 }

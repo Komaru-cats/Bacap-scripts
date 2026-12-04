@@ -2172,6 +2172,102 @@
 					}
 				}
 			}
+		},
+		"glaciator": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/glaciator": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"thinner_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/thinner_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"frostburn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/frostburn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"aracold": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/aracold": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"slide_on_by": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/slide_on_by": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"geothermal_spring": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:mining/geothermal_spring": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

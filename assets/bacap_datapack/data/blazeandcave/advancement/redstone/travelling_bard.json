@@ -686,6 +686,22 @@
 					}
 				}
 			}
+		},
+		"ice_caves": {
+			"trigger": "minecraft:default_block_use",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": [
+								"minecraft:note_block"
+							]
+						},
+						"biomes": "ice_caves"
+					}
+				}
+			}
 		}
 	}
 }

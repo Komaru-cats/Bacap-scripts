@@ -51,6 +51,19 @@
 					}
 				]
 			}
-		}	
+		},
+		"brittle_ice": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:brittle_ice"
+						],
+						"count": 64
+					}
+				]
+			}
+		}
 	}	
 }

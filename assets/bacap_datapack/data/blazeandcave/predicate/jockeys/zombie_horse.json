@@ -4,10 +4,7 @@
 	"predicate": {
 		"entity_type": "zombie_horse",
 		"passenger": {
-			"entity_type": [
-				"zombie",
-				"drowned"
-			]
+			"entity_type": "#blazeandcave:overworld_zombies"
 		}
 	}
 }

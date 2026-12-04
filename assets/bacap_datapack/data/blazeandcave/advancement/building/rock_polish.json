@@ -4,8 +4,9 @@
 			"id": "minecraft:polished_diorite"
 		},
 		"title": {"translate":"Rock Polish"},
-		"description": {"color":"green","translate":"Craft every type of polished block"},
-		"announce_to_chat": true
+		"description": {"color":"#75E1FF","translate":"Craft every type of polished block"},
+		"announce_to_chat": true,
+		"frame": "goal"
 	},
 	"parent": "blazeandcave:building/rock_collection",
 	"rewards": {
@@ -119,6 +120,18 @@
 					}
 				]
 			}
+		},
+		"polished_calcite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite"
+						]
+					}
+				]
+			}
 		}
-	}		
+	}
 }

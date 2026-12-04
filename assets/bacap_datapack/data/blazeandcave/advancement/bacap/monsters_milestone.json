@@ -1404,6 +1404,22 @@
 					}
 				}
 			}
+		},
+		"mr_freeze": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:monsters/mr_freeze": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

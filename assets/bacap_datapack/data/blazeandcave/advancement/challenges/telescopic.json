@@ -2300,6 +2300,32 @@
 					]
 				}
 			}
+		},
+		"frostbite": {
+			"trigger": "minecraft:using_item",
+			"conditions": {
+				"player": {
+						"type": "minecraft:entity_properties",
+						"predicate": {
+							"minecraft:type_specific/player": {
+								"looking_at": {
+									"entity_type": "minecraft:frostbite",
+									"distance": {
+										"absolute": {
+											"min": 25
+										}
+									}
+								}
+							}
+						},
+						"entity": "this"
+				},
+				"item": {
+					"items": [
+						"minecraft:spyglass"
+					]
+				}
+			}
 		}
 	}
 }

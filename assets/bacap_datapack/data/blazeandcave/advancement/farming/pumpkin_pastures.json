@@ -1,0 +1,20 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:pumpkin_seeds"
+		},
+		"title": {"translate":"Pumpkin Pastures"},
+		"description": {"color":"#75E1FF","translate":"Plant 20 Pumpkin Seeds in a Dappled Forest"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:farming/unmasked",
+	"rewards": {
+		"function": "bacap_rewards:farming/pumpkin_pastures"
+	},
+	"criteria": {
+		"pumpkin_pastures": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

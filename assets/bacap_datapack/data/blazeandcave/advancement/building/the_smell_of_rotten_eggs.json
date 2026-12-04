@@ -7,7 +7,7 @@
 		"description": {"color":"green","translate":"Craft or collect all forms of Sulfur, Polished Sulfur, and Sulfur Bricks"},
 		"announce_to_chat": true
 	},
-	"parent": "blazeandcave:building/deepslate_conspiracy",
+	"parent": "blazeandcave:building/deep_substrate_foliated_calcite",
 	"rewards": {
 		"function": "bacap_rewards:building/the_smell_of_rotten_eggs"
 	},		

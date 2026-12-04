@@ -4,10 +4,10 @@
 			"id": "minecraft:calcite"
 		},
 		"title": {"translate":"Good For Your Bones"},
-		"description": {"color":"green","translate":"Mine some Calcite encasing an Amethyst Geode"},
+		"description": {"color":"green","translate":"Mine some Calcite"},
 		"announce_to_chat": true
 	},
-	"parent": "blazeandcave:mining/gi_geode",
+	"parent": "blazeandcave:mining/heart_of_darkness",
 	"rewards": {
 		"function": "bacap_rewards:mining/good_for_your_bones"
 	},		

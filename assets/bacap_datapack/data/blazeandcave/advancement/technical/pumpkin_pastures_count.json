@@ -1,0 +1,23 @@
+{
+	"rewards": {
+		"function": "blazeandcave:advancement/count/pumpkin_pastures"
+	},
+	"criteria": {
+		"pumpkin_pastures": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": [
+								"minecraft:pumpkin_stem"
+							]
+						},
+						"biomes": "minecraft:dappled_forest"
+					}
+				}
+			}
+		}
+	}
+}

@@ -205,6 +205,12 @@
 				"loot_tables": "minecraft:chests/village/village_savanna_house"
 			}
 		},
+		"village_shepherd": {
+			"trigger": "minecraft:player_generates_container_loot",
+			"conditions": {
+				"loot_tables": "minecraft:chests/village/village_shepherd"
+			}
+		},
 		"village_snowy_house": {
 			"trigger": "minecraft:player_generates_container_loot",
 			"conditions": {

@@ -2124,6 +2124,70 @@
 					}
 				}
 			}
+		},
+		"the_wolves_got_em": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/the_wolves_got_em": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"happy_camper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/happy_camper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mcflurry": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/mcflurry": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mixtape_maker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:adventure/mixtape_maker": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

@@ -35,9 +35,11 @@ execute as @e[type=strider,tag=!zp_ridden,tag=!not_zp_ridden] at @s run function
 ## THIS CODE HAS BEEN COMMENTED OUT AS THE TAG IS NO LONGER USED. INSTEAD THE PREDICATE IS USED DIRECTLY
 #execute as @e[type=#blazeandcave:zombies,tag=!bac_baby] run tag @s[predicate=blazeandcave:is_baby] add bac_baby
 
-# The World Is Ending (counts ten withers)
-execute as @a[gamemode=!spectator] at @s store result score @s bac_ten_withers run execute if entity @e[type=wither,distance=..128]
-execute as @a[gamemode=!spectator] if score @s bac_ten_withers matches 10.. run advancement grant @s only blazeandcave:challenges/the_world_is_ending
+
+
+
+# If players achieved 'Jockey Jamboree' back when it was hidden (in BACAP 1.21.X), it will be automatically regranted in the Super Challenges tab
+execute as @a[advancements={blazeandcave:monsters/jockey_jamboree=true}] run advancement grant @s only blazeandcave:challenges/jockey_jamboree
 
 
 scoreboard players set ten_second bac_timer 0

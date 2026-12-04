@@ -7,11 +7,7 @@
 			"predicate": {
 				"entity_type": "camel_husk",
 				"passenger": {
-					"entity_type": [
-						"husk",
-						"zombie",
-						"drowned"
-					]
+					"entity_type": "#blazeandcave:overworld_zombies"
 				}
 			}
 		},

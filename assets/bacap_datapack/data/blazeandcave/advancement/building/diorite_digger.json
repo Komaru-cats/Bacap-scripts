@@ -1,0 +1,108 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:polished_diorite"
+		},
+		"title": {"translate":"Diorite Digger"},
+		"description": {"color":"#75E1FF","translate":"Craft or collect a stack of all forms of Diorite"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:building/deepslate_conspiracy",
+	"rewards": {
+		"function": "bacap_rewards:building/diorite_digger"
+	},		
+	"criteria": {
+		"diorite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:diorite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"diorite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:diorite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"diorite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:diorite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"diorite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:diorite_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_diorite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_diorite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_diorite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_diorite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_diorite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_diorite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		}
+	}
+}

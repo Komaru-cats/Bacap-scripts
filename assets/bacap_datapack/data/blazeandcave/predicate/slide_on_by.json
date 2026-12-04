@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:entity_properties",
+	"entity": "this",
+	"predicate": {
+		"entity_type": "minecraft:sulfur_cube",
+		"equipment": {
+			"body": {
+				"items": [
+					"minecraft:blue_ice"
+				]
+			}
+		},
+		"stepping_on": {
+			"block": {
+				"blocks": "minecraft:frosted_ice"
+			}
+		}
+	}
+}

@@ -7,6 +7,11 @@ tellraw @s {"text":"                                             ","color":"dark
 tellraw @s ["",{"translate":"If certain aspects of this datapack are not working properly (e.g. Advancements are granted automatically when they shouldn't), make sure you are using the correct version of the datapack for the Minecraft version you are running."}]
 tellraw @s ["",{"translate":"In addition, some advancements may break on Spigot or Paper servers."}]
 
+# Dump Debug Information
+tellraw @s {"text":"                                             ","color":"dark_gray","strikethrough":true}
+
+tellraw @s ["",{"text":"[ »» ]","color":"red","click_event":{"action":"run_command","command":"/function blazeandcave:config/help_dump_debug_info"},"hover_event":{"action":"show_text","value":["",{"translate":"Dumps debug information including BACAP version and the value of every setting.","color":"gold"}]}}," ",{"translate":"Dump Debug Information"}]
+
 # Go back
 tellraw @s {"text":"                                             ","color":"dark_gray","strikethrough":true}
 tellraw @s ["",{"text":"[ «« ]","color":"red","click_event":{"action":"run_command","command":"/function blazeandcave:config/help_menu"},"hover_event":{"action":"show_text","value":["",{"translate":"Click to go back","color":"gold"}]}}," ",{"translate":"Go back"}]

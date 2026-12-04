@@ -159,6 +159,18 @@
 					}
 				}
 			}
+		},
+		"ice_ball": {
+			"trigger": "minecraft:target_hit",
+			"conditions": {
+				"projectile": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "minecraft:ice_ball"
+					}
+				}
+			}
 		}
 	}
 }

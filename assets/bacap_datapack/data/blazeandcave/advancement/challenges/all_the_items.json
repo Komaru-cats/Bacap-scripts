@@ -4915,7 +4915,7 @@
 				"items": [
 					{
 						"items": [
-							"minecraft:pale_oak_boat"
+							"minecraft:poplar_boat"
 						]
 					}
 				]
@@ -4927,7 +4927,7 @@
 				"items": [
 					{
 						"items": [
-							"minecraft:pale_oak_chest_boat"
+							"minecraft:poplar_chest_boat"
 						]
 					}
 				]
@@ -5312,6 +5312,30 @@
 					{
 						"items": [
 							"minecraft:woodland_mansion_map"
+						]
+					}
+				]
+			}
+		},
+		"ice_ball": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:ice_ball"
+						]
+					}
+				]
+			}
+		},
+		"music_disc_flurry": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:music_disc_flurry"
 						]
 					}
 				]

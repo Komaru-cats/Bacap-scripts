@@ -8,7 +8,7 @@
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
-	"parent": "blazeandcave:mining/rock_bottom",
+	"parent": "blazeandcave:mining/spelunker",
 	"rewards": {
 		"function": "bacap_rewards:mining/bottom_to_top"
 	},		
@@ -359,6 +359,71 @@
 						"block": {
 							"blocks": [
 								"minecraft:sulfur_spike"
+							]
+						},
+						"dimension": "minecraft:overworld",
+						"position": {
+							"y": {
+								"min": 319
+							}
+						}
+					}
+				}
+			}
+		},
+		"calcite": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": [
+								"minecraft:calcite"
+							]
+						},
+						"dimension": "minecraft:overworld",
+						"position": {
+							"y": {
+								"min": 319
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": [
+								"minecraft:packed_ice",
+								"minecraft:brittle_ice",
+								"minecraft:ice"
+							]
+						},
+						"dimension": "minecraft:overworld",
+						"position": {
+							"y": {
+								"min": 319
+							}
+						}
+					}
+				}
+			}
+		},
+		"icicle": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:location_check",
+					"predicate": {
+						"block": {
+							"blocks": [
+								"minecraft:icicle"
 							]
 						},
 						"dimension": "minecraft:overworld",

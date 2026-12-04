@@ -1,0 +1,46 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:orange_poplar_leaves"
+		},
+		"title": {"translate":"An Autumnal Equinox"},
+		"description": {"color":"green","translate":"Collect all colours of Poplar Leaves"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:farming/yay_deadbush",
+	"rewards": {
+		"function": "bacap_rewards:farming/an_autumnal_equinox"
+	},		
+	"criteria": {
+		"red_poplar_leaves": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:red_poplar_leaves"
+					}
+				]
+			}
+		},
+		"orange_poplar_leaves": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:orange_poplar_leaves"
+					}
+				]
+			}
+		},
+		"yellow_poplar_leaves": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:yellow_poplar_leaves"
+					}
+				]
+			}
+		}
+	}
+}

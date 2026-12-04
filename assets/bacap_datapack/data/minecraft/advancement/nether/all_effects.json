@@ -51,7 +51,8 @@
 					"minecraft:weaving": {},
 					"minecraft:infested": {},
 					"minecraft:wind_charged": {},
-					"minecraft:breath_of_the_nautilus": {}
+					"minecraft:breath_of_the_nautilus": {},
+					"minecraft:freezing": {}
 				}
 			}
 		}

@@ -7,7 +7,7 @@
 		"description": {"color":"green","translate":"Dig through some Rooted Dirt beneath an Azalea Tree so you can find a Lush Cave"},
 		"announce_to_chat": true
 	},
-	"parent": "minecraft:story/mine_stone",
+	"parent": "blazeandcave:mining/heart_of_darkness",
 	"rewards": {
 		"function": "bacap_rewards:mining/this_dirt_is_dirtier"
 	},		

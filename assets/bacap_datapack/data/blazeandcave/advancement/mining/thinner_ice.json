@@ -1,0 +1,52 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:brittle_ice"
+		},
+		"title": {"translate":"Thinner Ice!"},
+		"description": {"color":"green","translate":"Stand on Brittle Ice that is about to break"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:mining/glaciator",
+	"rewards": {
+		"function": "bacap_rewards:mining/thinner_ice"
+	},
+	"criteria": {
+		"thinner_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:entity_properties",
+							"entity": "this",
+							"predicate": {
+								"stepping_on": {
+									"block": {
+										"blocks": "minecraft:brittle_ice",
+										"state": {
+											"age": "3"
+										}
+									}
+								}
+							}
+						},
+						{
+							"type": "minecraft:inverted",
+							"term": {
+								"type": "minecraft:entity_properties",
+								"entity": "this",
+								"predicate": {
+									"minecraft:type_specific/player": {
+										"gamemode": ["spectator"]
+									}
+								}
+							}
+						}
+					]
+				}
+			}
+		}
+	}
+}
