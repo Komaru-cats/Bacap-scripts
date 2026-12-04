@@ -36,7 +36,9 @@
               "entity": "this",
               "predicate": {
                 "minecraft:movement": {
-                  "y": { "min": 16700 }
+                  "y": {
+                    "min": 16700
+                  }
                 }
               }
             },
@@ -46,7 +48,9 @@
               "predicate": {
                 "minecraft:vehicle": {
                   "minecraft:movement": {
-                    "y": { "min": 16700 }
+                    "y": {
+                      "min": 16700
+                    }
                   }
                 }
               }
@@ -58,7 +62,9 @@
                 "minecraft:vehicle": {
                   "minecraft:vehicle": {
                     "minecraft:movement": {
-                      "y": { "min": 16700 }
+                      "y": {
+                        "min": 16700
+                      }
                     }
                   }
                 }
@@ -72,7 +78,9 @@
                   "minecraft:vehicle": {
                     "minecraft:vehicle": {
                       "minecraft:movement": {
-                        "y": { "min": 16700 }
+                        "y": {
+                          "min": 16700
+                        }
                       }
                     }
                   }
@@ -88,7 +96,9 @@
                     "minecraft:vehicle": {
                       "minecraft:vehicle": {
                         "minecraft:movement": {
-                          "y": { "min": 16700 }
+                          "y": {
+                            "min": 16700
+                          }
                         }
                       }
                     }
