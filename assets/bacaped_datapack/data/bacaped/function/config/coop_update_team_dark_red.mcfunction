@@ -122,7 +122,7 @@ execute if score bacaped:biomes/death_fell_accident_water bac_obtained_dark_red 
 execute if score bacaped:biomes/good_dreams bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/good_dreams
 execute if score bacaped:biomes/hydrodynamic bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/hydrodynamic
 execute if score bacaped:biomes/ice_cubed bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/ice_cubed
-execute if score bacaped:biomes/ice_sculptor bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/ice_sculptor
+execute if score bacaped:biomes/glacial_architect bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/glacial_architect
 execute if score bacaped:biomes/icy_pirates bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/icy_pirates
 execute if score bacaped:biomes/lost_ruin bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/lost_ruin
 execute if score bacaped:biomes/my_mountains bac_obtained_dark_red matches 1.. run advancement grant @a[team=bac_teamdark_red] only bacaped:biomes/my_mountains

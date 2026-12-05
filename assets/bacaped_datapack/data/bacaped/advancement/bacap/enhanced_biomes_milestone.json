@@ -127,7 +127,7 @@
         }
       }
     },
-    "ice_sculptor": {
+    "glacial_architect": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": {
@@ -136,7 +136,7 @@
           "predicate": {
             "minecraft:type_specific/player": {
               "advancements": {
-                "bacaped:biomes/ice_sculptor": true
+                "bacaped:biomes/glacial_architect": true
               }
             }
           }
