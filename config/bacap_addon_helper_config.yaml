@@ -69,6 +69,7 @@ templates:
         - "Modrinth"
         - "Enhanced Discoveries"
         - "Enhanced Discoveries Hardcore"
+        - "enchantment.level.2"
 
       # Multiline header written as comments at the top of base_translation.json
       # Using '|-' preserves line breaks without a trailing empty newline
