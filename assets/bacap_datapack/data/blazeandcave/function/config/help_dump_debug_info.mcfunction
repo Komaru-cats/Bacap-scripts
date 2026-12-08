@@ -3,8 +3,8 @@ tellraw @s {"color":"gray","bold":false,"text":" ","extra":[{"color":"gray","bol
 
 tellraw @s {"text":"                                             ","color":"dark_gray","strikethrough":true}
 
-tellraw @s ["",{"translate":"BACAP version:"}," ",{"text":"1.22 Alpha Build 1"}]
-tellraw @s ["",{"translate":"Use Minecraft version:"}," ",{"text":"26.4 Snapshot 8"}]
+tellraw @s ["",{"translate":"BACAP version:"}," ",{"text":"1.22 Beta Build 2"}]
+tellraw @s ["",{"translate":"Use Minecraft version:"}," ",{"text":"26.4 Release Candidate 1"}]
 
 # Main Settings
 execute if score intro_msg bac_settings matches 1 run tellraw @s {"translate":"Welcome Message currently enabled"}

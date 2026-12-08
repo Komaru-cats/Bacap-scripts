@@ -56,7 +56,7 @@ execute as @a at @s if score @s bac_oar_eligible_x matches 1 run function blazea
 execute as @a at @s unless score @s bac_oar_eligible_x matches 1 if score @s bac_oar_eligible_z matches 1 run function blazeandcave:advancement/check/on_a_rail
 
 # # Chestful of Cobblestone
-execute as @a[advancements={blazeandcave:mining/chestful_of_cobblestone=false}] at @s run function blazeandcave:advancement/check/inventory_chestful_of_cobblestone
+execute as @a[advancements={blazeandcave:mining/chestful_of_cobblestone=false}] at @s if block ~ ~-0.5 ~ #blazeandcave:chests run function blazeandcave:advancement/check/inventory_chestful_of_cobblestone
 
 
 # All mobs with Wave set to 1 or higher (part of a raid) get given a special tag for being detected by advancements

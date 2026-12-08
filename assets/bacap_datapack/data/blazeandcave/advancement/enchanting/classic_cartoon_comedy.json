@@ -18,12 +18,36 @@
 					"blocked": false,
                     "source_entity": {
 						"entity_type": "falling_block",
+						"nbt": "{BlockState:\"minecraft:anvil\"}"
+					}
+                }
+            }
+        },
+        "falling_anvil_compound": {
+            "trigger": "minecraft:entity_hurt_player",
+            "conditions": {
+                "damage": {
+					"blocked": false,
+                    "source_entity": {
+						"entity_type": "falling_block",
 						"nbt": "{BlockState:{id:\"minecraft:anvil\"}}"
 					}
                 }
             }
         },
         "falling_chipped_anvil": {
+            "trigger": "minecraft:entity_hurt_player",
+            "conditions": {
+                "damage": {
+					"blocked": false,
+                    "source_entity": {
+						"entity_type": "falling_block",
+						"nbt": "{BlockState:\"minecraft:chipped_anvil\"}"
+					}
+                }
+            }
+        },
+        "falling_chipped_anvil_compound": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
                 "damage": {
@@ -42,6 +66,18 @@
 					"blocked": false,
                     "source_entity": {
 						"entity_type": "falling_block",
+						"nbt": "{BlockState:\"minecraft:damaged_anvil\"}"
+					}
+                }
+            }
+        },
+        "falling_damaged_anvil_compound": {
+            "trigger": "minecraft:entity_hurt_player",
+            "conditions": {
+                "damage": {
+					"blocked": false,
+                    "source_entity": {
+						"entity_type": "falling_block",
 						"nbt": "{BlockState:{id:\"minecraft:damaged_anvil\"}}"
 					}
                 }
@@ -51,8 +87,11 @@
     "requirements": [
         [
             "falling_anvil",
+            "falling_anvil_compound",
             "falling_chipped_anvil",
-            "falling_damaged_anvil"
+            "falling_chipped_anvil_compound",
+            "falling_damaged_anvil",
+            "falling_damaged_anvil_compound"
         ]
     ]
 }

@@ -42,11 +42,11 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:zombie",
-						"passenger": {
-							"entity_type": "minecraft:chicken",
-							"flags": {
-								"is_baby": true
-							}
+						"flags": {
+							"is_baby": true
+						},
+						"vehicle": {
+							"entity_type": "minecraft:chicken"
 						},
 						"location": {
 							"structures": "minecraft:mansion"

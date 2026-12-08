@@ -18,7 +18,7 @@
 			"location": {
 				"type": "minecraft:match_block",
 				"blocks": "minecraft:creaking_heart",
-				"properties": {
+				"state": {
 				  "creaking_heart_state": "awake"
 				}
 			  }
@@ -30,7 +30,7 @@
 			"location": {
 				"type": "minecraft:match_block",
 				"blocks": "minecraft:creaking_heart",
-				"properties": {
+				"state": {
 				  "creaking_heart_state": "dormant"
 				}
 			  }

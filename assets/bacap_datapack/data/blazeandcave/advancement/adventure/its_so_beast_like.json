@@ -20,7 +20,7 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"entity_type": "minecraft:vindicator",
+						"entity_type": "minecraft:ravager",
 						"nbt": "{CanJoinRaid:1b}"
 					}
 				}
