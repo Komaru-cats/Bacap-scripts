@@ -9,3 +9,4 @@ tellraw @s {text:" +1 ",color:"green",extra:[{translate:"enchantment.minecraft.l
 tellraw @s {text:" +1 ",color:"green",extra:[{translate:"enchantment.minecraft.lunge"},{text:" "},{translate:"enchantment.level.2"},{text:" "},{translate:"item.minecraft.enchanted_book"}]}
 tellraw @s {text:" +1 ",color:"green",extra:[{translate:"enchantment.minecraft.lunge"},{text:" "},{translate:"enchantment.level.2"},{text:" "},{translate:"item.minecraft.enchanted_book"}]}
 tellraw @s {text:" +1 ",color:"green",extra:[{translate:"enchantment.minecraft.lunge"},{text:" "},{translate:"enchantment.level.2"},{text:" "},{translate:"item.minecraft.enchanted_book"}]}
+tellraw @s {text:" +1 ",color:"green",extra:[{translate:"enchantment.minecraft.lunge"},{text:" "},{translate:"enchantment.level.2"},{text:" "},{translate:"item.minecraft.enchanted_book"}]}
