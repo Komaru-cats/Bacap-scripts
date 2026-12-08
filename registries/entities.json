@@ -341,6 +341,12 @@
     "category": "creature",
     "summonable": true
   },
+  "frostbite": {
+    "display_name": "Frostbite",
+    "translation_key": "entity.minecraft.frostbite",
+    "category": "monster",
+    "summonable": true
+  },
   "furnace_minecart": {
     "display_name": "Minecart with Furnace",
     "translation_key": "entity.minecraft.furnace_minecart",
@@ -411,6 +417,12 @@
     "display_name": "Husk",
     "translation_key": "entity.minecraft.husk",
     "category": "monster",
+    "summonable": true
+  },
+  "ice_ball": {
+    "display_name": "Ice Ball",
+    "translation_key": "entity.minecraft.ice_ball",
+    "category": "misc",
     "summonable": true
   },
   "illusioner": {

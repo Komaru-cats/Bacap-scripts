@@ -983,6 +983,18 @@
   "snow_block": {
     "display_name": "Snow Block"
   },
+  "snow_bricks": {
+    "display_name": "Snow Bricks"
+  },
+  "snow_brick_slab": {
+    "display_name": "Snow Brick Slab"
+  },
+  "snow_brick_stairs": {
+    "display_name": "Snow Brick Stairs"
+  },
+  "snow_brick_wall": {
+    "display_name": "Snow Brick Wall"
+  },
   "cactus": {
     "display_name": "Cactus"
   },
@@ -1832,6 +1844,21 @@
   "packed_ice": {
     "display_name": "Packed Ice"
   },
+  "packed_ice_bricks": {
+    "display_name": "Packed Ice Bricks"
+  },
+  "packed_ice_brick_slab": {
+    "display_name": "Packed Ice Brick Slab"
+  },
+  "packed_ice_brick_stairs": {
+    "display_name": "Packed Ice Brick Stairs"
+  },
+  "packed_ice_brick_wall": {
+    "display_name": "Packed Ice Brick Wall"
+  },
+  "chiseled_packed_ice": {
+    "display_name": "Chiseled Packed Ice"
+  },
   "sunflower": {
     "display_name": "Sunflower"
   },
@@ -2185,6 +2212,9 @@
   },
   "frosted_ice": {
     "display_name": "Frosted Ice"
+  },
+  "brittle_ice": {
+    "display_name": "Brittle Ice"
   },
   "magma_block": {
     "display_name": "Magma Block"
@@ -3206,6 +3236,9 @@
   "amethyst_block": {
     "display_name": "Block of Amethyst"
   },
+  "ice_crystal": {
+    "display_name": "Ice Crystal"
+  },
   "budding_amethyst": {
     "display_name": "Budding Amethyst"
   },
@@ -3347,6 +3380,42 @@
   "calcite": {
     "display_name": "Calcite"
   },
+  "calcite_pillar": {
+    "display_name": "Calcite Pillar"
+  },
+  "calcite_slab": {
+    "display_name": "Calcite Slab"
+  },
+  "calcite_stairs": {
+    "display_name": "Calcite Stairs"
+  },
+  "calcite_wall": {
+    "display_name": "Calcite Wall"
+  },
+  "polished_calcite": {
+    "display_name": "Polished Calcite"
+  },
+  "polished_calcite_slab": {
+    "display_name": "Polished Calcite Slab"
+  },
+  "polished_calcite_stairs": {
+    "display_name": "Polished Calcite Stairs"
+  },
+  "polished_calcite_wall": {
+    "display_name": "Polished Calcite Wall"
+  },
+  "polished_calcite_bricks": {
+    "display_name": "Polished Calcite Bricks"
+  },
+  "polished_calcite_brick_slab": {
+    "display_name": "Polished Calcite Brick Slab"
+  },
+  "polished_calcite_brick_stairs": {
+    "display_name": "Polished Calcite Brick Stairs"
+  },
+  "polished_calcite_brick_wall": {
+    "display_name": "Polished Calcite Brick Wall"
+  },
   "tinted_glass": {
     "display_name": "Tinted Glass"
   },
@@ -3370,6 +3439,9 @@
   },
   "sculk_shrieker": {
     "display_name": "Sculk Shrieker"
+  },
+  "chiseled_soulshale": {
+    "display_name": "Chiseled Soulshale"
   },
   "copper_block": {
     "display_name": "Block of Copper"
@@ -3667,6 +3739,9 @@
   },
   "dripstone_block": {
     "display_name": "Dripstone Block"
+  },
+  "icicle": {
+    "display_name": "Icicle"
   },
   "pointed_dripstone": {
     "display_name": "Pointed Dripstone"

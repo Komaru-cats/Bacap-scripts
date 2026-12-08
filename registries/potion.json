@@ -7,6 +7,10 @@
     "long": true,
     "strong": false
   },
+  "freezing": {
+    "long": true,
+    "strong": false
+  },
   "harming": {
     "long": false,
     "strong": true

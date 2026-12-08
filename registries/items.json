@@ -4,11 +4,6 @@
     "translation_key": "block.minecraft.air",
     "stack_size": 1
   },
-  "ice_ball": {
-    "display_name": "Ice Ball",
-    "translation_key": "block.minecraft.ice_ball",
-    "stack_size": 16
-  },
   "stone": {
     "display_name": "Stone",
     "translation_key": "block.minecraft.stone",
@@ -62,6 +57,66 @@
   "calcite": {
     "display_name": "Calcite",
     "translation_key": "block.minecraft.calcite",
+    "stack_size": 64
+  },
+  "calcite_pillar": {
+    "display_name": "Calcite Pillar",
+    "translation_key": "block.minecraft.calcite_pillar",
+    "stack_size": 64
+  },
+  "calcite_slab": {
+    "display_name": "Calcite Slab",
+    "translation_key": "block.minecraft.calcite_slab",
+    "stack_size": 64
+  },
+  "calcite_stairs": {
+    "display_name": "Calcite Stairs",
+    "translation_key": "block.minecraft.calcite_stairs",
+    "stack_size": 64
+  },
+  "calcite_wall": {
+    "display_name": "Calcite Wall",
+    "translation_key": "block.minecraft.calcite_wall",
+    "stack_size": 64
+  },
+  "polished_calcite": {
+    "display_name": "Polished Calcite",
+    "translation_key": "block.minecraft.polished_calcite",
+    "stack_size": 64
+  },
+  "polished_calcite_slab": {
+    "display_name": "Polished Calcite Slab",
+    "translation_key": "block.minecraft.polished_calcite_slab",
+    "stack_size": 64
+  },
+  "polished_calcite_stairs": {
+    "display_name": "Polished Calcite Stairs",
+    "translation_key": "block.minecraft.polished_calcite_stairs",
+    "stack_size": 64
+  },
+  "polished_calcite_wall": {
+    "display_name": "Polished Calcite Wall",
+    "translation_key": "block.minecraft.polished_calcite_wall",
+    "stack_size": 64
+  },
+  "polished_calcite_bricks": {
+    "display_name": "Polished Calcite Bricks",
+    "translation_key": "block.minecraft.polished_calcite_bricks",
+    "stack_size": 64
+  },
+  "polished_calcite_brick_slab": {
+    "display_name": "Polished Calcite Brick Slab",
+    "translation_key": "block.minecraft.polished_calcite_brick_slab",
+    "stack_size": 64
+  },
+  "polished_calcite_brick_stairs": {
+    "display_name": "Polished Calcite Brick Stairs",
+    "translation_key": "block.minecraft.polished_calcite_brick_stairs",
+    "stack_size": 64
+  },
+  "polished_calcite_brick_wall": {
+    "display_name": "Polished Calcite Brick Wall",
+    "translation_key": "block.minecraft.polished_calcite_brick_wall",
     "stack_size": 64
   },
   "tuff": {
@@ -2069,6 +2124,26 @@
     "translation_key": "block.minecraft.snow_block",
     "stack_size": 64
   },
+  "snow_bricks": {
+    "display_name": "Snow Bricks",
+    "translation_key": "block.minecraft.snow_bricks",
+    "stack_size": 64
+  },
+  "snow_brick_stairs": {
+    "display_name": "Snow Brick Stairs",
+    "translation_key": "block.minecraft.snow_brick_stairs",
+    "stack_size": 64
+  },
+  "snow_brick_slab": {
+    "display_name": "Snow Brick Slab",
+    "translation_key": "block.minecraft.snow_brick_slab",
+    "stack_size": 64
+  },
+  "snow_brick_wall": {
+    "display_name": "Snow Brick Wall",
+    "translation_key": "block.minecraft.snow_brick_wall",
+    "stack_size": 64
+  },
   "cactus": {
     "display_name": "Cactus",
     "translation_key": "block.minecraft.cactus",
@@ -2539,6 +2614,11 @@
     "translation_key": "block.minecraft.sculk_shrieker",
     "stack_size": 64
   },
+  "chiseled_soulshale": {
+    "display_name": "Chiseled Soulshale",
+    "translation_key": "block.minecraft.chiseled_soulshale",
+    "stack_size": 64
+  },
   "enchanting_table": {
     "display_name": "Enchanting Table",
     "translation_key": "block.minecraft.enchanting_table",
@@ -2992,6 +3072,31 @@
   "packed_ice": {
     "display_name": "Packed Ice",
     "translation_key": "block.minecraft.packed_ice",
+    "stack_size": 64
+  },
+  "packed_ice_bricks": {
+    "display_name": "Packed Ice Bricks",
+    "translation_key": "block.minecraft.packed_ice_bricks",
+    "stack_size": 64
+  },
+  "packed_ice_brick_slab": {
+    "display_name": "Packed Ice Brick Slab",
+    "translation_key": "block.minecraft.packed_ice_brick_slab",
+    "stack_size": 64
+  },
+  "packed_ice_brick_stairs": {
+    "display_name": "Packed Ice Brick Stairs",
+    "translation_key": "block.minecraft.packed_ice_brick_stairs",
+    "stack_size": 64
+  },
+  "packed_ice_brick_wall": {
+    "display_name": "Packed Ice Brick Wall",
+    "translation_key": "block.minecraft.packed_ice_brick_wall",
+    "stack_size": 64
+  },
+  "chiseled_packed_ice": {
+    "display_name": "Chiseled Packed Ice",
+    "translation_key": "block.minecraft.chiseled_packed_ice",
     "stack_size": 64
   },
   "dirt_path": {
@@ -3937,6 +4042,11 @@
   "blue_ice": {
     "display_name": "Blue Ice",
     "translation_key": "block.minecraft.blue_ice",
+    "stack_size": 64
+  },
+  "brittle_ice": {
+    "display_name": "Brittle Ice",
+    "translation_key": "block.minecraft.brittle_ice",
     "stack_size": 64
   },
   "conduit": {
@@ -5669,6 +5779,11 @@
     "translation_key": "item.minecraft.snowball",
     "stack_size": 16
   },
+  "ice_ball": {
+    "display_name": "Ice Ball",
+    "translation_key": "item.minecraft.ice_ball",
+    "stack_size": 16
+  },
   "leather": {
     "display_name": "Leather",
     "translation_key": "item.minecraft.leather",
@@ -6634,6 +6749,11 @@
     "translation_key": "item.minecraft.drowned_spawn_egg",
     "stack_size": 64
   },
+  "frostbite_spawn_egg": {
+    "display_name": "Frostbite Spawn Egg",
+    "translation_key": "item.minecraft.frostbite_spawn_egg",
+    "stack_size": 64
+  },
   "husk_spawn_egg": {
     "display_name": "Husk Spawn Egg",
     "translation_key": "item.minecraft.husk_spawn_egg",
@@ -7344,6 +7464,11 @@
     "translation_key": "item.minecraft.music_disc_far",
     "stack_size": 1
   },
+  "music_disc_flurry": {
+    "display_name": "Music Disc",
+    "translation_key": "item.minecraft.music_disc_flurry",
+    "stack_size": 1
+  },
   "music_disc_lava_chicken": {
     "display_name": "Music Disc",
     "translation_key": "item.minecraft.music_disc_lava_chicken",
@@ -7857,6 +7982,16 @@
   "amethyst_cluster": {
     "display_name": "Amethyst Cluster",
     "translation_key": "block.minecraft.amethyst_cluster",
+    "stack_size": 64
+  },
+  "ice_crystal": {
+    "display_name": "Ice Crystal",
+    "translation_key": "block.minecraft.ice_crystal",
+    "stack_size": 64
+  },
+  "icicle": {
+    "display_name": "Icicle",
+    "translation_key": "block.minecraft.icicle",
     "stack_size": 64
   },
   "pointed_dripstone": {
