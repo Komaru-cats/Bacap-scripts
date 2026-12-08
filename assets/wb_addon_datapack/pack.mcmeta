@@ -2,6 +2,6 @@
   "pack": {
         "min_format": [129.0],
         "max_format": [129.0],
-        "description": "WB for BACAP - adds worldborder that expands after completing advancements"
+        "description": [{"text":"WB Addon ","color":"#74B021", "bold":true},{"text":"- Advancements expand the border","color":"gray", "bold":false}]
   }
 }
