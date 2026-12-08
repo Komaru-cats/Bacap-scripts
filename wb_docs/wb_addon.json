@@ -862,6 +862,27 @@
     }
   },
   {
+    "title": "The Great Outdoors",
+    "description": "Visit all types of Abandoned Camps",
+    "frame": "challenge",
+    "icon_id": "minecraft:brown_cushion",
+    "tier": "challenge",
+    "tab": "adventure",
+    "mc_path": "bacaped:adventure/the_great_outdoors",
+    "parent": {
+      "mc_path": "blazeandcave:adventure/the_wolves_got_em",
+      "title": "The wolves got 'em",
+      "description": "Find an Abandoned Camp",
+      "frame": "task",
+      "icon_id": "minecraft:campfire",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 100
+    }
+  },
+  {
     "title": "The Hardest and Unfairest One Yet",
     "description": "Open the Bonus Chest",
     "frame": "challenge",
@@ -1401,9 +1422,9 @@
   {
     "title": "Forbidden Flower",
     "description": "Feed a Bee a Wither Rose",
-    "frame": "goal",
+    "frame": "task",
     "icon_id": "minecraft:wither_rose",
-    "tier": "goal",
+    "tier": "task",
     "tab": "animal",
     "mc_path": "bacaped:animal/forbidden_flower",
     "parent": {
@@ -2545,7 +2566,7 @@
   },
   {
     "title": "Advanced Horse Transport",
-    "description": "Swim in an Ocean with 3 or more Horses on a lead under the Dolphins Grace effect",
+    "description": "Swim in an Ocean with 3 or more Horses on a lead under the Dolphin's Grace effect",
     "frame": "challenge",
     "icon_id": "minecraft:horse_spawn_egg",
     "tier": "challenge",
@@ -2604,6 +2625,27 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 0.5
+    }
+  },
+  {
+    "title": "Glacial Architect",
+    "description": "Place 200 blocks of Blue Ice",
+    "frame": "goal",
+    "icon_id": "minecraft:blue_ice",
+    "tier": "goal",
+    "tab": "biomes",
+    "mc_path": "bacaped:biomes/glacial_architect",
+    "parent": {
+      "mc_path": "blazeandcave:biomes/thick_ice",
+      "title": "Thick Ice!",
+      "description": "Craft or mine a blue ice block from an iceberg",
+      "frame": "task",
+      "icon_id": "minecraft:blue_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 2
     }
   },
   {
@@ -2670,27 +2712,6 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 15
-    }
-  },
-  {
-    "title": "Ice Sculptor",
-    "description": "Place 200 blocks of Blue Ice",
-    "frame": "goal",
-    "icon_id": "minecraft:blue_ice",
-    "tier": "goal",
-    "tab": "biomes",
-    "mc_path": "bacaped:biomes/ice_sculptor",
-    "parent": {
-      "mc_path": "blazeandcave:biomes/thick_ice",
-      "title": "Thick Ice!",
-      "description": "Craft or mine a blue ice block from an iceberg",
-      "frame": "task",
-      "icon_id": "minecraft:blue_ice",
-      "tier": "task"
-    },
-    "rewards": {
-      "command_type": "add",
-      "blocks_bacaped": 2
     }
   },
   {
@@ -2825,7 +2846,7 @@
   },
   {
     "title": "Stop There, You're Tall Enough",
-    "description": "Stop the growth of Kelp, Twisted Vines, Weeping Vines and Cave Vines",
+    "description": "Stop the growth of Kelp, Twisting Vines, Weeping Vines and Cave Vines",
     "frame": "goal",
     "icon_id": "minecraft:twisting_vines",
     "tier": "goal",
@@ -2951,7 +2972,7 @@
   },
   {
     "title": "Unite Storm",
-    "description": "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear and a Goat in a Snow biome during snowfall (have them all within 16 blocks of you)",
+    "description": "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear, a Goat and a Frostbite in a Snow biome during snowfall (have them all within 16 blocks of you)",
     "frame": "challenge",
     "icon_id": "minecraft:light_blue_dye",
     "tier": "challenge",
@@ -3073,6 +3094,27 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "Home Away from Home",
+    "description": "Preserve your respawn point by sleeping in a Straw Bed at least 10,000 blocks away from it",
+    "frame": "goal",
+    "icon_id": "minecraft:compass",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "bacaped:building/home_away_from_home",
+    "parent": {
+      "mc_path": "blazeandcave:building/strawman_fallacy",
+      "title": "Strawman Fallacy",
+      "description": "Use a Straw Bed to sleep through the night",
+      "frame": "task",
+      "icon_id": "minecraft:straw_bed",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 5
     }
   },
   {
@@ -3526,7 +3568,7 @@
     "parent": {
       "mc_path": "bacaped:challenges/what_a_stupid_purchase",
       "title": "What a Stupid Purchase",
-      "description": "Buy Pointed Dripstone or Sulfur Spike from a Wandering Trader in its native caves",
+      "description": "Buy Pointed Dripstone, Sulfur Spike or Icicle from a Wandering Trader in its native caves",
       "frame": "challenge",
       "icon_id": "minecraft:pointed_dripstone",
       "tier": "super_challenge"
@@ -4020,7 +4062,7 @@
   },
   {
     "title": "What a Stupid Purchase",
-    "description": "Buy Pointed Dripstone or Sulfur Spike from a Wandering Trader in its native caves",
+    "description": "Buy Pointed Dripstone, Sulfur Spike or Icicle from a Wandering Trader in its native caves",
     "frame": "challenge",
     "icon_id": "minecraft:pointed_dripstone",
     "tier": "super_challenge",
@@ -4994,6 +5036,48 @@
     }
   },
   {
+    "title": "A Fungal Feast",
+    "description": "Craft Mushroom Stew using two Shelf Mushrooms",
+    "frame": "task",
+    "icon_id": "minecraft:mushroom_stew",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/a_fungal_feast",
+    "parent": {
+      "mc_path": "blazeandcave:farming/sproing",
+      "title": "Sproing!",
+      "description": "Bounce on a Shelf Mushroom",
+      "frame": "task",
+      "icon_id": "minecraft:shelf_mushroom",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.1
+    }
+  },
+  {
+    "title": "Bouncy Biology",
+    "description": "Use Bone Meal on a small Shelf Mushroom",
+    "frame": "task",
+    "icon_id": "minecraft:shelf_mushroom",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/bouncy_biology",
+    "parent": {
+      "mc_path": "bacaped:farming/failed_successfully",
+      "title": "Failed Successfully",
+      "description": "Use bone meal on Dry Grass",
+      "frame": "task",
+      "icon_id": "minecraft:short_dry_grass",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.05
+    }
+  },
+  {
     "title": "Christmas Spirit",
     "description": "Cookies, Cakes, Honey, Fireworks, Christmas Tree and Snowballs",
     "frame": "challenge",
@@ -5192,7 +5276,7 @@
   },
   {
     "title": "It's Midnight Already!?",
-    "description": "Place a Book with a undred pages on a Lectern and read it",
+    "description": "Place a Book with a hundred pages on a Lectern and read it",
     "frame": "task",
     "icon_id": "minecraft:lectern",
     "tier": "task",
@@ -5255,6 +5339,30 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 140
+    }
+  },
+  {
+    "title": "Nature's Slot Machine",
+    "description": "Grow three Poplar Trees in a row using Bone Meal, each with a different leaf color",
+    "frame": "goal",
+    "icon_id": "minecraft:player_head",
+    "player_head_data": {
+      "texture_hash": "de1c2a5c4d4c35fc3754295f39c333ef678bd2edad9c88f2d1680f149682"
+    },
+    "tier": "goal",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/natures_slot_machine",
+    "parent": {
+      "mc_path": "blazeandcave:farming/an_autumnal_equinox",
+      "title": "An Autumnal Equinox",
+      "description": "Collect all colours of Poplar Leaves",
+      "frame": "task",
+      "icon_id": "minecraft:orange_poplar_leaves",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 3
     }
   },
   {
@@ -5385,27 +5493,6 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 30
-    }
-  },
-  {
-    "title": "Bomb Has Been Defused",
-    "description": "Kill a primed Sulfur Cube before it explodes",
-    "frame": "task",
-    "icon_id": "minecraft:gunpowder",
-    "tier": "task",
-    "tab": "mining",
-    "mc_path": "bacaped:mining/bomb_has_been_defused",
-    "parent": {
-      "mc_path": "minecraft:husbandry/uh_oh",
-      "title": "Uh Oh",
-      "description": "Have a Sulfur Cube absorb a TNT block",
-      "frame": "task",
-      "icon_id": "minecraft:tnt",
-      "tier": "task"
-    },
-    "rewards": {
-      "command_type": "add",
-      "blocks_bacaped": 0.1
     }
   },
   {
@@ -5577,6 +5664,27 @@
     }
   },
   {
+    "title": "Industrial Refrigeration",
+    "description": "Turn Water into Brittle Ice by placing it directly beside Blue Ice",
+    "frame": "task",
+    "icon_id": "minecraft:water_bucket",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/industrial_refrigeration",
+    "parent": {
+      "mc_path": "blazeandcave:mining/thinner_ice",
+      "title": "Thinner Ice!",
+      "description": "Stand on Brittle Ice that is about to break",
+      "frame": "task",
+      "icon_id": "minecraft:brittle_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.1
+    }
+  },
+  {
     "title": "Light at the End of the Tunnel",
     "description": "Place a Lantern in a dark cave",
     "frame": "goal",
@@ -5686,6 +5794,27 @@
     }
   },
   {
+    "title": "One Cube Power",
+    "description": "Reach a speed of at least 30 blocks per second while riding a Pig in a Boat pulled by a Cold Sulfur Cube, while holding a Spear in the Ocean",
+    "frame": "challenge",
+    "icon_id": "minecraft:diamond_spear",
+    "tier": "challenge",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/one_cube_power",
+    "parent": {
+      "mc_path": "blazeandcave:mining/slide_on_by",
+      "title": "Slide on By",
+      "description": "Have a cold Sulfur Cube produce Frosted Ice",
+      "frame": "goal",
+      "icon_id": "minecraft:blue_ice",
+      "tier": "goal"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 4
+    }
+  },
+  {
     "title": "Pitmaster",
     "description": "Cook every Smoker recipe",
     "frame": "task",
@@ -5767,6 +5896,27 @@
     "rewards": {
       "command_type": "add",
       "blocks_bacaped": 0.5
+    }
+  },
+  {
+    "title": "Something Beneath Us",
+    "description": "Obtain Chiseled Soulshale in an Ancient City",
+    "frame": "task",
+    "icon_id": "minecraft:chiseled_soulshale",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/something_beneath_us",
+    "parent": {
+      "mc_path": "blazeandcave:mining/fallen_kingdom",
+      "title": "Fallen Kingdom",
+      "description": "Find and enter an Ancient City deep underground",
+      "frame": "task",
+      "icon_id": "minecraft:reinforced_deepslate",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 1
     }
   },
   {
@@ -6019,7 +6169,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/freezing",
       "title": "Freezing",
-      "description": "Bring a husk to a tundra biome and then kill it",
+      "description": "Bring a Husk or Parched to a snowy biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:snow_block",
       "tier": "challenge"
@@ -6107,7 +6257,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/melting",
       "title": "Melting",
-      "description": "Bring a stray to a desert biome and then kill it",
+      "description": "Bring a Stray or Frostbite to a Desert biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:sand",
       "tier": "challenge"
@@ -7139,6 +7289,27 @@
     }
   },
   {
+    "title": "Cold-Blooded Killer",
+    "description": "Kill every type of mob that takes quintuple freezing damage while they are affected by Freezing",
+    "frame": "goal",
+    "icon_id": "minecraft:splash_potion",
+    "tier": "goal",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/cold_blooded_killer",
+    "parent": {
+      "mc_path": "blazeandcave:potion/freeze_ray",
+      "title": "Freeze Ray!",
+      "description": "Shoot a mob with an Arrow of Freezing",
+      "frame": "task",
+      "icon_id": "minecraft:tipped_arrow",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 1
+    }
+  },
+  {
     "title": "Cowabunga It Is",
     "description": "Kill a Turtle that is under the effect of a turtle master Potion",
     "frame": "goal",
@@ -7278,6 +7449,48 @@
       "description": "Brew up a potion of Weakness",
       "frame": "task",
       "icon_id": "minecraft:fermented_spider_eye",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.1
+    }
+  },
+  {
+    "title": "Thermal Shock",
+    "description": "Be on fire while having Freezing effect",
+    "frame": "task",
+    "icon_id": "minecraft:fire_charge",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/thermal_shock",
+    "parent": {
+      "mc_path": "bacaped:potion/the_cold_never_bothered_me",
+      "title": "The Cold Never Bothered Me",
+      "description": "Protect yourself from the Freezing effect by wearing any piece of Leather Armor",
+      "frame": "task",
+      "icon_id": "minecraft:leather_chestplate",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.2
+    }
+  },
+  {
+    "title": "The Cold Never Bothered Me",
+    "description": "Protect yourself from the Freezing effect by wearing any piece of Leather Armor",
+    "frame": "task",
+    "icon_id": "minecraft:leather_chestplate",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/the_cold_never_bothered_me",
+    "parent": {
+      "mc_path": "blazeandcave:potion/brain_freeze",
+      "title": "Brain Freeze!",
+      "description": "Drink a Potion of Freezing",
+      "frame": "task",
+      "icon_id": "minecraft:ice_ball",
       "tier": "task"
     },
     "rewards": {
@@ -8375,7 +8588,7 @@
     "description": "Brush 1000 Suspicious blocks",
     "frame": "challenge",
     "icon_id": "minecraft:sniffer_egg",
-    "tier": "challenge",
+    "tier": "hidden",
     "tab": "statistics",
     "mc_path": "bacaped:statistics/living_history",
     "parent": {
@@ -9218,6 +9431,27 @@
     }
   },
   {
+    "title": "Cryo Artillery",
+    "description": "Kill an Ender Dragon with an Ice Ball from more than 50 meters",
+    "frame": "challenge",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "challenge",
+    "tab": "weaponry",
+    "mc_path": "bacaped:weaponry/cryo_artillery",
+    "parent": {
+      "mc_path": "minecraft:adventure/sniper_duel",
+      "title": "Sniper Duel",
+      "description": "Kill a skeleton with an arrow from more than 50 meters",
+      "frame": "challenge",
+      "icon_id": "minecraft:skeleton_skull",
+      "tier": "challenge"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 10
+    }
+  },
+  {
     "title": "Dead-Eye",
     "description": "Kill a baby Turtle that is below sea level while you are more than 300 blocks above the world by using Trident",
     "frame": "challenge",
@@ -9407,6 +9641,27 @@
     }
   },
   {
+    "title": "Snowball's Big Brother",
+    "description": "Defeat a Blaze using Ice Balls",
+    "frame": "goal",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "goal",
+    "tab": "weaponry",
+    "mc_path": "bacaped:weaponry/snowballs_big_brother",
+    "parent": {
+      "mc_path": "blazeandcave:weaponry/a_snowballs_chance_in_hell",
+      "title": "A snowball's chance in hell",
+      "description": "Defeat a Blaze using snowballs",
+      "frame": "goal",
+      "icon_id": "minecraft:blaze_powder",
+      "tier": "goal"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacaped": 0.4
+    }
+  },
+  {
     "title": "Snow Fights!",
     "description": "Kill the Snow Golem with a Snowball",
     "frame": "goal",
@@ -9556,18 +9811,18 @@
   },
   {
     "title": "All Around the World",
-    "description": "Buy every kind of Explorer Map that can be bought from Cartographers",
+    "description": "Uncover one of every kind of Explorer Map",
     "frame": "challenge",
     "icon_id": "minecraft:buried_trial_chambers_map",
     "tier": "challenge",
     "tab": "adventure",
     "mc_path": "blazeandcave:adventure/all_around_the_world",
     "parent": {
-      "mc_path": "blazeandcave:adventure/treasure_map",
-      "title": "Treasure Map",
-      "description": "Trade for an Explorer Map",
+      "mc_path": "blazeandcave:adventure/happy_camper",
+      "title": "Happy Camper",
+      "description": "Open an Abandoned Camp's secret chest",
       "frame": "goal",
-      "icon_id": "minecraft:plains_village_map",
+      "icon_id": "minecraft:oxidized_copper_chest",
       "tier": "goal"
     },
     "rewards": {
@@ -10281,6 +10536,28 @@
     }
   },
   {
+    "title": "Happy Camper",
+    "description": "Open an Abandoned Camp's secret chest",
+    "frame": "goal",
+    "icon_id": "minecraft:oxidized_copper_chest",
+    "tier": "goal",
+    "tab": "adventure",
+    "mc_path": "blazeandcave:adventure/happy_camper",
+    "parent": {
+      "mc_path": "blazeandcave:adventure/the_wolves_got_em",
+      "title": "The wolves got 'em",
+      "description": "Find an Abandoned Camp",
+      "frame": "task",
+      "icon_id": "minecraft:campfire",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 5,
+      "blocks_bacaped": 4
+    }
+  },
+  {
     "title": "Happy Trails!",
     "description": "Discover the Trail Ruins",
     "frame": "task",
@@ -10743,6 +11020,50 @@
     }
   },
   {
+    "title": "McFlurry",
+    "description": "Find the Flurry Music Disc in an Igloo basement chest",
+    "frame": "goal",
+    "icon_id": "minecraft:music_disc_flurry",
+    "tier": "goal",
+    "tab": "adventure",
+    "mc_path": "blazeandcave:adventure/mcflurry",
+    "parent": {
+      "mc_path": "blazeandcave:adventure/secret_of_the_igloo",
+      "title": "Secret of the Igloo",
+      "description": "Find an igloo in a snowy tundra",
+      "frame": "task",
+      "icon_id": "minecraft:snow_block",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 2,
+      "blocks_bacaped": 1.5
+    }
+  },
+  {
+    "title": "Mixtape Maker",
+    "description": "Place a Chest on top of a Jukebox so you can make a playlist",
+    "frame": "task",
+    "icon_id": "minecraft:chest",
+    "tier": "task",
+    "tab": "adventure",
+    "mc_path": "blazeandcave:adventure/mixtape_maker",
+    "parent": {
+      "mc_path": "blazeandcave:adventure/music_to_my_ears",
+      "title": "Music To My Ears",
+      "description": "Play a music disc in a jukebox",
+      "frame": "task",
+      "icon_id": "minecraft:music_disc_cat",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
+    }
+  },
+  {
     "title": "Mold Maker",
     "description": "Use seven diamonds to duplicate a Smithing Template",
     "frame": "task",
@@ -11111,12 +11432,12 @@
     "tab": "adventure",
     "mc_path": "blazeandcave:adventure/raidin_master",
     "parent": {
-      "mc_path": "blazeandcave:adventure/secret_of_the_igloo",
-      "title": "Secret of the Igloo",
-      "description": "Find an igloo in a snowy tundra",
-      "frame": "task",
-      "icon_id": "minecraft:snow_block",
-      "tier": "task"
+      "mc_path": "blazeandcave:adventure/mcflurry",
+      "title": "McFlurry",
+      "description": "Find the Flurry Music Disc in an Igloo basement chest",
+      "frame": "goal",
+      "icon_id": "minecraft:music_disc_flurry",
+      "tier": "goal"
     },
     "rewards": {
       "command_type": "add",
@@ -11562,6 +11883,28 @@
       "command_type": "add",
       "blocks_bacap": 6,
       "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "The wolves got 'em",
+    "description": "Find an Abandoned Camp",
+    "frame": "task",
+    "icon_id": "minecraft:campfire",
+    "tier": "task",
+    "tab": "adventure",
+    "mc_path": "blazeandcave:adventure/the_wolves_got_em",
+    "parent": {
+      "mc_path": "minecraft:adventure/root",
+      "title": "Adventure",
+      "description": "Village, pillage and exploration",
+      "frame": "task",
+      "icon_id": "minecraft:filled_map",
+      "tier": "root"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 15,
+      "blocks_bacaped": 10
     }
   },
   {
@@ -16217,6 +16560,28 @@
     }
   },
   {
+    "title": "Poplar Vote",
+    "description": "Reunite all the mob vote winners in the biome of Poplar trees",
+    "frame": "challenge",
+    "icon_id": "minecraft:poplar_sapling",
+    "tier": "challenge",
+    "tab": "biomes",
+    "mc_path": "blazeandcave:biomes/poplar_vote",
+    "parent": {
+      "mc_path": "blazeandcave:biomes/pretty_in_pink",
+      "title": "Pretty in Pink",
+      "description": "Find a Cherry Grove",
+      "frame": "task",
+      "icon_id": "minecraft:cherry_leaves",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 20,
+      "blocks_bacaped": 15
+    }
+  },
+  {
     "title": "Powder-full",
     "description": "Pick up some Powder Snow in a Bucket",
     "frame": "task",
@@ -16538,6 +16903,28 @@
       "command_type": "add",
       "blocks_bacap": 2,
       "blocks_bacaped": 0.8
+    }
+  },
+  {
+    "title": "The Four Seasons",
+    "description": "Visit a Cherry Grove, Forest, Dappled Forest and Taiga in that order in a single day",
+    "frame": "challenge",
+    "icon_id": "minecraft:cherry_sapling",
+    "tier": "challenge",
+    "tab": "biomes",
+    "mc_path": "blazeandcave:biomes/the_four_seasons",
+    "parent": {
+      "mc_path": "blazeandcave:biomes/poplar_vote",
+      "title": "Poplar Vote",
+      "description": "Reunite all the mob vote winners in the biome of Poplar trees",
+      "frame": "challenge",
+      "icon_id": "minecraft:poplar_sapling",
+      "tier": "challenge"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 8,
+      "blocks_bacaped": 6
     }
   },
   {
@@ -16917,6 +17304,28 @@
     }
   },
   {
+    "title": "Andesite Accumulator",
+    "description": "Craft or collect a stack of all forms of Andesite",
+    "frame": "goal",
+    "icon_id": "minecraft:polished_andesite",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/andesite_accumulator",
+    "parent": {
+      "mc_path": "blazeandcave:building/granite_grinder",
+      "title": "Granite Grinder",
+      "description": "Craft or collect a stack of all forms of Granite",
+      "frame": "goal",
+      "icon_id": "minecraft:polished_granite",
+      "tier": "goal"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1.5,
+      "blocks_bacaped": 1
+    }
+  },
+  {
     "title": "Aaaaaand... OPEN!",
     "description": "Craft and place an iron door",
     "frame": "task",
@@ -17101,11 +17510,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/blackstonehenge",
     "parent": {
-      "mc_path": "blazeandcave:building/no_chain_no_gain",
-      "title": "No Chain, No Gain",
-      "description": "Craft an Iron Chain using an Iron Ingot and Iron Nuggets",
+      "mc_path": "blazeandcave:building/fake_fortress",
+      "title": "Fake fortress",
+      "description": "Craft or collect all forms of nether brick and red nether brick",
       "frame": "task",
-      "icon_id": "minecraft:iron_chain",
+      "icon_id": "minecraft:red_nether_bricks",
       "tier": "task"
     },
     "rewards": {
@@ -17467,6 +17876,28 @@
     }
   },
   {
+    "title": "Couch Potato",
+    "description": "Sit on a cushion for an entire Minecraft day",
+    "frame": "goal",
+    "icon_id": "minecraft:orange_cushion",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/couch_potato",
+    "parent": {
+      "mc_path": "blazeandcave:building/why_isnt_this_rainbow",
+      "title": "Why isn’t this rainbow?",
+      "description": "Name a cushion 'jeb_' and place it down",
+      "frame": "task",
+      "icon_id": "minecraft:purple_cushion",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1,
+      "blocks_bacaped": 0.75
+    }
+  },
+  {
     "title": "Crazy Walls",
     "description": "Craft every type of wall",
     "frame": "goal",
@@ -17497,11 +17928,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/creepers_and_withers",
     "parent": {
-      "mc_path": "blazeandcave:building/jailhouse_block",
-      "title": "Jailhouse Block",
-      "description": "Craft or find iron bars",
+      "mc_path": "blazeandcave:building/no_chain_no_gain",
+      "title": "No Chain, No Gain",
+      "description": "Craft an Iron Chain using an Iron Ingot and Iron Nuggets",
       "frame": "task",
-      "icon_id": "minecraft:iron_bars",
+      "icon_id": "minecraft:iron_chain",
       "tier": "task"
     },
     "rewards": {
@@ -17555,6 +17986,28 @@
     }
   },
   {
+    "title": "Deep Substrate Foliated Calcite",
+    "description": "Craft or collect all forms of Calcite, Polished Calcite and Polished Calcite Bricks",
+    "frame": "task",
+    "icon_id": "minecraft:calcite_pillar",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/deep_substrate_foliated_calcite",
+    "parent": {
+      "mc_path": "blazeandcave:building/deepslate_conspiracy",
+      "title": "Deepslate Conspiracy",
+      "description": "Craft all forms of Deepslate, Polished Deepslate, Deepslate Bricks and Deepslate Tiles",
+      "frame": "task",
+      "icon_id": "minecraft:deepslate_tiles",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 2,
+      "blocks_bacaped": 1.5
+    }
+  },
+  {
     "title": "Delicious, Hot Schmoes!",
     "description": "Place every type of cookable food on a campfire",
     "frame": "goal",
@@ -17574,6 +18027,28 @@
       "command_type": "add",
       "blocks_bacap": 6,
       "blocks_bacaped": 4
+    }
+  },
+  {
+    "title": "Diorite Digger",
+    "description": "Craft or collect a stack of all forms of Diorite",
+    "frame": "goal",
+    "icon_id": "minecraft:polished_diorite",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/diorite_digger",
+    "parent": {
+      "mc_path": "blazeandcave:building/deepslate_conspiracy",
+      "title": "Deepslate Conspiracy",
+      "description": "Craft all forms of Deepslate, Polished Deepslate, Deepslate Bricks and Deepslate Tiles",
+      "frame": "task",
+      "icon_id": "minecraft:deepslate_tiles",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1.5,
+      "blocks_bacaped": 1
     }
   },
   {
@@ -17673,6 +18148,28 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/fake_fortress",
     "parent": {
+      "mc_path": "blazeandcave:building/fake_monument",
+      "title": "Fake monument",
+      "description": "Craft or collect all forms of prismarine blocks",
+      "frame": "task",
+      "icon_id": "minecraft:prismarine_bricks",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 6,
+      "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "Fake Igloo",
+    "description": "Craft or collect all forms of Snow Bricks",
+    "frame": "task",
+    "icon_id": "minecraft:snow_bricks",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/fake_igloo",
+    "parent": {
       "mc_path": "blazeandcave:building/fake_stronghold",
       "title": "Fake stronghold",
       "description": "Craft or collect all forms of normal, cracked, mossy and chiseled stone bricks",
@@ -17682,8 +18179,8 @@
     },
     "rewards": {
       "command_type": "add",
-      "blocks_bacap": 6,
-      "blocks_bacaped": 2
+      "blocks_bacap": 1.5,
+      "blocks_bacaped": 1
     }
   },
   {
@@ -17695,11 +18192,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/fake_monument",
     "parent": {
-      "mc_path": "blazeandcave:building/cinnabar_island",
-      "title": "Cinnabar Island",
-      "description": "Craft or collect all forms of Cinnabar, Polished Cinnabar, and Cinnabar Bricks",
+      "mc_path": "blazeandcave:building/ice_sculptor",
+      "title": "Ice Sculptor",
+      "description": "Craft or collect all forms of Packed Ice Bricks and Chiseled Packed Ice",
       "frame": "task",
-      "icon_id": "minecraft:polished_cinnabar",
+      "icon_id": "minecraft:packed_ice_bricks",
       "tier": "task"
     },
     "rewards": {
@@ -17717,11 +18214,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/fake_stronghold",
     "parent": {
-      "mc_path": "blazeandcave:building/rock_polish",
-      "title": "Rock Polish",
-      "description": "Craft every type of polished block",
+      "mc_path": "blazeandcave:building/its_original_form",
+      "title": "Its original form",
+      "description": "Use your furnace to smelt cobblestone back into stone",
       "frame": "task",
-      "icon_id": "minecraft:polished_diorite",
+      "icon_id": "minecraft:stone",
       "tier": "task"
     },
     "rewards": {
@@ -17816,6 +18313,28 @@
       "command_type": "add",
       "blocks_bacap": 0.8,
       "blocks_bacaped": 0.4
+    }
+  },
+  {
+    "title": "Granite Grinder",
+    "description": "Craft or collect a stack of all forms of Granite",
+    "frame": "goal",
+    "icon_id": "minecraft:polished_granite",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/granite_grinder",
+    "parent": {
+      "mc_path": "blazeandcave:building/diorite_digger",
+      "title": "Diorite Digger",
+      "description": "Craft or collect a stack of all forms of Diorite",
+      "frame": "goal",
+      "icon_id": "minecraft:polished_diorite",
+      "tier": "goal"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1.5,
+      "blocks_bacaped": 1
     }
   },
   {
@@ -17995,6 +18514,28 @@
     }
   },
   {
+    "title": "Ice Sculptor",
+    "description": "Craft or collect all forms of Packed Ice Bricks and Chiseled Packed Ice",
+    "frame": "task",
+    "icon_id": "minecraft:packed_ice_bricks",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/ice_sculptor",
+    "parent": {
+      "mc_path": "blazeandcave:building/fake_igloo",
+      "title": "Fake Igloo",
+      "description": "Craft or collect all forms of Snow Bricks",
+      "frame": "task",
+      "icon_id": "minecraft:snow_bricks",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 2.5,
+      "blocks_bacaped": 2
+    }
+  },
+  {
     "title": "Insomniac",
     "description": "Go 30 days without sleep",
     "frame": "challenge",
@@ -18069,12 +18610,12 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/its_original_form",
     "parent": {
-      "mc_path": "blazeandcave:building/rock_collection",
-      "title": "Rock Collection",
-      "description": "Collect all the types of rocks",
+      "mc_path": "blazeandcave:building/root",
+      "title": "Building",
+      "description": "Your only limit is your imagination... and resources",
       "frame": "task",
-      "icon_id": "minecraft:granite",
-      "tier": "task"
+      "icon_id": "minecraft:oak_planks",
+      "tier": "root"
     },
     "rewards": {
       "command_type": "add",
@@ -18333,11 +18874,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/no_chain_no_gain",
     "parent": {
-      "mc_path": "blazeandcave:building/fake_fortress",
-      "title": "Fake fortress",
-      "description": "Craft or collect all forms of nether brick and red nether brick",
+      "mc_path": "blazeandcave:building/jailhouse_block",
+      "title": "Jailhouse Block",
+      "description": "Craft or find iron bars",
       "frame": "task",
-      "icon_id": "minecraft:red_nether_bricks",
+      "icon_id": "minecraft:iron_bars",
       "tier": "task"
     },
     "rewards": {
@@ -18613,18 +19154,18 @@
   {
     "title": "Rock Collection",
     "description": "Collect all the types of rocks",
-    "frame": "task",
+    "frame": "goal",
     "icon_id": "minecraft:granite",
-    "tier": "task",
+    "tier": "goal",
     "tab": "building",
     "mc_path": "blazeandcave:building/rock_collection",
     "parent": {
-      "mc_path": "blazeandcave:building/root",
-      "title": "Building",
-      "description": "Your only limit is your imagination... and resources",
+      "mc_path": "blazeandcave:building/fake_stronghold",
+      "title": "Fake stronghold",
+      "description": "Craft or collect all forms of normal, cracked, mossy and chiseled stone bricks",
       "frame": "task",
-      "icon_id": "minecraft:oak_planks",
-      "tier": "root"
+      "icon_id": "minecraft:cracked_stone_bricks",
+      "tier": "task"
     },
     "rewards": {
       "command_type": "add",
@@ -18635,18 +19176,18 @@
   {
     "title": "Rock Polish",
     "description": "Craft every type of polished block",
-    "frame": "task",
+    "frame": "goal",
     "icon_id": "minecraft:polished_diorite",
-    "tier": "task",
+    "tier": "goal",
     "tab": "building",
     "mc_path": "blazeandcave:building/rock_polish",
     "parent": {
       "mc_path": "blazeandcave:building/rock_collection",
       "title": "Rock Collection",
       "description": "Collect all the types of rocks",
-      "frame": "task",
+      "frame": "goal",
       "icon_id": "minecraft:granite",
-      "tier": "task"
+      "tier": "goal"
     },
     "rewards": {
       "command_type": "add",
@@ -18955,6 +19496,28 @@
     }
   },
   {
+    "title": "Strawman Fallacy",
+    "description": "Use a Straw Bed to sleep through the night",
+    "frame": "task",
+    "icon_id": "minecraft:straw_bed",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/strawman_fallacy",
+    "parent": {
+      "mc_path": "blazeandcave:building/change_of_sheets",
+      "title": "Change of Sheets",
+      "description": "Dye your bed a different color than white",
+      "frame": "task",
+      "icon_id": "minecraft:light_blue_bed",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.2,
+      "blocks_bacaped": 0.1
+    }
+  },
+  {
     "title": "Stripper",
     "description": "Strip the bark off every type of log, stem, and bamboo block",
     "frame": "goal",
@@ -18996,6 +19559,28 @@
       "command_type": "add",
       "blocks_bacap": 0.1,
       "blocks_bacaped": 0.08
+    }
+  },
+  {
+    "title": "Taking a Break",
+    "description": "Craft a Cushion and take a seat",
+    "frame": "task",
+    "icon_id": "minecraft:white_cushion",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/taking_a_break",
+    "parent": {
+      "mc_path": "blazeandcave:building/change_of_sheets",
+      "title": "Change of Sheets",
+      "description": "Dye your bed a different color than white",
+      "frame": "task",
+      "icon_id": "minecraft:light_blue_bed",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
     }
   },
   {
@@ -19065,6 +19650,28 @@
     }
   },
   {
+    "title": "The Last Straw",
+    "description": "Use 100 Straw Beds",
+    "frame": "goal",
+    "icon_id": "minecraft:wheat",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/the_last_straw",
+    "parent": {
+      "mc_path": "blazeandcave:building/strawman_fallacy",
+      "title": "Strawman Fallacy",
+      "description": "Use a Straw Bed to sleep through the night",
+      "frame": "task",
+      "icon_id": "minecraft:straw_bed",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 3.5,
+      "blocks_bacaped": 2
+    }
+  },
+  {
     "title": "The Rainbow You Always Wanted",
     "description": "Craft all 16 colors of concrete",
     "frame": "goal",
@@ -19117,11 +19724,11 @@
     "tab": "building",
     "mc_path": "blazeandcave:building/the_smell_of_rotten_eggs",
     "parent": {
-      "mc_path": "blazeandcave:building/deepslate_conspiracy",
-      "title": "Deepslate Conspiracy",
-      "description": "Craft all forms of Deepslate, Polished Deepslate, Deepslate Bricks and Deepslate Tiles",
+      "mc_path": "blazeandcave:building/deep_substrate_foliated_calcite",
+      "title": "Deep Substrate Foliated Calcite",
+      "description": "Craft or collect all forms of Calcite, Polished Calcite and Polished Calcite Bricks",
       "frame": "task",
-      "icon_id": "minecraft:deepslate_tiles",
+      "icon_id": "minecraft:calcite_pillar",
       "tier": "task"
     },
     "rewards": {
@@ -19263,6 +19870,28 @@
     }
   },
   {
+    "title": "We're Gonna Make You Poplar!",
+    "description": "Craft every item made out of poplar wood",
+    "frame": "goal",
+    "icon_id": "minecraft:poplar_sapling",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/were_gonna_make_you_poplar",
+    "parent": {
+      "mc_path": "blazeandcave:building/mangrove_master",
+      "title": "Mangrove Master",
+      "description": "Craft every item made out of mangrove wood",
+      "frame": "goal",
+      "icon_id": "minecraft:mangrove_propagule",
+      "tier": "goal"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 5,
+      "blocks_bacaped": 3
+    }
+  },
+  {
     "title": "What a pane",
     "description": "Craft some glass panes",
     "frame": "task",
@@ -19276,6 +19905,28 @@
       "description": "Smelt sand in a furnace to get glass",
       "frame": "task",
       "icon_id": "minecraft:glass",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
+    }
+  },
+  {
+    "title": "Why isn’t this rainbow?",
+    "description": "Name a cushion 'jeb_' and place it down",
+    "frame": "task",
+    "icon_id": "minecraft:purple_cushion",
+    "tier": "task",
+    "tab": "building",
+    "mc_path": "blazeandcave:building/why_isnt_this_rainbow",
+    "parent": {
+      "mc_path": "blazeandcave:building/taking_a_break",
+      "title": "Taking a Break",
+      "description": "Craft a Cushion and take a seat",
+      "frame": "task",
+      "icon_id": "minecraft:white_cushion",
       "tier": "task"
     },
     "rewards": {
@@ -19849,6 +20500,28 @@
     }
   },
   {
+    "title": "Jockey Jamboree",
+    "description": "Unite every kind of jockey mob in one place",
+    "frame": "challenge",
+    "icon_id": "minecraft:saddle",
+    "tier": "super_challenge",
+    "tab": "challenges",
+    "mc_path": "blazeandcave:challenges/jockey_jamboree",
+    "parent": {
+      "mc_path": "blazeandcave:challenges/i_am_loot",
+      "title": "I am Loot!",
+      "description": "Open up every type of loot chest",
+      "frame": "challenge",
+      "icon_id": "minecraft:chest",
+      "tier": "super_challenge"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 50,
+      "blocks_bacaped": 35
+    }
+  },
+  {
     "title": "Let's take it up a notch",
     "description": "Collect 64 Enchanted Golden Apples",
     "frame": "challenge",
@@ -20171,11 +20844,11 @@
     "tab": "challenges",
     "mc_path": "blazeandcave:challenges/the_world_is_ending",
     "parent": {
-      "mc_path": "blazeandcave:challenges/i_am_loot",
-      "title": "I am Loot!",
-      "description": "Open up every type of loot chest",
+      "mc_path": "blazeandcave:challenges/jockey_jamboree",
+      "title": "Jockey Jamboree",
+      "description": "Unite every kind of jockey mob in one place",
       "frame": "challenge",
-      "icon_id": "minecraft:chest",
+      "icon_id": "minecraft:saddle",
       "tier": "super_challenge"
     },
     "rewards": {
@@ -22481,6 +23154,28 @@
     }
   },
   {
+    "title": "An Autumnal Equinox",
+    "description": "Collect all colours of Poplar Leaves",
+    "frame": "task",
+    "icon_id": "minecraft:orange_poplar_leaves",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "blazeandcave:farming/an_autumnal_equinox",
+    "parent": {
+      "mc_path": "blazeandcave:farming/yay_deadbush",
+      "title": "Yay! Deadbush!",
+      "description": "Get a deadbush cause you're a noob",
+      "frame": "task",
+      "icon_id": "minecraft:dead_bush",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.2,
+      "blocks_bacaped": 0.1
+    }
+  },
+  {
     "title": "Aquatic Biofuel",
     "description": "Craft a dried kelp block for use as a great fuel source",
     "frame": "task",
@@ -23043,11 +23738,11 @@
     "tab": "farming",
     "mc_path": "blazeandcave:farming/mega_mushroom",
     "parent": {
-      "mc_path": "blazeandcave:farming/mushroom_mushroom",
-      "title": "Mushroom, Mushroom!",
-      "description": "Slurp some mushroom stew",
+      "mc_path": "blazeandcave:farming/sproing",
+      "title": "Sproing!",
+      "description": "Bounce on a Shelf Mushroom",
       "frame": "task",
-      "icon_id": "minecraft:mushroom_stew",
+      "icon_id": "minecraft:shelf_mushroom",
       "tier": "task"
     },
     "rewards": {
@@ -23089,7 +23784,7 @@
     "parent": {
       "mc_path": "blazeandcave:farming/shrooms",
       "title": "Shrooms",
-      "description": "Gather both types of mushroom",
+      "description": "Gather both Red and Brown Mushrooms",
       "frame": "task",
       "icon_id": "minecraft:red_mushroom",
       "tier": "task"
@@ -23255,6 +23950,28 @@
     }
   },
   {
+    "title": "Pumpkin Pastures",
+    "description": "Plant 20 Pumpkin Seeds in a Dappled Forest",
+    "frame": "goal",
+    "icon_id": "minecraft:pumpkin_seeds",
+    "tier": "goal",
+    "tab": "farming",
+    "mc_path": "blazeandcave:farming/pumpkin_pastures",
+    "parent": {
+      "mc_path": "blazeandcave:farming/unmasked",
+      "title": "Unmasked",
+      "description": "Shear the Pumpkin off of a Snow Golem to unveil their true face",
+      "frame": "task",
+      "icon_id": "minecraft:shears",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
+    }
+  },
+  {
     "title": "Farming",
     "description": "Hoe hoe hoe!",
     "frame": "task",
@@ -23292,7 +24009,7 @@
   },
   {
     "title": "Shrooms",
-    "description": "Gather both types of mushroom",
+    "description": "Gather both Red and Brown Mushrooms",
     "frame": "task",
     "icon_id": "minecraft:red_mushroom",
     "tier": "task",
@@ -23354,6 +24071,28 @@
       "command_type": "add",
       "blocks_bacap": 0.1,
       "blocks_bacaped": 0.08
+    }
+  },
+  {
+    "title": "Sproing!",
+    "description": "Bounce on a Shelf Mushroom",
+    "frame": "task",
+    "icon_id": "minecraft:shelf_mushroom",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "blazeandcave:farming/sproing",
+    "parent": {
+      "mc_path": "blazeandcave:farming/mushroom_mushroom",
+      "title": "Mushroom, Mushroom!",
+      "description": "Slurp some mushroom stew",
+      "frame": "task",
+      "icon_id": "minecraft:mushroom_stew",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.25,
+      "blocks_bacaped": 0.15
     }
   },
   {
@@ -23797,6 +24536,28 @@
     }
   },
   {
+    "title": "Aracold",
+    "description": "Defeat a Cave Spider while in an Ice Cave",
+    "frame": "goal",
+    "icon_id": "minecraft:spider_eye",
+    "tier": "goal",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/aracold",
+    "parent": {
+      "mc_path": "blazeandcave:mining/frostburn",
+      "title": "Frostburn",
+      "description": "Fall into lava while in an Ice Cave",
+      "frame": "task",
+      "icon_id": "minecraft:chiseled_packed_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.5,
+      "blocks_bacaped": 0.4
+    }
+  },
+  {
     "title": "Aww it broke!",
     "description": "Break your first tool",
     "frame": "task",
@@ -23959,11 +24720,11 @@
     "tab": "mining",
     "mc_path": "blazeandcave:mining/bottom_to_top",
     "parent": {
-      "mc_path": "blazeandcave:mining/rock_bottom",
-      "title": "Rock Bottom",
-      "description": "Dig down to the bottom of the world",
+      "mc_path": "blazeandcave:mining/spelunker",
+      "title": "Spelunker",
+      "description": "Discover every cave biome",
       "frame": "goal",
-      "icon_id": "minecraft:bedrock",
+      "icon_id": "minecraft:chainmail_helmet",
       "tier": "goal"
     },
     "rewards": {
@@ -24633,6 +25394,28 @@
     }
   },
   {
+    "title": "Frostburn",
+    "description": "Fall into lava while in an Ice Cave",
+    "frame": "task",
+    "icon_id": "minecraft:chiseled_packed_ice",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/frostburn",
+    "parent": {
+      "mc_path": "blazeandcave:mining/thinner_ice",
+      "title": "Thinner Ice!",
+      "description": "Stand on Brittle Ice that is about to break",
+      "frame": "task",
+      "icon_id": "minecraft:brittle_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.4,
+      "blocks_bacaped": 0.3
+    }
+  },
+  {
     "title": "Galileo Figaro",
     "description": "Zoom in on something using a Spyglass",
     "frame": "task",
@@ -24652,6 +25435,28 @@
       "command_type": "add",
       "blocks_bacap": 0.6,
       "blocks_bacaped": 0.2
+    }
+  },
+  {
+    "title": "Geothermal Spring",
+    "description": "Construct a constantly spurting geyser using Lava and Potent Sulfur",
+    "frame": "goal",
+    "icon_id": "minecraft:potent_sulfur",
+    "tier": "goal",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/geothermal_spring",
+    "parent": {
+      "mc_path": "blazeandcave:mining/stink_bomb",
+      "title": "Stink Bomb",
+      "description": "Get killed by an explosive Sulfur Cube",
+      "frame": "task",
+      "icon_id": "minecraft:chiseled_sulfur",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.2,
+      "blocks_bacaped": 0.1
     }
   },
   {
@@ -24696,6 +25501,28 @@
       "command_type": "add",
       "blocks_bacap": 2,
       "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "Glaciator",
+    "description": "Collect an Ice Crystal from an Ice Cave",
+    "frame": "task",
+    "icon_id": "minecraft:ice_crystal",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/glaciator",
+    "parent": {
+      "mc_path": "blazeandcave:mining/good_for_your_bones",
+      "title": "Good For Your Bones",
+      "description": "Mine some Calcite",
+      "frame": "task",
+      "icon_id": "minecraft:calcite",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
     }
   },
   {
@@ -24766,18 +25593,18 @@
   },
   {
     "title": "Good For Your Bones",
-    "description": "Mine some Calcite encasing an Amethyst Geode",
+    "description": "Mine some Calcite",
     "frame": "task",
     "icon_id": "minecraft:calcite",
     "tier": "task",
     "tab": "mining",
     "mc_path": "blazeandcave:mining/good_for_your_bones",
     "parent": {
-      "mc_path": "blazeandcave:mining/gi_geode",
-      "title": "G.I. Geode",
-      "description": "Find an Amethyst Geode and mine an Amethyst Cluster",
+      "mc_path": "blazeandcave:mining/heart_of_darkness",
+      "title": "Heart of Darkness",
+      "description": "Submerge yourself in complete darkness",
       "frame": "task",
-      "icon_id": "minecraft:amethyst_cluster",
+      "icon_id": "minecraft:black_concrete_powder",
       "tier": "task"
     },
     "rewards": {
@@ -24993,11 +25820,11 @@
     "tab": "mining",
     "mc_path": "blazeandcave:mining/i_yearned_for_the_mines",
     "parent": {
-      "mc_path": "blazeandcave:mining/spelunker",
-      "title": "Spelunker",
-      "description": "Discover every cave biome",
+      "mc_path": "blazeandcave:mining/rock_bottom",
+      "title": "Rock Bottom",
+      "description": "Dig down to the bottom of the world",
       "frame": "goal",
-      "icon_id": "minecraft:chainmail_helmet",
+      "icon_id": "minecraft:bedrock",
       "tier": "goal"
     },
     "rewards": {
@@ -25791,6 +26618,28 @@
     }
   },
   {
+    "title": "Slide on By",
+    "description": "Have a cold Sulfur Cube produce Frosted Ice",
+    "frame": "goal",
+    "icon_id": "minecraft:blue_ice",
+    "tier": "goal",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/slide_on_by",
+    "parent": {
+      "mc_path": "blazeandcave:mining/truly_an_all_purpose_tool",
+      "title": "Truly an all-purpose tool",
+      "description": "Use Shears to remove the block from inside a Sulfur Cube",
+      "frame": "task",
+      "icon_id": "minecraft:shears",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1,
+      "blocks_bacaped": 0.75
+    }
+  },
+  {
     "title": "Sly Copper: The Copper Heist",
     "description": "Collect a stack of every oxidizing stage of Copper Blocks, Chiseled Copper, and Cut Copper Blocks, Slabs and Stairs, including all of their waxed variants",
     "frame": "challenge",
@@ -25843,11 +26692,11 @@
     "tab": "mining",
     "mc_path": "blazeandcave:mining/spelunker",
     "parent": {
-      "mc_path": "minecraft:story/mine_stone",
-      "title": "Stone Age",
-      "description": "Mine stone with your new pickaxe",
+      "mc_path": "blazeandcave:mining/deep_slate_nine",
+      "title": "Deep Slate Nine",
+      "description": "Mine deep enough that the stone darkens",
       "frame": "task",
-      "icon_id": "minecraft:wooden_pickaxe",
+      "icon_id": "minecraft:deepslate",
       "tier": "task"
     },
     "rewards": {
@@ -26077,6 +26926,28 @@
     }
   },
   {
+    "title": "Thinner Ice!",
+    "description": "Stand on Brittle Ice that is about to break",
+    "frame": "task",
+    "icon_id": "minecraft:brittle_ice",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "blazeandcave:mining/thinner_ice",
+    "parent": {
+      "mc_path": "blazeandcave:mining/glaciator",
+      "title": "Glaciator",
+      "description": "Collect an Ice Crystal from an Ice Cave",
+      "frame": "task",
+      "icon_id": "minecraft:ice_crystal",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.1,
+      "blocks_bacaped": 0.05
+    }
+  },
+  {
     "title": "This Dirt is Dirtier",
     "description": "Dig through some Rooted Dirt beneath an Azalea Tree so you can find a Lush Cave",
     "frame": "task",
@@ -26085,11 +26956,11 @@
     "tab": "mining",
     "mc_path": "blazeandcave:mining/this_dirt_is_dirtier",
     "parent": {
-      "mc_path": "minecraft:story/mine_stone",
-      "title": "Stone Age",
-      "description": "Mine stone with your new pickaxe",
+      "mc_path": "blazeandcave:mining/heart_of_darkness",
+      "title": "Heart of Darkness",
+      "description": "Submerge yourself in complete darkness",
       "frame": "task",
-      "icon_id": "minecraft:wooden_pickaxe",
+      "icon_id": "minecraft:black_concrete_powder",
       "tier": "task"
     },
     "rewards": {
@@ -26372,7 +27243,7 @@
   },
   {
     "title": "Baby, baby, baby noo!!",
-    "description": "Kill one of each of a baby zombie, zombie villager, husk, drowned and zombie pigman",
+    "description": "Kill one of each type of baby zombie",
     "frame": "goal",
     "icon_id": "minecraft:lever",
     "tier": "goal",
@@ -26539,7 +27410,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/melting",
       "title": "Melting",
-      "description": "Bring a stray to a desert biome and then kill it",
+      "description": "Bring a Stray or Frostbite to a Desert biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:sand",
       "tier": "challenge"
@@ -26671,7 +27542,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/freezing",
       "title": "Freezing",
-      "description": "Bring a husk to a tundra biome and then kill it",
+      "description": "Bring a Husk or Parched to a snowy biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:snow_block",
       "tier": "challenge"
@@ -26851,7 +27722,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/freezing",
       "title": "Freezing",
-      "description": "Bring a husk to a tundra biome and then kill it",
+      "description": "Bring a Husk or Parched to a snowy biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:snow_block",
       "tier": "challenge"
@@ -26864,7 +27735,7 @@
   },
   {
     "title": "Freezing",
-    "description": "Bring a husk to a tundra biome and then kill it",
+    "description": "Bring a Husk or Parched to a snowy biome and then kill it",
     "frame": "challenge",
     "icon_id": "minecraft:snow_block",
     "tier": "challenge",
@@ -27061,28 +27932,6 @@
     }
   },
   {
-    "title": "Jockey Jamboree",
-    "description": "Unite every kind of jockey mob in one place",
-    "frame": "challenge",
-    "icon_id": "minecraft:saddle",
-    "tier": "hidden",
-    "tab": "monsters",
-    "mc_path": "blazeandcave:monsters/jockey_jamboree",
-    "parent": {
-      "mc_path": "blazeandcave:monsters/absolute_cinema",
-      "title": "Absolute Cinema",
-      "description": "Defeat a Chicken Jockey in a Woodland Mansion",
-      "frame": "challenge",
-      "icon_id": "minecraft:player_head",
-      "tier": "challenge"
-    },
-    "rewards": {
-      "command_type": "add",
-      "blocks_bacap": 50,
-      "blocks_bacaped": 35
-    }
-  },
-  {
     "title": "Keep Your Distance",
     "description": "Kill a Creeper with arrows",
     "frame": "task",
@@ -27172,7 +28021,7 @@
   },
   {
     "title": "Melting",
-    "description": "Bring a stray to a desert biome and then kill it",
+    "description": "Bring a Stray or Frostbite to a Desert biome and then kill it",
     "frame": "challenge",
     "icon_id": "minecraft:sand",
     "tier": "challenge",
@@ -27234,6 +28083,28 @@
       "command_type": "add",
       "blocks_bacap": 6,
       "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "Mr. Freeze",
+    "description": "Kill a Frostbite",
+    "frame": "task",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "task",
+    "tab": "monsters",
+    "mc_path": "blazeandcave:monsters/mr_freeze",
+    "parent": {
+      "mc_path": "blazeandcave:monsters/desert_nomad",
+      "title": "Desert Nomad",
+      "description": "Kill a husk",
+      "frame": "task",
+      "icon_id": "minecraft:dead_bush",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.2,
+      "blocks_bacaped": 0.1
     }
   },
   {
@@ -27475,7 +28346,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/baby_baby_baby_noo",
       "title": "Baby, baby, baby noo!!",
-      "description": "Kill one of each of a baby zombie, zombie villager, husk, drowned and zombie pigman",
+      "description": "Kill one of each type of baby zombie",
       "frame": "goal",
       "icon_id": "minecraft:lever",
       "tier": "goal"
@@ -27709,7 +28580,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/melting",
       "title": "Melting",
-      "description": "Bring a stray to a desert biome and then kill it",
+      "description": "Bring a Stray or Frostbite to a Desert biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:sand",
       "tier": "challenge"
@@ -27753,7 +28624,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/freezing",
       "title": "Freezing",
-      "description": "Bring a husk to a tundra biome and then kill it",
+      "description": "Bring a Husk or Parched to a snowy biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:snow_block",
       "tier": "challenge"
@@ -27949,12 +28820,12 @@
     "tab": "monsters",
     "mc_path": "blazeandcave:monsters/the_wicked_witch_of_the_west",
     "parent": {
-      "mc_path": "blazeandcave:monsters/jockey_jamboree",
-      "title": "Jockey Jamboree",
-      "description": "Unite every kind of jockey mob in one place",
+      "mc_path": "blazeandcave:monsters/absolute_cinema",
+      "title": "Absolute Cinema",
+      "description": "Defeat a Chicken Jockey in a Woodland Mansion",
       "frame": "challenge",
-      "icon_id": "minecraft:saddle",
-      "tier": "hidden"
+      "icon_id": "minecraft:player_head",
+      "tier": "challenge"
     },
     "rewards": {
       "command_type": "add",
@@ -27993,11 +28864,11 @@
     "tab": "monsters",
     "mc_path": "blazeandcave:monsters/trick_or_treat",
     "parent": {
-      "mc_path": "blazeandcave:monsters/desert_nomad",
-      "title": "Desert Nomad",
-      "description": "Kill a husk",
+      "mc_path": "blazeandcave:monsters/mr_freeze",
+      "title": "Mr. Freeze",
+      "description": "Kill a Frostbite",
       "frame": "task",
-      "icon_id": "minecraft:dead_bush",
+      "icon_id": "minecraft:ice_ball",
       "tier": "task"
     },
     "rewards": {
@@ -28169,11 +29040,11 @@
     "tab": "monsters",
     "mc_path": "blazeandcave:monsters/zombie_slayer",
     "parent": {
-      "mc_path": "blazeandcave:monsters/desert_nomad",
-      "title": "Desert Nomad",
-      "description": "Kill a husk",
+      "mc_path": "blazeandcave:monsters/mr_freeze",
+      "title": "Mr. Freeze",
+      "description": "Kill a Frostbite",
       "frame": "task",
-      "icon_id": "minecraft:dead_bush",
+      "icon_id": "minecraft:ice_ball",
       "tier": "task"
     },
     "rewards": {
@@ -28290,6 +29161,28 @@
       "command_type": "add",
       "blocks_bacap": 0.6,
       "blocks_bacaped": 0.3
+    }
+  },
+  {
+    "title": "Balloon Battle",
+    "description": "Slay a Ghast while riding a Happy Ghast",
+    "frame": "goal",
+    "icon_id": "minecraft:white_wool",
+    "tier": "goal",
+    "tab": "nether",
+    "mc_path": "blazeandcave:nether/balloon_battle",
+    "parent": {
+      "mc_path": "blazeandcave:nether/lead_zeppelin",
+      "title": "Lead Zeppelin",
+      "description": "Attach a Boat to a Happy Ghast using a Lead",
+      "frame": "task",
+      "icon_id": "minecraft:lead",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 1,
+      "blocks_bacaped": 0.8
     }
   },
   {
@@ -28455,8 +29348,8 @@
     "tab": "nether",
     "mc_path": "blazeandcave:nether/collateral_damage",
     "parent": {
-      "mc_path": "blazeandcave:nether/pillow_fight",
-      "title": "Pillow Fight",
+      "mc_path": "blazeandcave:nether/balloon_battle",
+      "title": "Balloon Battle",
       "description": "Slay a Ghast while riding a Happy Ghast",
       "frame": "goal",
       "icon_id": "minecraft:white_wool",
@@ -29489,28 +30382,6 @@
     }
   },
   {
-    "title": "Pillow Fight",
-    "description": "Slay a Ghast while riding a Happy Ghast",
-    "frame": "goal",
-    "icon_id": "minecraft:white_wool",
-    "tier": "goal",
-    "tab": "nether",
-    "mc_path": "blazeandcave:nether/pillow_fight",
-    "parent": {
-      "mc_path": "blazeandcave:nether/lead_zeppelin",
-      "title": "Lead Zeppelin",
-      "description": "Attach a Boat to a Happy Ghast using a Lead",
-      "frame": "task",
-      "icon_id": "minecraft:lead",
-      "tier": "task"
-    },
-    "rewards": {
-      "command_type": "add",
-      "blocks_bacap": 0.35,
-      "blocks_bacaped": 0.25
-    }
-  },
-  {
     "title": "Polar Opposites",
     "description": "Start freezing in the Nether",
     "frame": "goal",
@@ -30171,6 +31042,28 @@
     }
   },
   {
+    "title": "Brain Freeze!",
+    "description": "Drink a Potion of Freezing",
+    "frame": "task",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "blazeandcave:potion/brain_freeze",
+    "parent": {
+      "mc_path": "blazeandcave:potion/super_strength",
+      "title": "Super Strength",
+      "description": "Brew a Strength Potion for cheating on weightlifting",
+      "frame": "task",
+      "icon_id": "minecraft:blaze_powder",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.5,
+      "blocks_bacaped": 0.3
+    }
+  },
+  {
     "title": "Death by Magic",
     "description": "Kill a mob with a splash potion",
     "frame": "task",
@@ -30234,6 +31127,28 @@
       "command_type": "add",
       "blocks_bacap": 5,
       "blocks_bacaped": 2
+    }
+  },
+  {
+    "title": "Freeze Ray!",
+    "description": "Shoot a mob with an Arrow of Freezing",
+    "frame": "task",
+    "icon_id": "minecraft:tipped_arrow",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "blazeandcave:potion/freeze_ray",
+    "parent": {
+      "mc_path": "blazeandcave:potion/brain_freeze",
+      "title": "Brain Freeze!",
+      "description": "Drink a Potion of Freezing",
+      "frame": "task",
+      "icon_id": "minecraft:ice_ball",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.4,
+      "blocks_bacaped": 0.25
     }
   },
   {
@@ -33444,12 +34359,12 @@
     "tab": "weaponry",
     "mc_path": "blazeandcave:weaponry/egging_dude",
     "parent": {
-      "mc_path": "blazeandcave:weaponry/root",
-      "title": "Weaponry",
-      "description": "Weapons of choice for combat",
+      "mc_path": "blazeandcave:weaponry/snowball_fight",
+      "title": "Snowball Fight",
+      "description": "The spirit of Christmas... quickly drowned out by a battle",
       "frame": "task",
-      "icon_id": "minecraft:stone_sword",
-      "tier": "root"
+      "icon_id": "minecraft:snowball",
+      "tier": "task"
     },
     "rewards": {
       "command_type": "add",
@@ -33591,6 +34506,28 @@
       "command_type": "add",
       "blocks_bacap": 0.4,
       "blocks_bacaped": 0.3
+    }
+  },
+  {
+    "title": "Ice Ball Coming Up!",
+    "description": "Throw an Ice Ball at something",
+    "frame": "task",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "task",
+    "tab": "weaponry",
+    "mc_path": "blazeandcave:weaponry/ice_ball_coming_up",
+    "parent": {
+      "mc_path": "blazeandcave:weaponry/snowball_fight",
+      "title": "Snowball Fight",
+      "description": "The spirit of Christmas... quickly drowned out by a battle",
+      "frame": "task",
+      "icon_id": "minecraft:snowball",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.2,
+      "blocks_bacaped": 0.1
     }
   },
   {
@@ -33833,6 +34770,28 @@
       "command_type": "add",
       "blocks_bacap": 0.7,
       "blocks_bacaped": 0.2
+    }
+  },
+  {
+    "title": "Pillow Fight!",
+    "description": "Defeat a mob where both you and it are wielding a cushion",
+    "frame": "task",
+    "icon_id": "minecraft:red_cushion",
+    "tier": "task",
+    "tab": "weaponry",
+    "mc_path": "blazeandcave:weaponry/pillow_fight",
+    "parent": {
+      "mc_path": "blazeandcave:weaponry/rock_paper_shears",
+      "title": "Rock, Paper, Shears!",
+      "description": "Beat a zombie at rock, paper, shears",
+      "frame": "task",
+      "icon_id": "minecraft:shears",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.5,
+      "blocks_bacaped": 0.3
     }
   },
   {
@@ -34830,11 +35789,11 @@
     "tab": "adventure",
     "mc_path": "minecraft:adventure/play_jukebox_in_meadows",
     "parent": {
-      "mc_path": "blazeandcave:adventure/music_to_my_ears",
-      "title": "Music To My Ears",
-      "description": "Play a music disc in a jukebox",
+      "mc_path": "blazeandcave:adventure/mixtape_maker",
+      "title": "Mixtape Maker",
+      "description": "Place a Chest on top of a Jukebox so you can make a playlist",
       "frame": "task",
-      "icon_id": "minecraft:music_disc_cat",
+      "icon_id": "minecraft:chest",
       "tier": "task"
     },
     "rewards": {
@@ -35361,6 +36320,28 @@
       "command_type": "add",
       "blocks_bacap": 0.6,
       "blocks_bacaped": 0.5
+    }
+  },
+  {
+    "title": "What Goes Around Comes Around",
+    "description": "Kill a Frostbite using an Ice Ball",
+    "frame": "goal",
+    "icon_id": "minecraft:brittle_ice",
+    "tier": "goal",
+    "tab": "weaponry",
+    "mc_path": "minecraft:adventure/what_goes_around_comes_around",
+    "parent": {
+      "mc_path": "blazeandcave:weaponry/ice_ball_coming_up",
+      "title": "Ice Ball Coming Up!",
+      "description": "Throw an Ice Ball at something",
+      "frame": "task",
+      "icon_id": "minecraft:ice_ball",
+      "tier": "task"
+    },
+    "rewards": {
+      "command_type": "add",
+      "blocks_bacap": 0.3,
+      "blocks_bacaped": 0.2
     }
   },
   {
