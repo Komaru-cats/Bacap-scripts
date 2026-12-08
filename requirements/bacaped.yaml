@@ -1225,7 +1225,7 @@ bacaped:nether/the_infernal_cauldron:
   default: 
 
 bacaped:end/star_fisherman:
-  default:
+  default: 
 
 bacaped:nether/big_pig_adventure:
   default: Visit Fortress, Ruined Portal, Bastion, Nether Wastes, Crimson Forest, Warped Forest, Soul Sand Valley, Basalt Deltas without dismounting from the Pig
@@ -1361,4 +1361,43 @@ bacaped:animal/exemplary_worker:
   default: 
 
 bacaped:animal/forbidden_flower:
-  default:
+  default: 
+
+bacaped:potion/thermal_shock:
+  default: 
+
+bacaped:potion/the_cold_never_bothered_me:
+  default: 
+
+bacaped:adventure/the_great_outdoors:
+  default: 'Visit Abandoned Camps in these biomes: Bamboo Jungle, Birch Forest, Cherry Grove, Dappled Forest, Flower Forest, Forest, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Pale Garden, Savanna, Taiga, Sparse Jungle, Swamp, Taiga, Windswept Forest, Wooded Badlands'
+
+bacaped:building/home_away_from_home:
+  default: 
+
+bacaped:farming/a_fungal_feast:
+  default: 
+
+bacaped:mining/industrial_refrigeration:
+  default: 
+
+bacaped:weaponry/cryo_artillery:
+  default: 
+
+bacaped:farming/bouncy_biology:
+  default: 
+
+bacaped:mining/something_beneath_us:
+  default: 
+
+bacaped:potion/cold_blooded_killer:
+  default: 'Kill Blaze, Strider, Magma Cube while they are affected by Freezing'
+
+bacaped:farming/natures_slot_machine:
+  default: 
+
+bacaped:weaponry/snowballs_big_brother:
+  default: 
+
+bacaped:mining/one_cube_power:
+  default: 
