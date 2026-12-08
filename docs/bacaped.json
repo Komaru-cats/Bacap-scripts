@@ -1176,6 +1176,35 @@
     }
   },
   {
+    "title": "The Great Outdoors",
+    "description": "Visit all types of Abandoned Camps",
+    "frame": "challenge",
+    "icon_id": "minecraft:brown_cushion",
+    "tier": "challenge",
+    "tab": "adventure",
+    "mc_path": "bacaped:adventure/the_great_outdoors",
+    "parent": {
+      "mc_path": "blazeandcave:adventure/the_wolves_got_em",
+      "title": "The wolves got 'em",
+      "description": "Find an Abandoned Camp",
+      "frame": "task",
+      "icon_id": "minecraft:campfire",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 200,
+      "items": [
+        {
+          "id": "minecraft:straw_bed",
+          "count": 18
+        }
+      ]
+    },
+    "requirements": {
+      "default": "Visit Abandoned Camps in these biomes: Bamboo Jungle, Birch Forest, Cherry Grove, Dappled Forest, Flower Forest, Forest, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Pale Garden, Savanna, Taiga, Sparse Jungle, Swamp, Taiga, Windswept Forest, Wooded Badlands"
+    }
+  },
+  {
     "title": "The Hardest and Unfairest One Yet",
     "description": "Open the Bonus Chest",
     "frame": "challenge",
@@ -3526,6 +3555,26 @@
     }
   },
   {
+    "title": "Glacial Architect",
+    "description": "Place 200 blocks of Blue Ice",
+    "frame": "goal",
+    "icon_id": "minecraft:blue_ice",
+    "tier": "goal",
+    "tab": "biomes",
+    "mc_path": "bacaped:biomes/glacial_architect",
+    "parent": {
+      "mc_path": "blazeandcave:biomes/thick_ice",
+      "title": "Thick Ice!",
+      "description": "Craft or mine a blue ice block from an iceberg",
+      "frame": "task",
+      "icon_id": "minecraft:blue_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 30
+    }
+  },
+  {
     "title": "Good Dreams!",
     "description": "Sleep in each type of surface biome in the Overworld",
     "frame": "challenge",
@@ -3615,26 +3664,6 @@
           "unbreakable": false
         }
       ]
-    }
-  },
-  {
-    "title": "Ice Sculptor",
-    "description": "Place 200 blocks of Blue Ice",
-    "frame": "goal",
-    "icon_id": "minecraft:blue_ice",
-    "tier": "goal",
-    "tab": "biomes",
-    "mc_path": "bacaped:biomes/ice_sculptor",
-    "parent": {
-      "mc_path": "blazeandcave:biomes/thick_ice",
-      "title": "Thick Ice!",
-      "description": "Craft or mine a blue ice block from an iceberg",
-      "frame": "task",
-      "icon_id": "minecraft:blue_ice",
-      "tier": "task"
-    },
-    "rewards": {
-      "experience": 30
     }
   },
   {
@@ -3926,7 +3955,7 @@
   },
   {
     "title": "Unite Storm",
-    "description": "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear and a Goat in a Snow biome during snowfall (have them all within 16 blocks of you)",
+    "description": "Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear, a Goat and a Frostbite in a Snow biome during snowfall (have them all within 16 blocks of you)",
     "frame": "challenge",
     "icon_id": "minecraft:light_blue_dye",
     "tier": "challenge",
@@ -4085,6 +4114,32 @@
     },
     "requirements": {
       "default": "Smelt the following in a Blast Furnace: Coal Ore, Deepslate Coal Ore, Copper Ore, Deepslate Copper Ore, Raw Copper, Iron Ore, Deepslate Iron Ore, Raw Iron, Gold Ore, Deepslate Gold Ore, Nether Gold Ore, Raw Gold, Redstone Ore, Deepslate Redstone Ore, Lapis Lazuli Ore, Deepslate Lapis Lazuli Ore, Diamond Ore, Deepslate Diamond Ore, Emerald Ore, Nether Quartz Ore, Ancient Debris, and any Iron, Golden, or Copper item into nuggets"
+    }
+  },
+  {
+    "title": "Home Away from Home",
+    "description": "Preserve your respawn point by sleeping in a Straw Bed at least 10,000 blocks away from it",
+    "frame": "goal",
+    "icon_id": "minecraft:compass",
+    "tier": "goal",
+    "tab": "building",
+    "mc_path": "bacaped:building/home_away_from_home",
+    "parent": {
+      "mc_path": "blazeandcave:building/strawman_fallacy",
+      "title": "Strawman Fallacy",
+      "description": "Use a Straw Bed to sleep through the night",
+      "frame": "task",
+      "icon_id": "minecraft:straw_bed",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 35,
+      "items": [
+        {
+          "id": "minecraft:straw_bed",
+          "count": 3
+        }
+      ]
     }
   },
   {
@@ -4501,7 +4556,7 @@
       ]
     },
     "requirements": {
-      "default": "Kill a Bogged, Zombie, Zombie Horse, Zombie Nautilus, Drowned, Husk, Camel Husk, Phantom, Skeleton, Skeleton Horse, Stray, Parched, Wither Skeleton, Zombie Villager, Zombified Piglin and Zoglin with a single firework rocket"
+      "default": "Kill a Bogged, Zombie, Zombie Horse, Zombie Nautilus, Drowned, Husk, Camel Husk, Phantom, Skeleton, Skeleton Horse, Stray, Parched, Wither Skeleton, Zombie Villager, Zombified Piglin, Frostbite and Zoglin with a single firework rocket"
     }
   },
   {
@@ -4725,7 +4780,7 @@
     "parent": {
       "mc_path": "bacaped:challenges/what_a_stupid_purchase",
       "title": "What a Stupid Purchase",
-      "description": "Buy Pointed Dripstone or Sulfur Spike from a Wandering Trader in its native caves",
+      "description": "Buy Pointed Dripstone, Sulfur Spike or Icicle from a Wandering Trader in its native caves",
       "frame": "challenge",
       "icon_id": "minecraft:pointed_dripstone",
       "tier": "super_challenge"
@@ -4860,7 +4915,7 @@
       ]
     },
     "requirements": {
-      "default": "Collect all types of mobs from their dimension in each dimension within 128 blocks of you. Overworld Mobs: Allay, Armadillo, Axolotl, Bat, Camel, Cat, Chicken, Cod, Cow, Donkey, Frog, Glow Squid, Horse, Mooshroom, Mule, Ocelot, Parrot, Pig, Pufferfish, Rabbit, Salmon, Sheep, Skeleton Horse, Sniffer, Snow Golem, Squid, Tadpole, Tropical Fish, Turtle, Villager, Wandering Trader, Bee, Cave Spider, Dolphin, Drowned, Fox, Goat, Iron Golem, Llama, Panda, Polar Bear, Spider, Trader Llama, Wolf, Bogged, Breeze, Creeper, Elder Guardian, Evoker, Guardian, Husk, Phantom, Pillager, Ravager, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Warden, Witch, Zombie, Zombie Villager, Creaking\nNether Mobs: Strider, Zombified Piglin, Blaze, Magma Cube, Piglin Brute, Wither Skeleton, Zoglin, Hoglin, Wither\nEnd Mobs: Enderman, Endermite, Shulker, Ender Dragon"
+      "default": "Collect all types of mobs from their dimension in each dimension within 128 blocks of you.\nOverworld Mobs: Allay, Armadillo, Axolotl, Bat, Bee, Bogged, Breeze, Camel, Camel Husk, Cat, Cave Spider, Chicken, Cod, Copper Golem, Cow, Creaking, Creeper, Dolphin, Donkey, Drowned, Elder Guardian, Evoker, Fox, Frog, Frostbite, Glow Squid, Goat, Guardian, Horse, Husk, Iron Golem, Llama, Mooshroom, Mule, Nautilus, Ocelot, Panda, Parched, Parrot, Phantom, Pig, Pillager, Polar Bear, Pufferfish, Rabbit, Ravager, Salmon, Sheep, Silverfish, Skeleton, Skeleton Horse, Slime, Sniffer, Snow Golem, Spider, Squid, Stray, Sulfur Cube, Tadpole, Trader Llama, Tropical Fish, Turtle, Vex, Villager, Vindicator, Wandering Trader, Warden, Witch, Wolf, Zombie, Zombie Horse, Zombie Nautilus, Zombie Villager\nNether Mobs: Blaze, Ghast, Happy Ghast, Hoglin, Magma Cube, Piglin, Piglin Brute, Strider, Wither, Wither Skeleton, Zoglin, Zombified Piglin\nEnd Mobs: Ender Dragon, Enderman, Endermite, Shulker"
     }
   },
   {
@@ -5042,7 +5097,7 @@
       ]
     },
     "requirements": {
-      "default": "Kill these mobs 25 times: Bat, Armadillo, Breeze, Bogged, Chicken, Cod, Cow, Mooshroom, Pig, Rabbit, Sheep, Salmon, Squid, Tropical Fish, Turtle, Villager, Pufferfish, Cave Spider, Enderman, Panda, Polar Bear, Spider, Zombified Piglin, Blaze, Creeper, Drowned, Elder Guardian, Endermite, Evoker, Ghast, Guardian, Husk, Magma Cube, Phantom, Pillager, Ravager, Shulker, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Witch, Wither Skeleton, Zombie Villager, Zombie, Cat, Donkey, Horse, Llama, Mule, Parrot, Trader Llama, Wolf, Dolphin, Fox, Ocelot, Iron Golem, Snow Golem, Wither, Bee, Piglin, Hoglin, Strider, Zoglin, Piglin Brute, Axolotl, Glow Squid, Goat, Frog, Tadpole, Allay, Warden, Camel, Sniffer, Ender Dragon, Creaking and kill a Wandering Trader and Skeleton Horse at least once"
+      "default": "Kill these mobs 25 times: Bat, Armadillo, Breeze, Bogged, Chicken, Cod, Cow, Mooshroom, Pig, Rabbit, Sheep, Salmon, Squid, Tropical Fish, Turtle, Villager, Pufferfish, Cave Spider, Enderman, Panda, Polar Bear, Spider, Zombified Piglin, Blaze, Creeper, Drowned, Elder Guardian, Endermite, Evoker, Ghast, Guardian, Husk, Magma Cube, Phantom, Pillager, Ravager, Shulker, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Witch, Wither Skeleton, Zombie Villager, Zombie, Cat, Donkey, Horse, Llama, Mule, Parrot, Trader Llama, Wolf, Dolphin, Fox, Ocelot, Iron Golem, Snow Golem, Wither, Bee, Piglin, Hoglin, Strider, Zoglin, Piglin Brute, Axolotl, Glow Squid, Goat, Frog, Tadpole, Allay, Warden, Camel, Sniffer, Ender Dragon, Creaking, Frostbite and kill a Wandering Trader and Skeleton Horse at least once"
     }
   },
   {
@@ -5458,7 +5513,7 @@
   },
   {
     "title": "What a Stupid Purchase",
-    "description": "Buy Pointed Dripstone or Sulfur Spike from a Wandering Trader in its native caves",
+    "description": "Buy Pointed Dripstone, Sulfur Spike or Icicle from a Wandering Trader in its native caves",
     "frame": "challenge",
     "icon_id": "minecraft:pointed_dripstone",
     "tier": "super_challenge",
@@ -6711,6 +6766,32 @@
     }
   },
   {
+    "title": "A Fungal Feast",
+    "description": "Craft Mushroom Stew using two Shelf Mushrooms",
+    "frame": "task",
+    "icon_id": "minecraft:mushroom_stew",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/a_fungal_feast",
+    "parent": {
+      "mc_path": "blazeandcave:farming/sproing",
+      "title": "Sproing!",
+      "description": "Bounce on a Shelf Mushroom",
+      "frame": "task",
+      "icon_id": "minecraft:shelf_mushroom",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 10,
+      "items": [
+        {
+          "id": "minecraft:shelf_mushroom",
+          "count": 4
+        }
+      ]
+    }
+  },
+  {
     "title": "Apple Addiction",
     "description": "Fill your inventory with Apples",
     "frame": "goal",
@@ -6764,6 +6845,26 @@
           "count": 10
         }
       ]
+    }
+  },
+  {
+    "title": "Bouncy Biology",
+    "description": "Use Bone Meal on a small Shelf Mushroom",
+    "frame": "task",
+    "icon_id": "minecraft:shelf_mushroom",
+    "tier": "task",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/bouncy_biology",
+    "parent": {
+      "mc_path": "bacaped:farming/failed_successfully",
+      "title": "Failed Successfully",
+      "description": "Use bone meal on Dry Grass",
+      "frame": "task",
+      "icon_id": "minecraft:short_dry_grass",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 10
     }
   },
   {
@@ -7105,6 +7206,64 @@
           "description": "A bit of coffee, home comfort, and one\nmore cookie – what could be better?",
           "title_color": "#9C5800",
           "unbreakable": false
+        }
+      ]
+    }
+  },
+  {
+    "title": "Nature's Slot Machine",
+    "description": "Grow three Poplar Trees in a row using Bone Meal, each with a different leaf color",
+    "frame": "goal",
+    "icon_id": "minecraft:player_head",
+    "player_head_data": {
+      "texture_hash": "de1c2a5c4d4c35fc3754295f39c333ef678bd2edad9c88f2d1680f149682"
+    },
+    "tier": "goal",
+    "tab": "farming",
+    "mc_path": "bacaped:farming/natures_slot_machine",
+    "parent": {
+      "mc_path": "blazeandcave:farming/an_autumnal_equinox",
+      "title": "An Autumnal Equinox",
+      "description": "Collect all colours of Poplar Leaves",
+      "frame": "task",
+      "icon_id": "minecraft:orange_poplar_leaves",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 50,
+      "trophies": [
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "title": "Crimson Seven",
+          "description": "One spin closer to fortune",
+          "title_color": "#A42720",
+          "unbreakable": false,
+          "player_head_data": {
+            "texture_hash": "af4e7a5cf5b5a4d2ff4fb0433b1a68751aa12e9a021d3918e92e219a953b"
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "title": "Golden Seven",
+          "description": "Luck is in the air.",
+          "title_color": "#F57917",
+          "unbreakable": false,
+          "player_head_data": {
+            "texture_hash": "7487e912a8e9bfc4912436af56c46c2e6a15a1d22d1ad18d46a229d7648e"
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "title": "Amber Seven",
+          "description": "Three of a kind. Jackpot!",
+          "title_color": "#F9C525",
+          "unbreakable": false,
+          "player_head_data": {
+            "texture_hash": "e4fd8cfc44658f6c78c376b2752df3c63610a5aed194f2eca3e6736d47ce72"
+          }
         }
       ]
     }
@@ -7498,6 +7657,26 @@
     }
   },
   {
+    "title": "Industrial Refrigeration",
+    "description": "Turn Water into Brittle Ice by placing it directly beside Blue Ice",
+    "frame": "task",
+    "icon_id": "minecraft:water_bucket",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/industrial_refrigeration",
+    "parent": {
+      "mc_path": "blazeandcave:mining/thinner_ice",
+      "title": "Thinner Ice!",
+      "description": "Stand on Brittle Ice that is about to break",
+      "frame": "task",
+      "icon_id": "minecraft:brittle_ice",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 10
+    }
+  },
+  {
     "title": "Light at the End of the Tunnel",
     "description": "Place a Lantern in a dark cave",
     "frame": "goal",
@@ -7657,6 +7836,35 @@
     }
   },
   {
+    "title": "One Cube Power",
+    "description": "Reach a speed of at least 30 blocks per second while riding a Pig in a Boat pulled by a Cold Sulfur Cube, while holding a Spear in the Ocean",
+    "frame": "challenge",
+    "icon_id": "minecraft:diamond_spear",
+    "tier": "challenge",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/one_cube_power",
+    "parent": {
+      "mc_path": "blazeandcave:mining/slide_on_by",
+      "title": "Slide on By",
+      "description": "Have a cold Sulfur Cube produce Frosted Ice",
+      "frame": "goal",
+      "icon_id": "minecraft:blue_ice",
+      "tier": "goal"
+    },
+    "rewards": {
+      "experience": 70,
+      "items": [
+        {
+          "id": "minecraft:enchanted_book",
+          "count": 1,
+          "enchantments": {
+            "minecraft:lunge": 2
+          }
+        }
+      ]
+    }
+  },
+  {
     "title": "Pitmaster",
     "description": "Cook every Smoker recipe",
     "frame": "task",
@@ -7758,6 +7966,26 @@
     }
   },
   {
+    "title": "Something Beneath Us",
+    "description": "Obtain Chiseled Soulshale in an Ancient City",
+    "frame": "task",
+    "icon_id": "minecraft:chiseled_soulshale",
+    "tier": "task",
+    "tab": "mining",
+    "mc_path": "bacaped:mining/something_beneath_us",
+    "parent": {
+      "mc_path": "blazeandcave:mining/fallen_kingdom",
+      "title": "Fallen Kingdom",
+      "description": "Find and enter an Ancient City deep underground",
+      "frame": "task",
+      "icon_id": "minecraft:reinforced_deepslate",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 10
+    }
+  },
+  {
     "title": "The Cult of the Spyglass",
     "description": "Look at a Spyglass through a Spyglass",
     "frame": "goal",
@@ -7803,7 +8031,7 @@
       "experience": 100
     },
     "requirements": {
-      "default": "Have all of the following falling blocks within 16 blocks of you simultaneously: Dragon Egg, Anvil, Chipped Anvil, Damaged Anvil, Scaffolding, Suspicious Sand, Suspicious Gravel, Pointed Dripstone, Sulfur Spike, All 16 colors of Concrete Powder, Sand, Red Sand, Gravel"
+      "default": "Have all of the following falling blocks within 16 blocks of you simultaneously: Dragon Egg, Anvil, Chipped Anvil, Damaged Anvil, Scaffolding, Suspicious Sand, Suspicious Gravel, Icicle, Pointed Dripstone, Sulfur Spike, All 16 colors of Concrete Powder, Sand, Red Sand, Gravel"
     }
   },
   {
@@ -8103,7 +8331,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/freezing",
       "title": "Freezing",
-      "description": "Bring a husk to a tundra biome and then kill it",
+      "description": "Bring a Husk or Parched to a snowy biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:snow_block",
       "tier": "challenge"
@@ -8210,7 +8438,7 @@
     "parent": {
       "mc_path": "blazeandcave:monsters/melting",
       "title": "Melting",
-      "description": "Bring a stray to a desert biome and then kill it",
+      "description": "Bring a Stray or Frostbite to a Desert biome and then kill it",
       "frame": "challenge",
       "icon_id": "minecraft:sand",
       "tier": "challenge"
@@ -9550,6 +9778,35 @@
     }
   },
   {
+    "title": "Cold-Blooded Killer",
+    "description": "Kill every type of mob that takes quintuple freezing damage while they are affected by Freezing",
+    "frame": "goal",
+    "icon_id": "minecraft:splash_potion",
+    "tier": "goal",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/cold_blooded_killer",
+    "parent": {
+      "mc_path": "blazeandcave:potion/freeze_ray",
+      "title": "Freeze Ray!",
+      "description": "Shoot a mob with an Arrow of Freezing",
+      "frame": "task",
+      "icon_id": "minecraft:tipped_arrow",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 40,
+      "items": [
+        {
+          "id": "minecraft:ice_ball",
+          "count": 8
+        }
+      ]
+    },
+    "requirements": {
+      "default": "Kill Blaze, Strider, Magma Cube while they are affected by Freezing"
+    }
+  },
+  {
     "title": "Cowabunga It Is",
     "description": "Kill a Turtle that is under the effect of a turtle master Potion",
     "frame": "goal",
@@ -9674,7 +9931,7 @@
       ]
     },
     "requirements": {
-      "default": "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1"
+      "default": "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1, Freezing 1"
     }
   },
   {
@@ -9721,6 +9978,52 @@
       "description": "Brew up a potion of Weakness",
       "frame": "task",
       "icon_id": "minecraft:fermented_spider_eye",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 15
+    }
+  },
+  {
+    "title": "The Cold Never Bothered Me",
+    "description": "Protect yourself from the Freezing effect by wearing any piece of Leather Armor",
+    "frame": "task",
+    "icon_id": "minecraft:leather_chestplate",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/the_cold_never_bothered_me",
+    "parent": {
+      "mc_path": "blazeandcave:potion/brain_freeze",
+      "title": "Brain Freeze!",
+      "description": "Drink a Potion of Freezing",
+      "frame": "task",
+      "icon_id": "minecraft:ice_ball",
+      "tier": "task"
+    },
+    "rewards": {
+      "experience": 15,
+      "items": [
+        {
+          "id": "minecraft:leather",
+          "count": 3
+        }
+      ]
+    }
+  },
+  {
+    "title": "Thermal Shock",
+    "description": "Be on fire while having Freezing effect",
+    "frame": "task",
+    "icon_id": "minecraft:fire_charge",
+    "tier": "task",
+    "tab": "potion",
+    "mc_path": "bacaped:potion/thermal_shock",
+    "parent": {
+      "mc_path": "bacaped:potion/the_cold_never_bothered_me",
+      "title": "The Cold Never Bothered Me",
+      "description": "Protect yourself from the Freezing effect by wearing any piece of Leather Armor",
+      "frame": "task",
+      "icon_id": "minecraft:leather_chestplate",
       "tier": "task"
     },
     "rewards": {
@@ -12240,6 +12543,32 @@
     }
   },
   {
+    "title": "Cryo Artillery",
+    "description": "Kill an Ender Dragon with an Ice Ball from more than 50 meters",
+    "frame": "challenge",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "challenge",
+    "tab": "weaponry",
+    "mc_path": "bacaped:weaponry/cryo_artillery",
+    "parent": {
+      "mc_path": "minecraft:adventure/sniper_duel",
+      "title": "Sniper Duel",
+      "description": "Kill a skeleton with an arrow from more than 50 meters",
+      "frame": "challenge",
+      "icon_id": "minecraft:skeleton_skull",
+      "tier": "challenge"
+    },
+    "rewards": {
+      "experience": 150,
+      "items": [
+        {
+          "id": "minecraft:ice_ball",
+          "count": 32
+        }
+      ]
+    }
+  },
+  {
     "title": "Dead-Eye",
     "description": "Kill a baby Turtle that is below sea level while you are more than 300 blocks above the world by using Trident",
     "frame": "challenge",
@@ -12508,6 +12837,32 @@
       "items": [
         {
           "id": "minecraft:snowball",
+          "count": 4
+        }
+      ]
+    }
+  },
+  {
+    "title": "Snowball's Big Brother",
+    "description": "Defeat a Blaze using Ice Balls",
+    "frame": "goal",
+    "icon_id": "minecraft:ice_ball",
+    "tier": "goal",
+    "tab": "weaponry",
+    "mc_path": "bacaped:weaponry/snowballs_big_brother",
+    "parent": {
+      "mc_path": "blazeandcave:weaponry/a_snowballs_chance_in_hell",
+      "title": "A snowball's chance in hell",
+      "description": "Defeat a Blaze using snowballs",
+      "frame": "goal",
+      "icon_id": "minecraft:blaze_powder",
+      "tier": "goal"
+    },
+    "rewards": {
+      "experience": 40,
+      "items": [
+        {
+          "id": "minecraft:ice_ball",
           "count": 4
         }
       ]
