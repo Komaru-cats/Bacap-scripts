@@ -21,7 +21,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:dandelion\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:dandelion\"}"
 					}
 				}
 			}
@@ -34,7 +34,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:poppy\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:poppy\"}"
 					}
 				}
 			}
@@ -47,7 +47,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:blue_orchid\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:blue_orchid\"}"
 					}
 				}
 			}
@@ -60,7 +60,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:allium\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:allium\"}"
 					}
 				}
 			}
@@ -73,7 +73,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:azure_bluet\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:azure_bluet\"}"
 					}
 				}
 			}
@@ -86,7 +86,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:red_tulip\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:red_tulip\"}"
 					}
 				}
 			}
@@ -99,7 +99,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:orange_tulip\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:orange_tulip\"}"
 					}
 				}
 			}
@@ -112,7 +112,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:white_tulip\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:white_tulip\"}"
 					}
 				}
 			}
@@ -125,7 +125,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:pink_tulip\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:pink_tulip\"}"
 					}
 				}
 			}
@@ -138,7 +138,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:oxeye_daisy\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:oxeye_daisy\"}"
 					}
 				}
 			}
@@ -151,7 +151,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:cornflower\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:cornflower\"}"
 					}
 				}
 			}
@@ -164,7 +164,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:lily_of_the_valley\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:lily_of_the_valley\"}"
 					}
 				}
 			}
@@ -177,7 +177,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:wither_rose\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:wither_rose\"}"
 					}
 				}
 			}
@@ -190,7 +190,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:grass_block\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:grass_block\"}"
 					}
 				}
 			}
@@ -203,7 +203,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:dirt\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:dirt\"}"
 					}
 				}
 			}
@@ -216,7 +216,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:coarse_dirt\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:coarse_dirt\"}"
 					}
 				}
 			}
@@ -229,7 +229,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:podzol\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:podzol\"}"
 					}
 				}
 			}
@@ -242,7 +242,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:sand\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:sand\"}"
 					}
 				}
 			}
@@ -255,7 +255,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:red_sand\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:red_sand\"}"
 					}
 				}
 			}
@@ -268,7 +268,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:gravel\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:gravel\"}"
 					}
 				}
 			}
@@ -281,7 +281,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:brown_mushroom\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:brown_mushroom\"}"
 					}
 				}
 			}
@@ -294,7 +294,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:red_mushroom\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:red_mushroom\"}"
 					}
 				}
 			}
@@ -307,7 +307,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:tnt\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:tnt\"}"
 					}
 				}
 			}
@@ -320,7 +320,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:cactus\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:cactus\"}"
 					}
 				}
 			}
@@ -333,7 +333,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:clay\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:clay\"}"
 					}
 				}
 			}
@@ -346,7 +346,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:pumpkin\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:pumpkin\"}"
 					}
 				}
 			}
@@ -359,7 +359,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:carved_pumpkin\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:carved_pumpkin\"}"
 					}
 				}
 			}
@@ -372,7 +372,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:melon\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:melon\"}"
 					}
 				}
 			}
@@ -385,7 +385,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:mycelium\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:mycelium\"}"
 					}
 				}
 			}
@@ -398,7 +398,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:crimson_fungus\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:crimson_fungus\"}"
 					}
 				}
 			}
@@ -411,7 +411,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:crimson_nylium\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:crimson_nylium\"}"
 					}
 				}
 			}
@@ -424,7 +424,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:crimson_roots\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:crimson_roots\"}"
 					}
 				}
 			}
@@ -437,7 +437,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:warped_fungus\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:warped_fungus\"}"
 					}
 				}
 			}
@@ -450,7 +450,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:warped_nylium\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:warped_nylium\"}"
 					}
 				}
 			}
@@ -463,7 +463,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:warped_roots\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:warped_roots\"}"
 					}
 				}
 			}
@@ -476,7 +476,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:rooted_dirt\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:rooted_dirt\"}"
 					}
 				}
 			}
@@ -489,7 +489,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:moss_block\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:moss_block\"}"
 					}
 				}
 			}
@@ -502,7 +502,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:mud\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:mud\"}"
 					}
 				}
 			}
@@ -515,7 +515,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:muddy_mangrove_roots\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:muddy_mangrove_roots\"}"
 					}
 				}
 			}
@@ -528,7 +528,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:torchflower\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:torchflower\"}"
 					}
 				}
 			}
@@ -541,7 +541,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:pale_moss_block\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:pale_moss_block\"}"
 					}
 				}
 			}
@@ -554,7 +554,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:closed_eyeblossom\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:closed_eyeblossom\"}"
 					}
 				}
 			}
@@ -567,7 +567,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:open_eyeblossom\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:open_eyeblossom\"}"
 					}
 				}
 			}
@@ -580,7 +580,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:cactus_flower\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:cactus_flower\"}"
 					}
 				}
 			}
@@ -593,7 +593,7 @@
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:enderman",
-						"nbt": "{carriedBlockState:{id:\"minecraft:golden_dandelion\"}}"
+						"nbt": "{carriedBlockState:\"minecraft:golden_dandelion\"}"
 					}
 				}
 			}

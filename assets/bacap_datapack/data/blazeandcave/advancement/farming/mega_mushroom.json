@@ -7,7 +7,7 @@
 		"description": {"color":"green","translate":"Grow a giant mushroom and then harvest it with silk touch"},
 		"announce_to_chat": true
 	},
-	"parent": "blazeandcave:farming/mushroom_mushroom",
+	"parent": "blazeandcave:farming/sproing",
 	"rewards": {
 		"function": "bacap_rewards:farming/mega_mushroom"
 	},		
@@ -51,9 +51,9 @@
 	},
 	"requirements": [
 		[
-		"red_mushroom",
-		"brown_mushroom",
-		"mushroom_stem"
+			"red_mushroom",
+			"brown_mushroom",
+			"mushroom_stem"
 		]
 	]
 }

@@ -1212,6 +1212,66 @@
 					}
 				]
 			}
+		},
+		"snow_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_slab"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_slab"
+						]
+					}
+				]
+			}
+		},
+		"calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_slab"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_slab"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_slab"
+						]
+					}
+				]
+			}
 		}
 	}
 }

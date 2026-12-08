@@ -1,0 +1,135 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:potent_sulfur"
+		},
+		"title": {"translate":"Geothermal Spring"},
+		"description": {"color":"#75E1FF","translate":"Construct a constantly spurting geyser using Lava and Potent Sulfur"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:mining/stink_bomb",
+	"rewards": {
+		"function": "bacap_rewards:mining/geothermal_spring"
+	},		
+	"criteria": {
+		"lava": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 0,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:lava"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 1,
+							"predicate": {
+								"block": {
+									"blocks": "minecraft:potent_sulfur"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 2,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:water"
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		"potent_sulfur": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:location_check",
+							"offsetY": -1,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:lava"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 0,
+							"predicate": {
+								"block": {
+									"blocks": "minecraft:potent_sulfur"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 1,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:water"
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		"water": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:location_check",
+							"offsetY": -2,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:lava"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": -1,
+							"predicate": {
+								"block": {
+									"blocks": "minecraft:potent_sulfur"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": 0,
+							"predicate": {
+								"fluid": {
+									"fluids": "minecraft:water"
+								}
+							}
+						}
+					]
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"lava",
+			"potent_sulfur",
+			"water"
+		]
+	]
+}

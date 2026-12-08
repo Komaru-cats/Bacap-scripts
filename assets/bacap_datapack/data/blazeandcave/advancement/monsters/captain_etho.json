@@ -20,7 +20,7 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"entity_type": "minecraft:vex",
+						"entity_type": "minecraft:drowned",
 						"equipment": {
 							"mainhand": {
 								"items": [

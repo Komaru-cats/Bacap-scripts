@@ -4,6 +4,11 @@
     "translation_key": "block.minecraft.air",
     "stack_size": 1
   },
+  "ice_ball": {
+    "display_name": "Ice Ball",
+    "translation_key": "block.minecraft.ice_ball",
+    "stack_size": 16
+  },
   "stone": {
     "display_name": "Stone",
     "translation_key": "block.minecraft.stone",

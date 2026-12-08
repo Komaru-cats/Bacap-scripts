@@ -1,0 +1,65 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:tipped_arrow",
+			"components": {
+				"minecraft:potion_contents": {
+					"potion": "minecraft:freezing"
+				}
+			}
+		},
+		"title": {"translate":"Freeze Ray!"},
+		"description": {"color":"green","translate":"Shoot a mob with an Arrow of Freezing"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:potion/brain_freeze",
+	"rewards": {
+		"function": "bacap_rewards:potion/freeze_ray"
+	},	
+	"criteria": {
+		"freezing": {
+			"trigger": "minecraft:player_hurt_entity",
+			"conditions": {
+				"damage": {
+					"type": {
+						"tags": [
+							{
+								"id": "#minecraft:is_projectile",
+								"expected": true
+							}
+						],
+						"direct_entity": {
+							"entity_type": "minecraft:arrow",
+							"nbt": "{item:{components:{\"minecraft:potion_contents\":{potion:\"minecraft:freezing\"}}}}"
+						}
+					}
+				}
+			}
+		},
+		"long_freezing": {
+			"trigger": "minecraft:player_hurt_entity",
+			"conditions": {
+				"damage": {
+					"type": {
+						"tags": [
+							{
+								"id": "#minecraft:is_projectile",
+								"expected": true
+							}
+						],
+						"direct_entity": {
+							"entity_type": "minecraft:arrow",
+							"nbt": "{item:{components:{\"minecraft:potion_contents\":{potion:\"minecraft:long_freezing\"}}}}"
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"freezing",
+			"long_freezing"
+		]
+	]
+}

@@ -8,7 +8,7 @@
 		"announce_to_chat": true,
 		"frame": "goal"
 	},
-	"parent": "blazeandcave:monsters/desert_nomad",
+	"parent": "blazeandcave:monsters/mr_freeze",
 	"rewards": {
 		"function": "bacap_rewards:monsters/trick_or_treat"
 	},		

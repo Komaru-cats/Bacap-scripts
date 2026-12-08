@@ -37,8 +37,7 @@
 								"location": {
 									"fluid": {
 										"fluids": [
-											"minecraft:lava",
-											"minecraft:flowing_lava"
+											"minecraft:lava"
 										]
 									}
 								}
@@ -53,8 +52,7 @@
 						"location": {
 							"fluid": {
 								"fluids": [
-									"minecraft:lava",
-									"minecraft:flowing_lava"
+									"minecraft:lava"
 								]
 							}
 						}

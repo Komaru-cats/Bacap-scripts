@@ -7,7 +7,7 @@
 		"description": {"color":"green","translate":"Craft or collect all forms of normal, cracked, mossy and chiseled stone bricks"},
 		"announce_to_chat": true
 	},
-	"parent": "blazeandcave:building/rock_polish",
+	"parent": "blazeandcave:building/its_original_form",
 	"rewards": {
 		"function": "bacap_rewards:building/fake_stronghold"
 	},		

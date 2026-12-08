@@ -8,7 +8,7 @@
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
-	"parent": "blazeandcave:mining/spelunker",
+	"parent": "blazeandcave:mining/rock_bottom",
 	"rewards": {
 		"function": "bacap_rewards:mining/i_yearned_for_the_mines"
 	},		

@@ -9,7 +9,7 @@
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
-	"parent": "blazeandcave:challenges/i_am_loot",
+	"parent": "blazeandcave:challenges/jockey_jamboree",
 	"rewards": {
 		"function": "bacap_rewards:challenges/the_world_is_ending"
 	},		

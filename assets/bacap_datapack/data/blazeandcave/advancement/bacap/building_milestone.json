@@ -1868,6 +1868,198 @@
 					}
 				}
 			}
+		},
+		"taking_a_break": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/taking_a_break": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"why_isnt_this_rainbow": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/why_isnt_this_rainbow": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"couch_potato": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/couch_potato": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"strawman_fallacy": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/strawman_fallacy": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"the_last_straw": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/the_last_straw": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"were_gonna_make_you_poplar": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/were_gonna_make_you_poplar": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fake_igloo": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/fake_igloo": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ice_sculptor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/ice_sculptor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deep_substrate_foliated_calcite": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/deep_substrate_foliated_calcite": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diorite_digger": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/diorite_digger": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"granite_grinder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/granite_grinder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"andesite_accumulator": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:building/andesite_accumulator": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

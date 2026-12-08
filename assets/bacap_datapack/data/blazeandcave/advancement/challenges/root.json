@@ -818,6 +818,70 @@
 					}
 				}
 			}
+		},
+		"overwarden": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:challenges/overwarden": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"at_the_rim_of_the_sky": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:challenges/at_the_rim_of_the_sky": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lets_take_it_up_a_notch": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:challenges/lets_take_it_up_a_notch": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jockey_jamboree": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:challenges/jockey_jamboree": true
+							}
+						}
+					}
+				}
+			}
 		}
 	},
 	"requirements": [
@@ -868,7 +932,11 @@
 			"telescopic",
 			"riddle_me_this",
 			"farlander",
-			"poglin"
+			"poglin",
+			"overwarden",
+			"at_the_rim_of_the_sky",
+			"lets_take_it_up_a_notch",
+			"jockey_jamboree"
 		]
 	]
 }

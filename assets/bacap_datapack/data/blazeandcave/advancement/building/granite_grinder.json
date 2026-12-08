@@ -1,0 +1,108 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:polished_granite"
+		},
+		"title": {"translate":"Granite Grinder"},
+		"description": {"color":"#75E1FF","translate":"Craft or collect a stack of all forms of Granite"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:building/diorite_digger",
+	"rewards": {
+		"function": "bacap_rewards:building/granite_grinder"
+	},		
+	"criteria": {
+		"granite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:granite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"granite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:granite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"granite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:granite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"granite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:granite_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_granite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_granite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_granite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_granite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_granite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_granite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		}
+	}
+}

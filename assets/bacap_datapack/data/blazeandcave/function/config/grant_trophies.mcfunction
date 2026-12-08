@@ -287,11 +287,19 @@ execute as @s[advancements={blazeandcave:challenges/lets_take_it_up_a_notch=true
 execute as @s[advancements={blazeandcave:mining/all_the_balls=true}] run function bacap_rewards:trophy/mining/all_the_balls
 execute as @s[advancements={blazeandcave:building/cinnabar_island=true}] run function bacap_rewards:trophy/building/cinnabar_island
 execute as @s[advancements={blazeandcave:monsters/the_undead_cavalry=true}] run function bacap_rewards:trophy/monsters/the_undead_cavalry
-execute as @s[advancements={blazeandcave:monsters/jockey_jamboree=true}] run function bacap_rewards:trophy/monsters/jockey_jamboree
+execute as @s[advancements={blazeandcave:challenges/jockey_jamboree=true}] run function bacap_rewards:trophy/challenges/jockey_jamboree
 execute as @s[advancements={blazeandcave:monsters/the_wicked_witch_of_the_west=true}] run function bacap_rewards:trophy/monsters/the_wicked_witch_of_the_west
 execute as @s[advancements={blazeandcave:weaponry/toasted_marshmallow=true}] run function bacap_rewards:trophy/weaponry/toasted_marshmallow
 execute as @s[advancements={blazeandcave:statistics/lord_helix=true}] run function bacap_rewards:trophy/statistics/lord_helix
 execute as @s[advancements={blazeandcave:end/taking_the_scenic_route=true}] run function bacap_rewards:trophy/end/taking_the_scenic_route
+
+# Trophies added in 1.22
+execute as @s[advancements={blazeandcave:mining/aracold=true}] run function bacap_rewards:trophy/mining/aracold
+execute as @s[advancements={blazeandcave:building/deep_substrate_foliated_calcite=true}] run function bacap_rewards:trophy/building/deep_substrate_foliated_calcite
+execute as @s[advancements={blazeandcave:building/the_last_straw=true}] run function bacap_rewards:trophy/building/the_last_straw
+execute as @s[advancements={blazeandcave:building/couch_potato=true}] run function bacap_rewards:trophy/building/couch_potato
+execute as @s[advancements={blazeandcave:biomes/poplar_vote=true}] run function bacap_rewards:trophy/building/poplar_vote
+execute as @s[advancements={blazeandcave:redstone/we_have_liftoff=true}] run function bacap_rewards:trophy/building/we_have_liftoff
 
 
 

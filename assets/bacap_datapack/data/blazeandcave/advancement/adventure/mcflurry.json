@@ -1,0 +1,29 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:music_disc_flurry"
+		},
+		"title": {"translate":"McFlurry"},
+		"description": {"color":"#75E1FF","translate":"Find the Flurry Music Disc in an Igloo basement chest"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:adventure/secret_of_the_igloo",
+	"rewards": {
+		"function": "bacap_rewards:adventure/mcflurry"
+	},		
+	"criteria": {
+		"music_disc_flurry": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:music_disc_flurry"
+						]
+					}
+				]
+			}
+		}
+	}
+}

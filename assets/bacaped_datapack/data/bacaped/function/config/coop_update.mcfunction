@@ -122,7 +122,7 @@ execute if score bacaped:biomes/death_fell_accident_water bac_obtained matches 1
 execute if score bacaped:biomes/good_dreams bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/good_dreams
 execute if score bacaped:biomes/hydrodynamic bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/hydrodynamic
 execute if score bacaped:biomes/ice_cubed bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/ice_cubed
-execute if score bacaped:biomes/ice_sculptor bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/ice_sculptor
+execute if score bacaped:biomes/glacial_architect bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/glacial_architect
 execute if score bacaped:biomes/icy_pirates bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/icy_pirates
 execute if score bacaped:biomes/lost_ruin bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/lost_ruin
 execute if score bacaped:biomes/my_mountains bac_obtained matches 1.. run advancement grant @a only bacaped:biomes/my_mountains

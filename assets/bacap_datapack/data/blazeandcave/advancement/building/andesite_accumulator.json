@@ -1,0 +1,108 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:polished_andesite"
+		},
+		"title": {"translate":"Andesite Accumulator"},
+		"description": {"color":"#75E1FF","translate":"Craft or collect a stack of all forms of Andesite"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:building/granite_grinder",
+	"rewards": {
+		"function": "bacap_rewards:building/andesite_accumulator"
+	},		
+	"criteria": {
+		"andesite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:andesite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"andesite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:andesite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"andesite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:andesite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"andesite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:andesite_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_andesite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_andesite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_andesite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_andesite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_andesite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_andesite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		}
+	}
+}

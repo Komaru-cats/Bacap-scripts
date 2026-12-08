@@ -292,6 +292,14 @@
 					"minecraft:breath_of_the_nautilus": {}
 				}
 			}
+		},
+		"freezing": {
+			"trigger": "minecraft:effects_changed",
+			"conditions": {
+				"effects": {
+					"minecraft:freezing": {}
+				}
+			}
 		}
 	}
 }

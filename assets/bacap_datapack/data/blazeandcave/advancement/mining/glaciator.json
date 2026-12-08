@@ -1,0 +1,28 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:ice_crystal"
+		},
+		"title": {"translate":"Glaciator"},
+		"description": {"color":"green","translate":"Collect an Ice Crystal from an Ice Cave"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:mining/good_for_your_bones",
+	"rewards": {
+		"function": "bacap_rewards:mining/glaciator"
+	},		
+	"criteria": {
+		"ice_crystal": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:ice_crystal"
+						]
+					}
+				]
+			}
+		}
+	}
+}

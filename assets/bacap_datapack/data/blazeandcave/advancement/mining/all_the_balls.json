@@ -444,6 +444,42 @@
 					"entity": "this"
 				}
 			}
+		},
+		"cold": {
+			"trigger": "minecraft:thrown_item_picked_up_by_entity",
+			"conditions": {
+				"item": {
+					"items": "#minecraft:sulfur_cube_archetype/cold"
+				},
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"predicate": {
+						"entity_type": "minecraft:sulfur_cube",
+						"minecraft:flags": {
+							"is_baby": false
+						}
+					},
+					"entity": "this"
+				}
+			}
+		},
+		"cold_direct": {
+			"trigger": "minecraft:player_interacted_with_entity",
+			"conditions": {
+				"item": {
+					"items": "#minecraft:sulfur_cube_archetype/cold"
+				},
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"predicate": {
+						"entity_type": "minecraft:sulfur_cube",
+						"minecraft:flags": {
+							"is_baby": false
+						}
+					},
+					"entity": "this"
+				}
+			}
 		}
 	},
 	"requirements": [
@@ -494,6 +530,10 @@
 		[
 			"slow_bouncy",
 			"slow_bouncy_direct"
+		],
+		[
+			"cold",
+			"cold_direct"
 		]
 	]
 }

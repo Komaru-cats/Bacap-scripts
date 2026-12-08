@@ -1757,7 +1757,7 @@
 				}
 			}
 		},
-		"pillow_fight": {
+		"balloon_battle": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player":  {
@@ -1766,7 +1766,7 @@
 					"predicate": {
 						"minecraft:type_specific/player": {
 							"advancements": {
-								"blazeandcave:nether/pillow_fight": true
+								"blazeandcave:nether/balloon_battle": true
 							}
 						}
 					}

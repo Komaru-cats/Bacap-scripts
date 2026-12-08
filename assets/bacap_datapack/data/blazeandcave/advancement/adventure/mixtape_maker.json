@@ -1,0 +1,45 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:chest"
+		},
+		"title": {"translate":"Mixtape Maker"},
+		"description": {"color":"green","translate":"Place a Chest on top of a Jukebox so you can make a playlist"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:adventure/music_to_my_ears",
+	"rewards": {
+		"function": "bacap_rewards:adventure/mixtape_maker"
+	},		
+	"criteria": {
+		"chest_on_jukebox": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:location_check",
+							"predicate": {
+								"block": {
+									"blocks": "#minecraft:jukebox_containers"
+								}
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"offsetY": -1,
+							"predicate": {
+								"block": {
+									"blocks": [
+										"minecraft:jukebox"
+									]
+								}
+							}
+						}
+					]
+				}
+			}
+		}
+	}
+}

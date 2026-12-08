@@ -8,7 +8,7 @@
 		"announce_to_chat": true,
 		"frame": "goal"
 	},
-	"parent": "blazeandcave:adventure/music_to_my_ears",
+	"parent": "blazeandcave:adventure/mixtape_maker",
 	"rewards": {
 		"function": "bacap_rewards:adventure/the_sound_of_music"
 	},

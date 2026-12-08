@@ -396,6 +396,66 @@
 					}
 				]
 			}
+		},
+		"snow_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_wall"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_wall"
+						]
+					}
+				]
+			}
+		},
+		"calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_wall"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_wall"
+						]
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_wall"
+						]
+					}
+				]
+			}
 		}
-	}		
+	}
 }

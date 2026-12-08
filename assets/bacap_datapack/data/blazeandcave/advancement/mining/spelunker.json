@@ -8,7 +8,7 @@
 		"announce_to_chat": true,
 		"frame": "goal"
 	},
-	"parent": "minecraft:story/mine_stone",
+	"parent": "blazeandcave:mining/deep_slate_nine",
 	"rewards": {
 		"function": "bacap_rewards:mining/spelunker"
 	},
@@ -118,6 +118,37 @@
 							"predicate": {
 								"location": {
 									"biomes": "minecraft:sulfur_caves"
+								}
+							}
+						},
+						{
+							"type": "minecraft:inverted",
+							"term": {
+								"type": "minecraft:entity_properties",
+								"entity": "this",
+								"predicate": {
+									"minecraft:type_specific/player": {
+										"gamemode": ["spectator"]
+									}
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		"ice_caves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:entity_properties",
+							"entity": "this",
+							"predicate": {
+								"location": {
+									"biomes": "minecraft:ice_caves"
 								}
 							}
 						},

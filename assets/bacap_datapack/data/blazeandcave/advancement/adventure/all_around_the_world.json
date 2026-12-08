@@ -4,113 +4,205 @@
 			"id": "minecraft:buried_trial_chambers_map"
 		},
 		"title": {"translate":"All Around the World"},
-		"description": {"color":"dark_purple","translate":"Buy every kind of Explorer Map that can be bought from Cartographers"},
+		"description": {"color":"dark_purple","translate":"Uncover one of every kind of Explorer Map"},
 		"announce_to_chat": true,
 		"frame": "challenge"
 	},
-	"parent": "blazeandcave:adventure/treasure_map",
+	"parent": "blazeandcave:adventure/happy_camper",
 	"rewards": {
 		"function": "bacap_rewards:adventure/all_around_the_world"
 	},		
 	"criteria": {
-		"plains_village_map": {
-			"trigger": "minecraft:villager_trade",
+		"abandoned_camp_map": {
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:plains_village_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:abandoned_camp_map"
+						]
+					}
+				]
 			}
 		},
-		"desert_village_map": {
-			"trigger": "minecraft:villager_trade",
+		"buried_ancient_city_map": {
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:desert_village_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:buried_ancient_city_map"
+						]
+					}
+				]
 			}
 		},
-		"savanna_village_map": {
-			"trigger": "minecraft:villager_trade",
+		"buried_mineshaft_map": {
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:savanna_village_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:buried_mineshaft_map"
+						]
+					}
+				]
 			}
 		},
-		"snowy_village_map": {
-			"trigger": "minecraft:villager_trade",
+		"buried_treasure_map": {
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:snowy_village_map"
-					]
-				}
-			}
-		},
-		"taiga_village_map": {
-			"trigger": "minecraft:villager_trade",
-			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:taiga_village_map"
-					]
-				}
-			}
-		},
-		"swamp_hut_map": {
-			"trigger": "minecraft:villager_trade",
-			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:swamp_hut_map"
-					]
-				}
-			}
-		},
-		"jungle_pyramid_map": {
-			"trigger": "minecraft:villager_trade",
-			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:jungle_pyramid_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:buried_treasure_map"
+						]
+					}
+				]
 			}
 		},
 		"buried_trial_chambers_map": {
-			"trigger": "minecraft:villager_trade",
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:buried_trial_chambers_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:buried_trial_chambers_map"
+						]
+					}
+				]
+			}
+		},
+		"desert_pyramid_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:desert_pyramid_map"
+						]
+					}
+				]
+			}
+		},
+		"desert_village_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:desert_village_map"
+						]
+					}
+				]
+			}
+		},
+		"jungle_pyramid_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:jungle_pyramid_map"
+						]
+					}
+				]
 			}
 		},
 		"ocean_monument_map": {
-			"trigger": "minecraft:villager_trade",
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:ocean_monument_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:ocean_monument_map"
+						]
+					}
+				]
+			}
+		},
+		"plains_village_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:plains_village_map"
+						]
+					}
+				]
+			}
+		},
+		"savanna_village_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:savanna_village_map"
+						]
+					}
+				]
+			}
+		},
+		"snowy_village_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snowy_village_map"
+						]
+					}
+				]
+			}
+		},
+		"swamp_hut_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:swamp_hut_map"
+						]
+					}
+				]
+			}
+		},
+		"taiga_village_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:taiga_village_map"
+						]
+					}
+				]
+			}
+		},
+		"warm_ocean_ruins_map": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:warm_ocean_ruins_map"
+						]
+					}
+				]
 			}
 		},
 		"woodland_mansion_map": {
-			"trigger": "minecraft:villager_trade",
+			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"item": {
-					"items": [
-						"minecraft:woodland_mansion_map"
-					]
-				}
+				"items": [
+					{
+						"items": [
+							"minecraft:woodland_mansion_map"
+						]
+					}
+				]
 			}
 		}
 	}

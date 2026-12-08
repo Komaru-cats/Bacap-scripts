@@ -1,0 +1,233 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:poplar_sapling"
+		},
+		"title": {"translate":"We're Gonna Make You Poplar!"},
+		"description": {"color":"#75E1FF","translate":"Craft every item made out of poplar wood"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:building/mangrove_master",
+	"rewards": {
+		"function": "bacap_rewards:building/were_gonna_make_you_poplar"
+	},		
+	"criteria": {
+		"poplar_planks": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_planks"
+						]
+					}
+				]
+			}
+		},
+		"poplar_log": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_log"
+						]
+					}
+				]
+			}
+		},
+		"poplar_wood": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_wood"
+						]
+					}
+				]
+			}
+		},
+		"stripped_poplar_log": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:stripped_poplar_log"
+						]
+					}
+				]
+			}
+		},
+		"stripped_poplar_wood": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:stripped_poplar_wood"
+						]
+					}
+				]
+			}
+		},
+		"poplar_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_slab"
+						]
+					}
+				]
+			}
+		},
+		"poplar_pressure_plate": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_pressure_plate"
+						]
+					}
+				]
+			}
+		},
+		"poplar_fence": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_fence"
+						]
+					}
+				]
+			}
+		},
+		"poplar_trapdoor": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_trapdoor"
+						]
+					}
+				]
+			}
+		},
+		"poplar_fence_gate": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_fence_gate"
+						]
+					}
+				]
+			}
+		},
+		"poplar_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_stairs"
+						]
+					}
+				]
+			}
+		},
+		"poplar_button": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_button"
+						]
+					}
+				]
+			}
+		},
+		"poplar_door": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_door"
+						]
+					}
+				]
+			}
+		},
+		"poplar_boat": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_boat"
+						]
+					}
+				]
+			}
+		},
+		"poplar_chest_boat": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_chest_boat"
+						]
+					}
+				]
+			}
+		},
+		"poplar_sign": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_sign"
+						]
+					}
+				]
+			}
+		},
+		"poplar_hanging_sign": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_hanging_sign"
+						]
+					}
+				]
+			}
+		},
+		"poplar_shelf": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:poplar_shelf"
+						]
+					}
+				]
+			}
+		}
+	}
+}

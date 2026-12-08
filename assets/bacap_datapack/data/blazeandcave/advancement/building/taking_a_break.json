@@ -1,0 +1,28 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:white_cushion"
+		},
+		"title": {"translate":"Taking a Break"},
+		"description": {"color":"green","translate":"Craft a Cushion and take a seat"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:building/change_of_sheets",
+	"rewards": {
+		"function": "bacap_rewards:building/taking_a_break"
+	},
+	"criteria": {
+		"cushion": {
+			"trigger": "minecraft:player_interacted_with_entity",
+			"conditions": {
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "minecraft:cushion"
+					}
+				}
+			}
+		}
+	}
+}

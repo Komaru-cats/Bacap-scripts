@@ -782,6 +782,40 @@
 					}
 				]
 			}
+		},
+		"freezing": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:tipped_arrow"
+						],
+						"predicates": {
+							"potion_contents": {
+								"potions": "minecraft:freezing"
+							}
+						}
+					}
+				]
+			}
+		},
+		"long_freezing": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:tipped_arrow"
+						],
+						"predicates": {
+							"potion_contents": {
+								"potions": "minecraft:long_freezing"
+							}
+						}
+					}
+				]
+			}
 		}
 	}
 }

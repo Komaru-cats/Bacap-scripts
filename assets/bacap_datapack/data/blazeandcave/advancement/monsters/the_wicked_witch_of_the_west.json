@@ -9,7 +9,7 @@
 		"frame": "challenge",
 		"hidden": true
 	},
-	"parent": "blazeandcave:monsters/jockey_jamboree",
+	"parent": "blazeandcave:monsters/absolute_cinema",
 	"rewards": {
 		"function": "bacap_rewards:monsters/the_wicked_witch_of_the_west"
 	},

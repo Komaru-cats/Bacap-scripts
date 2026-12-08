@@ -1,0 +1,20 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:poplar_sapling"
+		},
+		"title": {"translate":"Poplar Vote"},
+		"description": {"color":"dark_purple","translate":"Reunite all the mob vote winners in the biome of Poplar trees"},
+		"announce_to_chat": true,
+		"frame": "challenge"
+	},
+	"parent": "blazeandcave:biomes/pretty_in_pink",
+	"rewards": {
+		"function": "bacap_rewards:biomes/poplar_vote"
+	},
+	"criteria": {
+		"poplar_vote": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

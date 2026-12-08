@@ -26,10 +26,8 @@ execute as @a at @s if score @s bac_statistics matches 1.. run function blazeand
 scoreboard players enable @a bac_timers
 execute as @a at @s if score @s bac_timers matches 1.. run function blazeandcave:trigger/timers
 
-
 # # Llama Festival (progress resets if the player has not completed the advancement and is not sitting on a llama)
 execute as @a at @s unless entity @s[predicate=blazeandcave:vehicle/llama] if entity @s[advancements={blazeandcave:animal/llama_festival=false}] run advancement revoke @s only blazeandcave:animal/llama_festival
-
 
 # # Whole Horse (checks the armor the Horse you are riding is wearing every second)
 execute as @a at @s if entity @s[predicate=blazeandcave:vehicle/horse,advancements={blazeandcave:animal/whole_horse=false}] run function blazeandcave:advancement/check/whole_horse
@@ -37,10 +35,8 @@ execute as @a at @s if entity @s[predicate=blazeandcave:vehicle/horse,advancemen
 # # Submarine Fleet (checks the armor the Nautilus you are riding is wearing every second)
 execute as @a at @s if entity @s[predicate=blazeandcave:vehicle/nautilus,advancements={blazeandcave:biomes/submarine_fleet=false}] run function blazeandcave:advancement/check/submarine_fleet
 
-
 # # Unwanted Passenger
 execute as @a[gamemode=!spectator] at @s run function blazeandcave:advancement/unwanted_passenger
-
 
 # # Free Diver and Sleep with the Fishes (stay underwater)
 execute as @a[gamemode=!spectator] at @s run function blazeandcave:advancement/stay_underwater
@@ -48,15 +44,16 @@ execute as @a[gamemode=!spectator] at @s run function blazeandcave:advancement/s
 # # Captain America (stay in powder snow)
 execute as @a[gamemode=!spectator] at @s run function blazeandcave:advancement/captain_america
 
+# # Couch Potato (sit on a cushion)
+execute as @a[gamemode=!spectator] at @s run function blazeandcave:advancement/couch_potato
+
 # # If leashing a boat, bac_leashing_boat score is set to 1 (used for Lead Zeppelin)
 scoreboard players set @a bac_leashing_boat 0
 execute as @e[type=#blazeandcave:all_boats] on leasher run scoreboard players set @s[type=player] bac_leashing_boat 1
 
-
 # # On A Rail
 execute as @a at @s if score @s bac_oar_eligible_x matches 1 run function blazeandcave:advancement/check/on_a_rail
 execute as @a at @s unless score @s bac_oar_eligible_x matches 1 if score @s bac_oar_eligible_z matches 1 run function blazeandcave:advancement/check/on_a_rail
-
 
 # # Chestful of Cobblestone
 execute as @a[advancements={blazeandcave:mining/chestful_of_cobblestone=false}] at @s run function blazeandcave:advancement/check/inventory_chestful_of_cobblestone
@@ -168,8 +165,11 @@ execute as @a[gamemode=!spectator] at @s if entity @e[type=cow,predicate=blazean
 # Chick Buffet
 execute as @a[gamemode=!spectator] at @s if entity @e[type=chicken,predicate=blazeandcave:entity_variant/chicken/cold,distance=..10] if entity @e[type=chicken,predicate=blazeandcave:entity_variant/chicken/warm,distance=..10] if entity @e[type=chicken,predicate=blazeandcave:entity_variant/chicken/temperate,distance=..10] run advancement grant @s only blazeandcave:animal/chick_buffet
 
+# Poplar Vote
+execute as @a[gamemode=!spectator,predicate=blazeandcave:in_biome/dappled_forest] at @s if entity @e[type=phantom,distance=..16] if entity @e[type=fox,distance=..16] if entity @e[type=goat,distance=..16] if entity @e[type=glow_squid,distance=..16] if entity @e[type=allay,distance=..16] if entity @e[type=sniffer,distance=..16] if entity @e[type=armadillo,distance=..16] run advancement grant @s only blazeandcave:biomes/poplar_vote
+
 # Family Reunion
-execute as @a[gamemode=!spectator] at @s if entity @e[type=husk,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombie_villager,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=drowned,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombified_piglin,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombie,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=husk,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombie_villager,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=drowned,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombified_piglin,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombie,predicate=blazeandcave:is_baby,distance=..10] run advancement grant @s only blazeandcave:monsters/family_reunion
+execute as @a[gamemode=!spectator] at @s if entity @e[type=frostbite,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=husk,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombie_villager,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=drowned,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombified_piglin,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=zombie,predicate=!blazeandcave:is_baby,distance=..10] if entity @e[type=frostbite,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=husk,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombie_villager,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=drowned,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombified_piglin,predicate=blazeandcave:is_baby,distance=..10] if entity @e[type=zombie,predicate=blazeandcave:is_baby,distance=..10] run advancement grant @s only blazeandcave:monsters/family_reunion
 
 # Bone-to-Party
 execute as @a[gamemode=!spectator] at @s if entity @e[type=skeleton_horse,distance=..10] if entity @e[type=wither,distance=..10] if entity @e[type=parched,distance=..10] if entity @e[type=stray,distance=..10] if entity @e[type=bogged,distance=..10] if entity @e[type=wither_skeleton,distance=..10] if entity @e[type=skeleton,distance=..10] run advancement grant @s only blazeandcave:monsters/bone_to_party
@@ -206,12 +206,25 @@ execute as @a[gamemode=!spectator] at @s if entity @e[type=egg,distance=..48] ru
 execute as @a at @s if entity @e[type=copper_golem,distance=..10] run function blazeandcave:advancement/count/copper_golem
 
 
+# # The World Is Ending (counts ten withers)
+execute as @a[gamemode=!spectator] at @s if entity @e[type=wither,distance=..128] run function blazeandcave:advancement/count/wither
+
+
+# # Slide on By
+execute as @e[type=sulfur_cube,predicate=blazeandcave:slide_on_by] at @s run advancement grant @a[gamemode=!spectator,distance=..8] only blazeandcave:mining/slide_on_by
+
+
 # # Redemption Arc
 execute as @e[type=pillager,predicate=blazeandcave:no_crossbow] at @s run advancement grant @a[gamemode=!spectator,distance=..5] only blazeandcave:adventure/redemption_arc
 
 
 # # The Wicked Witch of the West
 execute as @e[type=witch,predicate=blazeandcave:vehicle/chicken] at @s run advancement grant @a[gamemode=!spectator,distance=..5] only blazeandcave:monsters/the_wicked_witch_of_the_west
+
+
+# # The Four Seasons
+execute as @a[predicate=blazeandcave:in_biome/cherry_grove,advancements={blazeandcave:biomes/the_four_seasons=false}] run scoreboard players set @s bac_four_seasons_timer 1200
+execute as @a[scores={bac_four_seasons_timer=0..},advancements={blazeandcave:biomes/the_four_seasons=false}] run function blazeandcave:advancement/the_four_seasons_timer
 
 
 # # Unending Hell

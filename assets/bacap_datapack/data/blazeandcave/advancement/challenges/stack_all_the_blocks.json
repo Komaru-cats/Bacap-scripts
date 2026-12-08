@@ -14096,6 +14096,331 @@
 					}
 				]
 			}
+		},
+		"brittle_ice": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:brittle_ice"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_bricks": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_bricks"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"polished_calcite_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:polished_calcite_brick_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"calcite_pillar": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:calcite_pillar"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"packed_ice_brick": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_bricks"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"packed_ice_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"packed_ice_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"packed_ice_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"chiseled_packed_ice": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:chiseled_packed_ice"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"snow_brick": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_bricks"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"snow_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_slab"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"snow_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_stairs"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"snow_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_wall"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"icicle": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:icicle"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"ice_crystal": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:ice_crystal"
+						],
+						"count": 64
+					}
+				]
+			}
+		},
+		"chiseled_soulshale": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:chiseled_soulshale"
+						],
+						"count": 64
+					}
+				]
+			}
 		}
 	}
 }

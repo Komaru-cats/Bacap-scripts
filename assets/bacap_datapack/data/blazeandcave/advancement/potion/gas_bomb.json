@@ -483,7 +483,6 @@
 					]
 				},
 				"entity": {
-
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
@@ -492,7 +491,27 @@
 							"minecraft:nausea": {}
 						}
 					}
-
+				}
+			}
+		},
+		"freezing": {
+			"trigger": "minecraft:player_interacted_with_entity",
+			"conditions": {
+				"item": {
+					"items": [
+						"minecraft:flint_and_steel",
+						"minecraft:fire_charge"
+					]
+				},
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "minecraft:creeper",
+						"effects": {
+							"minecraft:freezing": {}
+						}
+					}
 				}
 			}
 		}

@@ -513,6 +513,38 @@
 					}
 				}
 			}
+		},
+		"brain_freeze": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:potion/brain_freeze": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"freeze_ray": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:potion/freeze_ray": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

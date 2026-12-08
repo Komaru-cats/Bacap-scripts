@@ -117,7 +117,7 @@ execute as @a[advancements={bacaped:biomes/death_fell_accident_water=true}] run 
 execute as @a[advancements={bacaped:biomes/good_dreams=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:biomes/hydrodynamic=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:biomes/ice_cubed=true}] run scoreboard players add @s bacaped_advancements 1
-execute as @a[advancements={bacaped:biomes/ice_sculptor=true}] run scoreboard players add @s bacaped_advancements 1
+execute as @a[advancements={bacaped:biomes/glacial_architect=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:biomes/icy_pirates=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:biomes/lost_ruin=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:biomes/my_mountains=true}] run scoreboard players add @s bacaped_advancements 1

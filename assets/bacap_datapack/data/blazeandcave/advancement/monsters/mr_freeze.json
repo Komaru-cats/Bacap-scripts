@@ -1,0 +1,28 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:ice_ball"
+		},
+		"title": {"translate":"Mr. Freeze"},
+		"description": {"color":"green","translate":"Kill a Frostbite"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:monsters/desert_nomad",
+	"rewards": {
+		"function": "bacap_rewards:monsters/mr_freeze"
+	},		
+	"criteria": {
+		"frostbite": {
+			"trigger": "minecraft:player_killed_entity",
+			"conditions": {
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "minecraft:frostbite"
+					}
+				}
+			}
+		}
+	}
+}

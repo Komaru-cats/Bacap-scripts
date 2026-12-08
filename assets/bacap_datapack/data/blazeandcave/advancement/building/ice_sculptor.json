@@ -1,0 +1,76 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:packed_ice_bricks"
+		},
+		"title": {"translate":"Ice Sculptor"},
+		"description": {"color":"green","translate":"Craft or collect all forms of Packed Ice Bricks and Chiseled Packed Ice"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:building/fake_igloo",
+	"rewards": {
+		"function": "bacap_rewards:building/ice_sculptor"
+	},		
+	"criteria": {
+		"packed_ice_brick": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_bricks"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_slab"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_stairs"
+						]
+					}
+				]
+			}
+		},
+		"packed_ice_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:packed_ice_brick_wall"
+						]
+					}
+				]
+			}
+		},
+		"chiseled_packed_ice": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:chiseled_packed_ice"
+						]
+					}
+				]
+			}
+		}
+	}
+}

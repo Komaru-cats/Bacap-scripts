@@ -1,0 +1,20 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:blue_ice"
+		},
+		"title": {"translate":"Slide on By"},
+		"description": {"color":"#75E1FF","translate":"Have a cold Sulfur Cube produce Frosted Ice"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:mining/truly_an_all_purpose_tool",
+	"rewards": {
+		"function": "bacap_rewards:mining/slide_on_by"
+	},
+	"criteria": {
+		"slide_on_by": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

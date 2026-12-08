@@ -1020,6 +1020,54 @@
 					}
 				}
 			}
+		},
+		"an_autumnal_equinox": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/an_autumnal_equinox": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sproing": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/sproing": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pumpkin_pastures": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:farming/pumpkin_pastures": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

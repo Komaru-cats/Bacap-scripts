@@ -988,6 +988,54 @@
 					}
 				}
 			}
+		},
+		"ice_ball_coming_up": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:weaponry/ice_ball_coming_up": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"what_goes_around_comes_around": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"minecraft:adventure/what_goes_around_comes_around": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pillow_fight": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player":  {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"blazeandcave:weaponry/pillow_fight": true
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 }

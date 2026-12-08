@@ -26,8 +26,8 @@
 		}
 	},
 	"minecraft:spider": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -38,8 +38,8 @@
 		}
 	},
 	"minecraft:zombified_piglin": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -50,8 +50,8 @@
 		}
 	},
 	"minecraft:enderman": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -62,8 +62,8 @@
 		}
 	},
 	"minecraft:blaze": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -74,8 +74,8 @@
 		}
 	},
 	"minecraft:creeper": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -86,8 +86,8 @@
 		}
 	},
 	"minecraft:evoker": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -98,8 +98,8 @@
 		}
 	},
 	"minecraft:ghast": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -110,8 +110,8 @@
 		}
 	},
 	"minecraft:guardian": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -122,8 +122,8 @@
 		}
 	},
 	"minecraft:husk": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -134,8 +134,8 @@
 		}
 	},
 	"minecraft:magma_cube": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -146,8 +146,8 @@
 		}
 	},
 	"minecraft:shulker": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -158,8 +158,8 @@
 		}
 	},
 	"minecraft:silverfish": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -170,8 +170,8 @@
 		}
 	},
 	"minecraft:skeleton": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -182,8 +182,8 @@
 		}
 	},
 	"minecraft:slime": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -194,8 +194,8 @@
 		}
 	},
 	"minecraft:stray": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -206,8 +206,8 @@
 		}
 	},
 	"minecraft:vindicator": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -218,8 +218,8 @@
 		}
 	},
 	"minecraft:witch": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -230,8 +230,8 @@
 		}
 	},
 	"minecraft:wither_skeleton": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -242,8 +242,8 @@
 		}
 	},
 	"minecraft:zombie": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -254,8 +254,8 @@
 		}
 	},
 	"minecraft:zombie_villager": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -266,8 +266,8 @@
 		}
 	},
 	"minecraft:phantom": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -278,8 +278,8 @@
 		}
 	},
 	"minecraft:drowned": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -290,8 +290,8 @@
 		}
 	},
 	"minecraft:pillager": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -302,8 +302,8 @@
 		}
 	},
 	"minecraft:ravager": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -314,8 +314,8 @@
 		}
 	},
 	"minecraft:endermite": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -326,8 +326,8 @@
 		}
 	},
 	"minecraft:vex": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -338,8 +338,8 @@
 		}
 	},
 	"minecraft:piglin": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -350,8 +350,8 @@
 		}
 	},
 	"minecraft:hoglin": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -362,8 +362,8 @@
 		}
 	},
 	"minecraft:zoglin": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -374,8 +374,8 @@
 		}
 	},
 	"minecraft:wither": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -386,8 +386,8 @@
 		}
 	},
 	"minecraft:piglin_brute": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -398,8 +398,8 @@
 		}
 	},
 	"minecraft:warden": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -410,8 +410,8 @@
 		}
 	},
 	"minecraft:breeze": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -422,8 +422,8 @@
 		}
 	},
 	"minecraft:bogged": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -434,8 +434,8 @@
 		}
 	},
 	"minecraft:skeleton_horse": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -446,8 +446,8 @@
 		}
 	},
 	"minecraft:zombie_horse": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -458,8 +458,8 @@
 		}
 	},
 	"minecraft:zombie_nautilus": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -470,8 +470,8 @@
 		}
 	},
 	"minecraft:camel_husk": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
@@ -482,13 +482,25 @@
 		}
 	},
 	"minecraft:parched": {
-	  "trigger": "minecraft:kill_mob_near_sculk_catalyst",
-	  "conditions": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
 			"entity": {
 				"type": "minecraft:entity_properties",
 				"entity": "this",
 				"predicate": {
 					"entity_type": "minecraft:parched"
+				}
+			}
+		}
+	},
+	"minecraft:frostbite": {
+		"trigger": "minecraft:kill_mob_near_sculk_catalyst",
+		"conditions": {
+			"entity": {
+				"type": "minecraft:entity_properties",
+				"entity": "this",
+				"predicate": {
+					"entity_type": "minecraft:frostbite"
 				}
 			}
 		}

@@ -33,7 +33,8 @@
 					"minecraft:oozing": {},
 					"minecraft:weaving": {},
 					"minecraft:infested": {},
-					"minecraft:wind_charged": {}
+					"minecraft:wind_charged": {},
+					"minecraft:freezing": {}
 				}
 			}
 		}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:brittle_ice"
+		},
+		"title": {"translate":"What Goes Around Comes Around"},
+		"description": {"color":"#75E1FF","translate":"Kill a Frostbite using an Ice Ball"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:weaponry/ice_ball_coming_up",
+	"rewards": {
+		"function": "bacap_rewards:weaponry/what_goes_around_comes_around"
+	},		
+	"criteria": {
+		"snowball": {
+			"trigger": "minecraft:player_killed_entity",
+			"conditions": {
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"entity_type": "minecraft:frostbite"
+					}
+				},
+				"killing_blow": {
+					"tags": [
+						{
+							"id": "#minecraft:is_projectile",
+							"expected": true
+						}
+					],
+					"direct_entity": {
+						"entity_type": "minecraft:ice_ball"
+					}
+				}
+			}
+		}
+	}
+}

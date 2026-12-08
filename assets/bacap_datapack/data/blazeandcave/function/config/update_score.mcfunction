@@ -1307,7 +1307,7 @@ execute as @a[advancements={blazeandcave:nether/snow_cone=true}] run scoreboard 
 execute as @a[advancements={blazeandcave:nether/hot_air_balloon=true}] run scoreboard players add @s bac_advancements 1
 execute as @a[advancements={blazeandcave:nether/midport_village=true}] run scoreboard players add @s bac_advancements 1
 execute as @a[advancements={blazeandcave:nether/lead_zeppelin=true}] run scoreboard players add @s bac_advancements 1
-execute as @a[advancements={blazeandcave:nether/pillow_fight=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:nether/balloon_battle=true}] run scoreboard players add @s bac_advancements 1
 execute as @a[advancements={blazeandcave:nether/collateral_damage=true}] run scoreboard players add @s bac_advancements 1
 
 execute as @a[advancements={blazeandcave:potion/string_shot=true}] run scoreboard players add @s bac_advancements 1
@@ -1369,7 +1369,7 @@ execute as @a[advancements={blazeandcave:monsters/lancelot=true}] run scoreboard
 execute as @a[advancements={blazeandcave:monsters/sands_the_skeleton=true}] run scoreboard players add @s bac_advancements 1
 execute as @a[advancements={blazeandcave:monsters/unwanted_passenger=true}] run scoreboard players add @s bac_advancements 1
 execute as @a[advancements={blazeandcave:monsters/ride_or_dry=true}] run scoreboard players add @s bac_advancements 1
-#execute as @a[advancements={blazeandcave:monsters/jockey_jamboree=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:challenges/jockey_jamboree=true}] run scoreboard players add @s bac_advancements 1
 #execute as @a[advancements={blazeandcave:monsters/the_wicked_witch_of_the_west=true}] run scoreboard players add @s bac_advancements 1
 
 execute as @a[advancements={blazeandcave:weaponry/time_to_hunt=true}] run scoreboard players add @s bac_advancements 1
@@ -1399,6 +1399,49 @@ execute as @a[advancements={blazeandcave:statistics/lord_helix=true}] run scoreb
 execute as @a[advancements={blazeandcave:potion/water_balloon=true}] run scoreboard players add @s bac_advancements 1
 
 execute as @a[advancements={blazeandcave:end/taking_the_scenic_route=true}] run scoreboard players add @s bac_advancements 1
+
+
+# The following advancements were added in version 1.22
+execute as @a[advancements={blazeandcave:mining/glaciator=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:mining/thinner_ice=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:mining/frostburn=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:mining/aracold=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:mining/slide_on_by=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:mining/geothermal_spring=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:building/taking_a_break=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/why_isnt_this_rainbow=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/couch_potato=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/strawman_fallacy=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/the_last_straw=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/were_gonna_make_you_poplar=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/fake_igloo=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/ice_sculptor=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/deep_substrate_foliated_calcite=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/diorite_digger=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/granite_grinder=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:building/andesite_accumulator=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:farming/an_autumnal_equinox=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:farming/sproing=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:farming/pumpkin_pastures=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:monsters/mr_freeze=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:weaponry/ice_ball_coming_up=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={minecraft:adventure/what_goes_around_comes_around=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:weaponry/pillow_fight=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:biomes/poplar_vote=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:biomes/the_four_seasons=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:adventure/the_wolves_got_em=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:adventure/happy_camper=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:adventure/mcflurry=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:adventure/mixtape_maker=true}] run scoreboard players add @s bac_advancements 1
+
+execute as @a[advancements={blazeandcave:potion/brain_freeze=true}] run scoreboard players add @s bac_advancements 1
+execute as @a[advancements={blazeandcave:potion/freeze_ray=true}] run scoreboard players add @s bac_advancements 1
 
 
 

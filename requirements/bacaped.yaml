@@ -546,7 +546,7 @@ bacaped:building/bee_design:
   default: Make a 3x3 platform out of beehives and stand in the center
 
 bacaped:challenges/dead_carnival:
-  default: Kill a Bogged, Zombie, Zombie Horse, Zombie Nautilus, Drowned, Husk, Camel Husk, Phantom, Skeleton, Skeleton Horse, Stray, Parched, Wither Skeleton, Zombie Villager, Zombified Piglin and Zoglin with a single firework rocket
+  default: Kill a Bogged, Zombie, Zombie Horse, Zombie Nautilus, Drowned, Husk, Camel Husk, Phantom, Skeleton, Skeleton Horse, Stray, Parched, Wither Skeleton, Zombie Villager, Zombified Piglin, Frostbite and Zoglin with a single firework rocket
 
 bacaped:challenges/definitely_not_raid_farming:
   default: 
@@ -651,9 +651,10 @@ bacaped:challenges/magic_kingdom:
 
 bacaped:challenges/mob_universe:
   default: |-
-    Collect all types of mobs from their dimension in each dimension within 128 blocks of you. Overworld Mobs: Allay, Armadillo, Axolotl, Bat, Camel, Cat, Chicken, Cod, Cow, Donkey, Frog, Glow Squid, Horse, Mooshroom, Mule, Ocelot, Parrot, Pig, Pufferfish, Rabbit, Salmon, Sheep, Skeleton Horse, Sniffer, Snow Golem, Squid, Tadpole, Tropical Fish, Turtle, Villager, Wandering Trader, Bee, Cave Spider, Dolphin, Drowned, Fox, Goat, Iron Golem, Llama, Panda, Polar Bear, Spider, Trader Llama, Wolf, Bogged, Breeze, Creeper, Elder Guardian, Evoker, Guardian, Husk, Phantom, Pillager, Ravager, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Warden, Witch, Zombie, Zombie Villager, Creaking
-    Nether Mobs: Strider, Zombified Piglin, Blaze, Magma Cube, Piglin Brute, Wither Skeleton, Zoglin, Hoglin, Wither
-    End Mobs: Enderman, Endermite, Shulker, Ender Dragon
+    Collect all types of mobs from their dimension in each dimension within 128 blocks of you.
+    Overworld Mobs: Allay, Armadillo, Axolotl, Bat, Bee, Bogged, Breeze, Camel, Camel Husk, Cat, Cave Spider, Chicken, Cod, Copper Golem, Cow, Creaking, Creeper, Dolphin, Donkey, Drowned, Elder Guardian, Evoker, Fox, Frog, Frostbite, Glow Squid, Goat, Guardian, Horse, Husk, Iron Golem, Llama, Mooshroom, Mule, Nautilus, Ocelot, Panda, Parched, Parrot, Phantom, Pig, Pillager, Polar Bear, Pufferfish, Rabbit, Ravager, Salmon, Sheep, Silverfish, Skeleton, Skeleton Horse, Slime, Sniffer, Snow Golem, Spider, Squid, Stray, Sulfur Cube, Tadpole, Trader Llama, Tropical Fish, Turtle, Vex, Villager, Vindicator, Wandering Trader, Warden, Witch, Wolf, Zombie, Zombie Horse, Zombie Nautilus, Zombie Villager
+    Nether Mobs: Blaze, Ghast, Happy Ghast, Hoglin, Magma Cube, Piglin, Piglin Brute, Strider, Wither, Wither Skeleton, Zoglin, Zombified Piglin
+    End Mobs: Ender Dragon, Enderman, Endermite, Shulker
 
 bacaped:challenges/so_bright:
   default: 
@@ -846,7 +847,7 @@ bacaped:challenges/big_horse_adventure:
   default: 
 
 bacaped:challenges/professional_assassin:
-  default: 'Kill these mobs 25 times: Bat, Armadillo, Breeze, Bogged, Chicken, Cod, Cow, Mooshroom, Pig, Rabbit, Sheep, Salmon, Squid, Tropical Fish, Turtle, Villager, Pufferfish, Cave Spider, Enderman, Panda, Polar Bear, Spider, Zombified Piglin, Blaze, Creeper, Drowned, Elder Guardian, Endermite, Evoker, Ghast, Guardian, Husk, Magma Cube, Phantom, Pillager, Ravager, Shulker, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Witch, Wither Skeleton, Zombie Villager, Zombie, Cat, Donkey, Horse, Llama, Mule, Parrot, Trader Llama, Wolf, Dolphin, Fox, Ocelot, Iron Golem, Snow Golem, Wither, Bee, Piglin, Hoglin, Strider, Zoglin, Piglin Brute, Axolotl, Glow Squid, Goat, Frog, Tadpole, Allay, Warden, Camel, Sniffer, Ender Dragon, Creaking and kill a Wandering Trader and Skeleton Horse at least once'
+  default: 'Kill these mobs 25 times: Bat, Armadillo, Breeze, Bogged, Chicken, Cod, Cow, Mooshroom, Pig, Rabbit, Sheep, Salmon, Squid, Tropical Fish, Turtle, Villager, Pufferfish, Cave Spider, Enderman, Panda, Polar Bear, Spider, Zombified Piglin, Blaze, Creeper, Drowned, Elder Guardian, Endermite, Evoker, Ghast, Guardian, Husk, Magma Cube, Phantom, Pillager, Ravager, Shulker, Silverfish, Skeleton, Slime, Stray, Vex, Vindicator, Witch, Wither Skeleton, Zombie Villager, Zombie, Cat, Donkey, Horse, Llama, Mule, Parrot, Trader Llama, Wolf, Dolphin, Fox, Ocelot, Iron Golem, Snow Golem, Wither, Bee, Piglin, Hoglin, Strider, Zoglin, Piglin Brute, Axolotl, Glow Squid, Goat, Frog, Tadpole, Allay, Warden, Camel, Sniffer, Ender Dragon, Creaking, Frostbite and kill a Wandering Trader and Skeleton Horse at least once'
 
 bacaped:challenges/pulse_detonation_engine:
   default: 
@@ -882,7 +883,7 @@ bacaped:potion/jump_for_joy:
   default: Kill a Rabbit, Slime, Magma Cube, Sulfur Cube, Frog, Goat while both you and them have a Jump Boost Effect
 
 bacaped:potion/master_of_effects:
-  default: "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1"
+  default: "Have all the effects of a certain level or higher not at the same time: Speed 2, Slowness 6, Strength 2, Jump Boost 2, Regeneration 2, Fire Resistance 1, Water Breathing 1, Invisibility 1, Night Vision 1, Weakness 1, Poison 2, Wither 2, Haste 2, Mining Fatigue 3, Levitation 1, Glowing 1, Absorption 4, Hunger 3, Nausea 1, Resistance 4, Slow Falling 1, Conduit Power 1, Dolphin's Grace 1, Blindness 1, Hero of the Village 5, Darkness 1, Oozing 1, Weaving 1, Infested 1, Wind Charged 1, Raid Omen 5, Bad Omen 5, Trial Omen 1, Breath of the Nautilus 1, Freezing 1"
 
 bacaped:potion/trial_potions:
   default: 
@@ -936,7 +937,7 @@ bacaped:bacap/enhanced_enchanting_milestone:
 bacaped:biomes/hydrodynamic:
   default: Get hit by a Polar Bear in the water
 
-bacaped:biomes/ice_sculptor:
+bacaped:biomes/glacial_architect:
   default: 
 
 bacaped:challenges/baron_munchausen:
@@ -1200,7 +1201,7 @@ bacaped:end/a_diverting_misconception:
   default: 
 
 bacaped:mining/the_gravity_of_the_situation:
-  default: 'Have all of the following falling blocks within 16 blocks of you simultaneously: Dragon Egg, Anvil, Chipped Anvil, Damaged Anvil, Scaffolding, Suspicious Sand, Suspicious Gravel, Pointed Dripstone, Sulfur Spike, All 16 colors of Concrete Powder, Sand, Red Sand, Gravel'
+  default: 'Have all of the following falling blocks within 16 blocks of you simultaneously: Dragon Egg, Anvil, Chipped Anvil, Damaged Anvil, Scaffolding, Suspicious Sand, Suspicious Gravel, Icicle, Pointed Dripstone, Sulfur Spike, All 16 colors of Concrete Powder, Sand, Red Sand, Gravel'
 
 bacaped:statistics/careful_excavator:
   default: 

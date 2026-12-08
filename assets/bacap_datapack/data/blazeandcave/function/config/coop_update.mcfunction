@@ -1143,32 +1143,32 @@ execute if score blazeandcave:end/dogfight bac_obtained matches 1.. run advancem
 execute if score blazeandcave:challenges/riddle_me_this bac_obtained matches 1.. run advancement grant @a only blazeandcave:challenges/riddle_me_this
 
 # The following advancements are in the Terralith version for 1.13.X. When running normal BACAP, these commands won't do anything
-execute if score blazeandcave:biomes/one_small_steppe_for_man bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/one_small_steppe_for_man
-execute if score blazeandcave:biomes/o_land_o_bloom bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/o_land_o_bloom
-execute if score blazeandcave:biomes/over_the_moon bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/over_the_moon
-execute if score blazeandcave:biomes/smarter_than_the_average_bear bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/smarter_than_the_average_bear
-execute if score blazeandcave:biomes/choco_mountain bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/choco_mountain
-execute if score blazeandcave:biomes/the_world_is_your_canvas bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/the_world_is_your_canvas
-execute if score blazeandcave:biomes/eruption_in_the_air bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/eruption_in_the_air
-execute if score blazeandcave:biomes/skylanders bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/skylanders
-execute if score blazeandcave:biomes/aesthetic bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/aesthetic
-execute if score blazeandcave:biomes/alpha_days bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/alpha_days
-execute if score blazeandcave:biomes/the_boreal_deal bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/the_boreal_deal
-execute if score blazeandcave:biomes/a_grassy_nature bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/a_grassy_nature
-execute if score blazeandcave:biomes/highlander bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/highlander
-execute if score blazeandcave:biomes/bushranger bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/bushranger
-execute if score blazeandcave:biomes/a_cliffhanger bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/a_cliffhanger
-execute if score blazeandcave:biomes/pretty_in_purple bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/pretty_in_purple
-execute if score blazeandcave:biomes/master_spelunker bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/master_spelunker
-execute if score blazeandcave:biomes/terralithic bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/terralithic
+#execute if score blazeandcave:biomes/one_small_steppe_for_man bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/one_small_steppe_for_man
+#execute if score blazeandcave:biomes/o_land_o_bloom bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/o_land_o_bloom
+#execute if score blazeandcave:biomes/over_the_moon bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/over_the_moon
+#execute if score blazeandcave:biomes/smarter_than_the_average_bear bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/smarter_than_the_average_bear
+#execute if score blazeandcave:biomes/choco_mountain bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/choco_mountain
+#execute if score blazeandcave:biomes/the_world_is_your_canvas bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/the_world_is_your_canvas
+#execute if score blazeandcave:biomes/eruption_in_the_air bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/eruption_in_the_air
+#execute if score blazeandcave:biomes/skylanders bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/skylanders
+#execute if score blazeandcave:biomes/aesthetic bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/aesthetic
+#execute if score blazeandcave:biomes/alpha_days bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/alpha_days
+#execute if score blazeandcave:biomes/the_boreal_deal bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/the_boreal_deal
+#execute if score blazeandcave:biomes/a_grassy_nature bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/a_grassy_nature
+#execute if score blazeandcave:biomes/highlander bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/highlander
+#execute if score blazeandcave:biomes/bushranger bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/bushranger
+#execute if score blazeandcave:biomes/a_cliffhanger bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/a_cliffhanger
+#execute if score blazeandcave:biomes/pretty_in_purple bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/pretty_in_purple
+#execute if score blazeandcave:biomes/master_spelunker bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/master_spelunker
+#execute if score blazeandcave:biomes/terralithic bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/terralithic
 
-execute if score blazeandcave:biomes/land_of_icicles bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/land_of_icicles
-execute if score blazeandcave:adventure/castle_of_hrrms bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/castle_of_hrrms
-execute if score blazeandcave:adventure/remote_shelter bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/remote_shelter
-execute if score blazeandcave:adventure/spire_of_ice bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/spire_of_ice
-execute if score blazeandcave:adventure/under_the_ice bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/under_the_ice
-execute if score blazeandcave:adventure/a_journey_begins bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/a_journey_begins
-execute if score blazeandcave:adventure/expedition_of_discovery bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/expedition_of_discovery
+#execute if score blazeandcave:biomes/land_of_icicles bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/land_of_icicles
+#execute if score blazeandcave:adventure/castle_of_hrrms bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/castle_of_hrrms
+#execute if score blazeandcave:adventure/remote_shelter bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/remote_shelter
+#execute if score blazeandcave:adventure/spire_of_ice bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/spire_of_ice
+#execute if score blazeandcave:adventure/under_the_ice bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/under_the_ice
+#execute if score blazeandcave:adventure/a_journey_begins bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/a_journey_begins
+#execute if score blazeandcave:adventure/expedition_of_discovery bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/expedition_of_discovery
 
 # The following advancements were added in version 1.14
 execute if score minecraft:adventure/avoid_vibration bac_obtained matches 1.. run advancement grant @a only minecraft:adventure/avoid_vibration
@@ -1242,7 +1242,7 @@ execute if score blazeandcave:weaponry/spleaf bac_obtained matches 1.. run advan
 execute if score blazeandcave:weaponry/there_it_goes bac_obtained matches 1.. run advancement grant @a only blazeandcave:weaponry/there_it_goes
 execute if score blazeandcave:end/unending_hell bac_obtained matches 1.. run advancement grant @a only blazeandcave:end/unending_hell
 
-execute if score blazeandcave:adventure/totally_not_terraria bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/totally_not_terraria
+#execute if score blazeandcave:adventure/totally_not_terraria bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/totally_not_terraria
 
 # The following advancements were added in version 1.16
 execute if score blazeandcave:redstone/calibration_sensation bac_obtained matches 1.. run advancement grant @a only blazeandcave:redstone/calibration_sensation
@@ -1301,7 +1301,7 @@ execute if score minecraft:husbandry/feed_snifflet bac_obtained matches 1.. run 
 execute if score minecraft:husbandry/plant_any_sniffer_seed bac_obtained matches 1.. run advancement grant @a only minecraft:husbandry/plant_any_sniffer_seed
 execute if score minecraft:adventure/read_power_of_chiseled_bookshelf bac_obtained matches 1.. run advancement grant @a only minecraft:adventure/read_power_of_chiseled_bookshelf
 
-execute if score nullscape:root bac_obtained matches 1.. run advancement grant @a only nullscape:root
+#execute if score nullscape:root bac_obtained matches 1.. run advancement grant @a only nullscape:root
 
 execute if score minecraft:adventure/brush_armadillo bac_obtained matches 1.. run advancement grant @a only minecraft:adventure/brush_armadillo
 execute if score minecraft:husbandry/repair_wolf_armor bac_obtained matches 1.. run advancement grant @a only minecraft:husbandry/repair_wolf_armor
@@ -1407,7 +1407,7 @@ execute if score blazeandcave:nether/snow_cone bac_obtained matches 1.. run adva
 execute if score blazeandcave:nether/hot_air_balloon bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/hot_air_balloon
 execute if score blazeandcave:nether/midport_village bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/midport_village
 execute if score blazeandcave:nether/lead_zeppelin bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/lead_zeppelin
-execute if score blazeandcave:nether/pillow_fight bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/pillow_fight
+execute if score blazeandcave:nether/balloon_battle bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/balloon_battle
 execute if score blazeandcave:nether/collateral_damage bac_obtained matches 1.. run advancement grant @a only blazeandcave:nether/collateral_damage
 
 execute if score blazeandcave:potion/string_shot bac_obtained matches 1.. run advancement grant @a only blazeandcave:potion/string_shot
@@ -1497,5 +1497,47 @@ execute if score blazeandcave:potion/water_balloon bac_obtained matches 1.. run 
 
 execute if score blazeandcave:end/taking_the_scenic_route bac_obtained matches 1.. run advancement grant @a only blazeandcave:end/taking_the_scenic_route
 
-execute if score blazeandcave:monsters/jockey_jamboree bac_obtained matches 1.. run advancement grant @a only blazeandcave:monsters/jockey_jamboree
+execute if score blazeandcave:challenges/jockey_jamboree bac_obtained matches 1.. run advancement grant @a only blazeandcave:challenges/jockey_jamboree
+
+
+execute if score blazeandcave:mining/glaciator bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/glaciator
+execute if score blazeandcave:mining/thinner_ice bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/thinner_ice
+execute if score blazeandcave:mining/frostburn bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/frostburn
+execute if score blazeandcave:mining/aracold bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/aracold
+execute if score blazeandcave:mining/slide_on_by bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/slide_on_by
+execute if score blazeandcave:mining/geothermal_spring bac_obtained matches 1.. run advancement grant @a only blazeandcave:mining/geothermal_spring
+
+execute if score blazeandcave:building/taking_a_break bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/taking_a_break
+execute if score blazeandcave:building/why_isnt_this_rainbow bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/why_isnt_this_rainbow
+execute if score blazeandcave:building/couch_potato bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/couch_potato
+execute if score blazeandcave:building/strawman_fallacy bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/strawman_fallacy
+execute if score blazeandcave:building/the_last_straw bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/the_last_straw
+execute if score blazeandcave:building/were_gonna_make_you_poplar bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/were_gonna_make_you_poplar
+execute if score blazeandcave:building/fake_igloo bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/fake_igloo
+execute if score blazeandcave:building/ice_sculptor bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/ice_sculptor
+execute if score blazeandcave:building/deep_substrate_foliated_calcite bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/deep_substrate_foliated_calcite
+execute if score blazeandcave:building/diorite_digger bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/diorite_digger
+execute if score blazeandcave:building/granite_grinder bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/granite_grinder
+execute if score blazeandcave:building/andesite_accumulator bac_obtained matches 1.. run advancement grant @a only blazeandcave:building/andesite_accumulator
+
+execute if score blazeandcave:farming/an_autumnal_equinox bac_obtained matches 1.. run advancement grant @a only blazeandcave:farming/an_autumnal_equinox
+execute if score blazeandcave:farming/sproing bac_obtained matches 1.. run advancement grant @a only blazeandcave:farming/sproing
+execute if score blazeandcave:farming/pumpkin_pastures bac_obtained matches 1.. run advancement grant @a only blazeandcave:farming/pumpkin_pastures
+
+execute if score blazeandcave:monsters/mr_freeze bac_obtained matches 1.. run advancement grant @a only blazeandcave:monsters/mr_freeze
+
+execute if score blazeandcave:weaponry/ice_ball_coming_up bac_obtained matches 1.. run advancement grant @a only blazeandcave:weaponry/ice_ball_coming_up
+execute if score minecraft:adventure/what_goes_around_comes_around bac_obtained matches 1.. run advancement grant @a only minecraft:adventure/what_goes_around_comes_around
+execute if score blazeandcave:weaponry/pillow_fight bac_obtained matches 1.. run advancement grant @a only blazeandcave:weaponry/pillow_fight
+
+execute if score blazeandcave:biomes/poplar_vote bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/poplar_vote
+execute if score blazeandcave:biomes/the_four_seasons bac_obtained matches 1.. run advancement grant @a only blazeandcave:biomes/the_four_seasons
+
+execute if score blazeandcave:adventure/the_wolves_got_em bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/the_wolves_got_em
+execute if score blazeandcave:adventure/happy_camper bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/happy_camper
+execute if score blazeandcave:adventure/mcflurry bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/mcflurry
+execute if score blazeandcave:adventure/mixtape_maker bac_obtained matches 1.. run advancement grant @a only blazeandcave:adventure/mixtape_maker
+
+execute if score blazeandcave:potion/brain_freeze bac_obtained matches 1.. run advancement grant @a only blazeandcave:potion/brain_freeze
+execute if score blazeandcave:potion/freeze_ray bac_obtained matches 1.. run advancement grant @a only blazeandcave:potion/freeze_ray
 

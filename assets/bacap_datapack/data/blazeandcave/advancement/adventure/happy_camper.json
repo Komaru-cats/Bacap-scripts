@@ -1,0 +1,23 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:oxidized_copper_chest"
+		},
+		"title": {"translate":"Happy Camper"},
+		"description": {"color":"#75E1FF","translate":"Open an Abandoned Camp's secret chest"},
+		"announce_to_chat": true,
+		"frame": "goal"
+	},
+	"parent": "blazeandcave:adventure/the_wolves_got_em",
+	"rewards": {
+		"function": "bacap_rewards:adventure/happy_camper"
+	},		
+	"criteria": {
+		"abandoned_camp_secret_chest": {
+			"trigger": "minecraft:player_generates_container_loot",
+			"conditions": {
+				"loot_tables": "minecraft:chests/abandoned_camp_secret_chest"
+			}
+		}
+	}
+}

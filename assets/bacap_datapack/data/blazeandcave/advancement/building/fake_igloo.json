@@ -1,0 +1,64 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:snow_bricks"
+		},
+		"title": {"translate":"Fake Igloo"},
+		"description": {"color":"green","translate":"Craft or collect all forms of Snow Bricks"},
+		"announce_to_chat": true
+	},
+	"parent": "blazeandcave:building/fake_stronghold",
+	"rewards": {
+		"function": "bacap_rewards:building/fake_igloo"
+	},		
+	"criteria": {
+		"snow_brick": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_bricks"
+						]
+					}
+				]
+			}
+		},
+		"snow_brick_slab": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_slab"
+						]
+					}
+				]
+			}
+		},
+		"snow_brick_stairs": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_stairs"
+						]
+					}
+				]
+			}
+		},
+		"snow_brick_wall": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:snow_brick_wall"
+						]
+					}
+				]
+			}
+		}
+	}
+}

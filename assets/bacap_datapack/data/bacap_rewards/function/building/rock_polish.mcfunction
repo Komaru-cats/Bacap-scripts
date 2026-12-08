@@ -1,5 +1,5 @@
 
-function bacap_rewards:advancement_made_macro {adv_id:"blazeandcave:building/rock_polish",reward_id:"building/rock_polish",tier:"task"}
+function bacap_rewards:advancement_made_macro {adv_id:"blazeandcave:building/rock_polish",reward_id:"building/rock_polish",tier:"goal"}
 
 
 
