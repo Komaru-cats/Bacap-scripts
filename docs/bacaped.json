@@ -61,7 +61,7 @@
           "id": "minecraft:tipped_arrow",
           "count": 1,
           "title": "Arrow from the Wind",
-          "description": "Each shot with this arrow creates a\ntornado",
+          "description": "Each shot with this arrow creates a tornado",
           "title_color": "#C3E9FF",
           "unbreakable": false
         }
@@ -386,7 +386,7 @@
           "id": "minecraft:gold_nugget",
           "count": 1,
           "title": "Fern Collector's Medal",
-          "description": "You've gathered enough grass\nto start your own jungle",
+          "description": "You've gathered enough grass to start your own jungle",
           "title_color": "#6ADA62",
           "unbreakable": false
         }
@@ -499,7 +499,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Komaru's Head",
-          "description": "My favorite cat's name is Komaru. A playful\nyet mischievous goofball who has a big loving\nheart. Komaru has pretty gray fur with small\npatches of white on her paws and chest. Her\nresplendent green eyes shimmer with\ncleverness and cunning. She loves to chase\ntoys and climb high places, most of all,\nshe is always ready for cuddles and will purr\nsoftly in your embrace. Komaru brings so\nmuch joy and happiness to my life",
+          "description": "My favorite cat's name is Komaru. A playful yet mischievous goofball who has a big loving heart. Komaru has pretty gray fur with small patches of white on her paws and chest. Her resplendent green eyes shimmer with cleverness and cunning. She loves to chase toys and climb high places, most of all, she is always ready for cuddles and will purr softly in your embrace. Komaru brings so much joy and happiness to my life",
           "title_color": "#FFD5FD",
           "unbreakable": false,
           "player_head_data": {
@@ -1331,7 +1331,7 @@
           "id": "minecraft:copper_golem_statue",
           "count": 1,
           "title": "Crafters",
-          "description": "They're the tiny men!\nThe ones working inside all machinery\nto ensure proper function",
+          "description": "They're the tiny men! The ones working inside all machinery to ensure proper function",
           "title_color": "#E52A12",
           "unbreakable": false
         }
@@ -1541,7 +1541,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Baby Pig",
-          "description": "Proof that you successfully ran the most\nchaotic daycare in Minecraft",
+          "description": "Proof that you successfully ran the most chaotic daycare in Minecraft",
           "title_color": "#FF86B5",
           "unbreakable": false,
           "player_head_data": {
@@ -1701,7 +1701,7 @@
           "id": "minecraft:cactus",
           "count": 1,
           "title": "The World Cactus",
-          "description": "Feed it to your camel, he's definitely\ntired",
+          "description": "Feed it to your camel, he's definitely tired",
           "title_color": "#31FF2F",
           "unbreakable": false
         }
@@ -2327,7 +2327,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Shocked Pig",
-          "description": "Your Pig's face at the time of completing\nthis advancement",
+          "description": "Your Pig's face at the time of completing this advancement",
           "title_color": "#C00BD6",
           "unbreakable": false,
           "player_head_data": {
@@ -2603,7 +2603,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Frozen Turtle",
-          "description": "Unique headpiece, an ethereal fusion of\nnature's beauty and chilling elegance",
+          "description": "Unique headpiece, an ethereal fusion of nature's beauty and chilling elegance",
           "title_color": "#B3EEFF",
           "unbreakable": false,
           "player_head_data": {
@@ -2689,7 +2689,7 @@
           "id": "minecraft:pink_wool",
           "count": 1,
           "title": "The Pinkest Wool",
-          "description": "Soft, fluffy, delicate, blush-colored\nwool that radiates warmth and elegance",
+          "description": "Soft, fluffy, delicate, blush-colored wool that radiates warmth and elegance",
           "title_color": "#FFAFD2",
           "unbreakable": false
         }
@@ -2817,7 +2817,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "King Shrek",
-          "description": "In some cultures, Donkeys are revered as the\nsmartest animals",
+          "description": "In some cultures, Donkeys are revered as the smartest animals",
           "title_color": "#3AE068",
           "unbreakable": false,
           "player_head_data": {
@@ -2954,7 +2954,7 @@
           "id": "minecraft:compass",
           "count": 1,
           "title": "Discovery Compass",
-          "description": "And in this vast wide world,\nyou will always have a home",
+          "description": "And in this vast wide world, you will always have a home",
           "title_color": "#B1B6CF",
           "unbreakable": false
         }
@@ -2984,7 +2984,7 @@
           "id": "minecraft:goat_horn",
           "count": 1,
           "title": "Horn of the Wilderness",
-          "description": "The animal kingdom bows before you upon\nhearing this horn",
+          "description": "The animal kingdom bows before you upon hearing this horn",
           "title_color": "#ACACAC",
           "unbreakable": false
         }
@@ -3014,7 +3014,7 @@
           "id": "minecraft:filled_map",
           "count": 1,
           "title": "Mystic Map",
-          "description": "A blank map. It projects the whole\nworld's topography into your mind",
+          "description": "A blank map. It projects the whole world's topography into your mind",
           "title_color": "#FFD46B",
           "unbreakable": false
         }
@@ -3044,7 +3044,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "BluePrinter",
-          "description": "3D printing taken to the next level.\nThe world is just another string of filament",
+          "description": "3D printing taken to the next level. The world is just another string of filament",
           "title_color": "#80D1E3",
           "unbreakable": false,
           "player_head_data": {
@@ -3111,7 +3111,7 @@
           "id": "minecraft:experience_bottle",
           "count": 1,
           "title": "Essence of Knowledge",
-          "description": "All written history is distilled in\nthis small flask of near infinite power",
+          "description": "All written history is distilled in this small flask of near infinite power",
           "title_color": "#FFE857",
           "unbreakable": false
         }
@@ -3171,7 +3171,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Hay Bale of Plenty",
-          "description": "It may be just a bunch of wheat, but there is\nno better showing of your expertise in farming",
+          "description": "It may be just a bunch of wheat, but there is no better showing of your expertise in farming",
           "title_color": "#D5B066",
           "unbreakable": false,
           "player_head_data": {
@@ -3205,7 +3205,7 @@
           "id": "minecraft:leather_boots",
           "count": 1,
           "title": "Enhanced Boots",
-          "description": "A hero's reward, only given to those who are steadfast\nto all obstacles, and tough it out until the end!",
+          "description": "A hero's reward, only given to those who are steadfast to all obstacles, and tough it out until the end!",
           "title_color": "#74B021",
           "enchantments": {
             "protection": 5,
@@ -3241,7 +3241,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Mithril Core",
-          "description": "Lighter than a feather, harder than dragon\nscales",
+          "description": "Lighter than a feather, harder than dragon scales",
           "title_color": "#1FF0C2",
           "unbreakable": false,
           "player_head_data": {
@@ -3309,7 +3309,7 @@
           "id": "minecraft:netherite_block",
           "count": 1,
           "title": "Netherite Ore",
-          "description": "It used to be like this, millennia ago.\nThen the piglins arrived",
+          "description": "It used to be like this, millennia ago. Then the piglins arrived",
           "title_color": "#443A3B",
           "unbreakable": false
         }
@@ -3369,7 +3369,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Slimy Piston",
-          "description": "A key component in many redstone contraptions,\nperhaps almost as essential as the wires themselves",
+          "description": "A key component in many redstone contraptions, perhaps almost as essential as the wires themselves",
           "title_color": "#98D886",
           "unbreakable": false,
           "player_head_data": {
@@ -3433,7 +3433,7 @@
           "id": "minecraft:crossbow",
           "count": 1,
           "title": "Multi-Crossbow",
-          "description": "Contains too many projectiles…\nUse only in extreme cases",
+          "description": "Contains too many projectiles… Use only in extreme cases",
           "title_color": "#E3528A",
           "enchantments": {
             "minecraft:multishot": 1
@@ -3597,7 +3597,7 @@
           "id": "minecraft:light_blue_bed",
           "count": 1,
           "title": "The Softest Bed",
-          "description": "No matter where you place it, it always feels\nlike home",
+          "description": "No matter where you place it, it always feels like home",
           "title_color": "#B2E9FF",
           "unbreakable": false
         }
@@ -3976,7 +3976,7 @@
           "id": "minecraft:wind_charge",
           "count": 1,
           "title": "Storm Core",
-          "description": "In the heart of the storm, where light and\ndarkness merge into one",
+          "description": "In the heart of the storm, where light and darkness merge into one",
           "title_color": "#9CCDD5",
           "unbreakable": false
         }
@@ -4340,7 +4340,7 @@
           "id": "minecraft:iron_sword",
           "count": 1,
           "title": "The Vex Slayer",
-          "description": "Diary, I cannot convey all the pain and\nhumiliation I have experienced",
+          "description": "Diary, I cannot convey all the pain and humiliation I have experienced",
           "title_color": "#d9e5f0",
           "unbreakable": true
         }
@@ -4586,7 +4586,7 @@
           "id": "minecraft:emerald_block",
           "count": 1,
           "title": "Blockbuster",
-          "description": "Emeralds everywhere,\nand no raiders to be found",
+          "description": "Emeralds everywhere, and no raiders to be found",
           "title_color": "#A7F63E",
           "unbreakable": false
         }
@@ -4904,7 +4904,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Galaxy",
-          "description": "A universe built from cages, leads, and sheer\npatience",
+          "description": "A universe built from cages, leads, and sheer patience",
           "title_color": "#DFB1FF",
           "unbreakable": false,
           "player_head_data": {
@@ -4986,7 +4986,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Pig Pilot",
-          "description": "One small oink for a pig, one giant leap for\nbacon.",
+          "description": "One small oink for a pig, one giant leap for bacon.",
           "title_color": "#FFCAE8",
           "unbreakable": false,
           "player_head_data": {
@@ -5020,7 +5020,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Pile of Llama Masks",
-          "description": "Accumulating so many llama masks that even\nthe most stylish llamas would be envious!",
+          "description": "Accumulating so many llama masks that even the most stylish llamas would be envious!",
           "title_color": "#FFF98E",
           "unbreakable": false,
           "player_head_data": {
@@ -5057,7 +5057,7 @@
           "id": "minecraft:angler_pottery_sherd",
           "count": 1,
           "title": "Shard of Wisdom",
-          "description": "You've officially collected enough Pottery\nSherds to open a museum",
+          "description": "You've officially collected enough Pottery Sherds to open a museum",
           "title_color": "#BC855E",
           "unbreakable": false
         }
@@ -5133,7 +5133,7 @@
           "id": "minecraft:tnt",
           "count": 1,
           "title": "Atomic TNT",
-          "description": "Explosive! Explosive! Explosive!\nExplosive! Explosive! Explosive!\nExplosive! Explosive! Explosive!\nExplosive! Explosive! Explosive!\nExplosive! Explosive! Explosive!\nExplosive! Explosive! Explosive!",
+          "description": "Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive! Explosive!",
           "title_color": "#FF483A",
           "unbreakable": false
         }
@@ -5197,7 +5197,7 @@
           "id": "minecraft:golden_apple",
           "count": 1,
           "title": "The Most Golden Apple In The World",
-          "description": "Eighteen thousand ingots condensed into\nsevere dental trauma",
+          "description": "Eighteen thousand ingots condensed into severe dental trauma",
           "title_color": "#FFFAA2",
           "unbreakable": false
         }
@@ -5264,7 +5264,7 @@
           "id": "minecraft:bamboo_sign",
           "count": 1,
           "title": "Villager's Best Customer Badge",
-          "description": "You've emptied every merchant's inventory.\nThey'll miss you… or maybe not",
+          "description": "You've emptied every merchant's inventory. They'll miss you… or maybe not",
           "title_color": "#C775F0",
           "unbreakable": false
         }
@@ -5328,7 +5328,7 @@
           "id": "minecraft:oak_planks",
           "count": 1,
           "title": "Wooden Wreck",
-          "description": "Who needs durability when you can break it\nall in one hit?",
+          "description": "Who needs durability when you can break it all in one hit?",
           "title_color": "#D6B169",
           "unbreakable": false
         }
@@ -5396,7 +5396,7 @@
           "id": "minecraft:composter",
           "count": 1,
           "title": "There's more than it seems",
-          "description": "A monument to the days when hoppers ate\nserver ticks alive",
+          "description": "A monument to the days when hoppers ate server ticks alive",
           "title_color": "#C17646",
           "unbreakable": false
         }
@@ -5434,7 +5434,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Nuclear Bomb",
-          "description": "The ultimate firework thats definitely\nfor parties",
+          "description": "The ultimate firework thats definitely for parties",
           "title_color": "#201E1F",
           "unbreakable": false,
           "player_head_data": {
@@ -5471,7 +5471,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Kinetic Star",
-          "description": "Mass: 0.0006 grams. Kinetic energy: Several\nnuclear warheads",
+          "description": "Mass: 0.0006 grams. Kinetic energy: Several nuclear warheads",
           "title_color": "#CA5735",
           "unbreakable": false,
           "player_head_data": {
@@ -5604,7 +5604,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Ultimate Beacon",
-          "description": "Preheat oven to 400°F, place bacon on a\nrack over a baking sheet, bake for 15-20\nminutes, and drain on paper towels",
+          "description": "Preheat oven to 400°F, place bacon on a rack over a baking sheet, bake for 15-20 minutes, and drain on paper towels",
           "title_color": "#BDF3FF",
           "unbreakable": false,
           "player_head_data": {
@@ -6075,7 +6075,7 @@
           "id": "minecraft:end_stone",
           "count": 1,
           "title": "Charged End Stone",
-          "description": "Was found on the forgotten islands of\nthe End",
+          "description": "Was found on the forgotten islands of the End",
           "title_color": "#E4EC9D",
           "unbreakable": false
         }
@@ -6112,7 +6112,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Clown Mask",
-          "description": "Given to those who know that behind every\nsmile, there's a pain!",
+          "description": "Given to those who know that behind every smile, there's a pain!",
           "title_color": "#FF899D",
           "unbreakable": false,
           "player_head_data": {
@@ -6383,7 +6383,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Lunacy Endermite",
-          "description": "You looked into the spyglass. Madness looked\nback",
+          "description": "You looked into the spyglass. Madness looked back",
           "title_color": "#AF8BED",
           "unbreakable": false,
           "player_head_data": {
@@ -6692,7 +6692,7 @@
           "id": "minecraft:black_concrete",
           "count": 1,
           "title": "Absolute Dark Hole",
-          "description": "The perfect accessory for hiding your\nquestionable late-night snacking habits!",
+          "description": "The perfect accessory for hiding your questionable late-night snacking habits!",
           "title_color": "#000000",
           "unbreakable": false
         }
@@ -6814,7 +6814,7 @@
           "id": "minecraft:apple",
           "count": 1,
           "title": "Bad Apple",
-          "description": "A rare feat achieved only by collecting\ncountless apples",
+          "description": "A rare feat achieved only by collecting countless apples",
           "title_color": "#FF4365",
           "unbreakable": false
         }
@@ -7169,7 +7169,7 @@
           "id": "minecraft:writable_book",
           "count": 1,
           "title": "Book from the Bookshelf",
-          "description": "Have you not heard of this magnificent,\nunparalleled, one-of-a-kind book, said to\nhave been written by none other than Zeus\nhimself in a moment of enlightenment, when he\nalso happened to create the universe, and\nwhich has now, after centuries of wandering\nthe earth, found its way into our hands,\ndiscovered deep within an ancient cave,\ncovered in dust and cobwebs, and now,\nfinally, after careful examination and\nrestoration by the greatest minds of our\ntime, is ready to reveal its secrets to\nanyone daring enough to gaze upon its pages,\nwhich, it is said, have the power to absorb\nanyone who lacks sufficient strength of\nspirit and transport them to a world of\nfantastical adventures, filled with\nincredible creatures and hidden mysteries,\nand also, of course, provide the opportunity\nto inscribe one's own thoughts, ideas, and\ndiscoveries upon its blank pages, which may\nthen become a part of this great book and\nendure forever, until the very universe\nitself ceases to exist?",
+          "description": "Have you not heard of this magnificent, unparalleled, one-of-a-kind book, said to have been written by none other than Zeus himself in a moment of enlightenment, when he also happened to create the universe, and which has now, after centuries of wandering the earth, found its way into our hands, discovered deep within an ancient cave, covered in dust and cobwebs, and now, finally, after careful examination and restoration by the greatest minds of our time, is ready to reveal its secrets to anyone daring enough to gaze upon its pages, which, it is said, have the power to absorb anyone who lacks sufficient strength of spirit and transport them to a world of fantastical adventures, filled with incredible creatures and hidden mysteries, and also, of course, provide the opportunity to inscribe one's own thoughts, ideas, and discoveries upon its blank pages, which may then become a part of this great book and endure forever, until the very universe itself ceases to exist?",
           "title_color": "#E9BD63",
           "unbreakable": false
         }
@@ -7203,7 +7203,7 @@
           "id": "minecraft:cookie",
           "count": 1,
           "title": "Cookie",
-          "description": "A bit of coffee, home comfort, and one\nmore cookie – what could be better?",
+          "description": "A bit of coffee, home comfort, and one more cookie – what could be better?",
           "title_color": "#9C5800",
           "unbreakable": false
         }
@@ -7337,7 +7337,7 @@
           "id": "minecraft:potato",
           "count": 1,
           "title": "Poisonous Potato",
-          "description": "Not all potatoes are edible, even if\nthey look perfectly fine",
+          "description": "Not all potatoes are edible, even if they look perfectly fine",
           "title_color": "#4F2502",
           "unbreakable": false
         }
@@ -7511,7 +7511,7 @@
           "id": "minecraft:brush",
           "count": 1,
           "title": "Brush",
-          "description": "Use it to polish your copper treasures –\ndarn miner",
+          "description": "Use it to polish your copper treasures – darn miner",
           "title_color": "#FFD1A9",
           "unbreakable": false
         }
@@ -7821,7 +7821,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Space Helmet",
-          "description": "Protects the head. Says nothing about the\nknees",
+          "description": "Protects the head. Says nothing about the knees",
           "title_color": "#EEF8FF",
           "unbreakable": false,
           "player_head_data": {
@@ -8119,7 +8119,7 @@
           "id": "minecraft:cobbled_deepslate",
           "count": 1,
           "title": "The Final Slate",
-          "description": "Finally, the bedrock can see the sky and\ncatch some fresh air",
+          "description": "Finally, the bedrock can see the sky and catch some fresh air",
           "title_color": "#BBBB00",
           "unbreakable": false
         }
@@ -8178,7 +8178,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "The Shattered Bedrock",
-          "description": "There are rules that govern this reality. You\nsimply broke them...",
+          "description": "There are rules that govern this reality. You simply broke them...",
           "title_color": "#484848",
           "unbreakable": false,
           "player_head_data": {
@@ -8416,7 +8416,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Ravager Plushie",
-          "description": "You've grown accustomed to it, and now it's\nyour personal toy for tormenting",
+          "description": "You've grown accustomed to it, and now it's your personal toy for tormenting",
           "title_color": "#7F8399",
           "unbreakable": false,
           "player_head_data": {
@@ -8660,7 +8660,7 @@
           "id": "minecraft:diorite_stairs",
           "count": 1,
           "title": "Arachnid's Throne",
-          "description": "Hope you're not afraid of\neight-legged roommates!",
+          "description": "Hope you're not afraid of eight-legged roommates!",
           "title_color": "#D9CACF",
           "unbreakable": false
         }
@@ -8964,7 +8964,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Blaze Powder In A Bottle",
-          "description": "Optimized to render three fiery deaths in a\nsingle frame",
+          "description": "Optimized to render three fiery deaths in a single frame",
           "title_color": "#FFD232",
           "unbreakable": false,
           "player_head_data": {
@@ -9632,7 +9632,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Lava Cauldron",
-          "description": "An enchanting centerpiece for\nadventurous souls",
+          "description": "An enchanting centerpiece for adventurous souls",
           "title_color": "#FF423A",
           "unbreakable": false,
           "player_head_data": {
@@ -9686,7 +9686,7 @@
           "id": "minecraft:lingering_potion",
           "count": 1,
           "title": "Bogged Potion",
-          "description": "Use it when the swamp dries up to create a\nnew one",
+          "description": "Use it when the swamp dries up to create a new one",
           "title_color": "#0C8E04",
           "unbreakable": false
         }
@@ -9720,7 +9720,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Trick Or Treat Basket",
-          "description": "Trick: moving a silverfish to the Nether.\nTreat: this basket.",
+          "description": "Trick: moving a silverfish to the Nether. Treat: this basket.",
           "title_color": "#7B868D",
           "unbreakable": false,
           "player_head_data": {
@@ -9924,7 +9924,7 @@
           "id": "minecraft:brewing_stand",
           "count": 1,
           "title": "Brewing Factory",
-          "description": "Mass-producing bad decisions and deadly\ncocktails",
+          "description": "Mass-producing bad decisions and deadly cocktails",
           "title_color": "#E095FF",
           "unbreakable": false
         }
@@ -9957,7 +9957,7 @@
           "id": "minecraft:potion",
           "count": 1,
           "title": "Elixir of Life",
-          "description": "Rids the drinker of aging, disease and\ninjury. Totally doesn't contain a lethal dose\nof mercury",
+          "description": "Rids the drinker of aging, disease and injury. Totally doesn't contain a lethal dose of mercury",
           "title_color": "#381A60",
           "unbreakable": false
         }
@@ -10466,7 +10466,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Another Piston",
-          "description": "The creator of these advancements has\ncrafted 370,000 Pistons, and he needs double\nthat too",
+          "description": "The creator of these advancements has crafted 370,000 Pistons, and he needs double that too",
           "title_color": "#87DE61",
           "unbreakable": false,
           "player_head_data": {
@@ -10515,7 +10515,7 @@
           "id": "minecraft:enchanting_table",
           "count": 1,
           "title": "A Good Table",
-          "description": "Turned the Enchanting Table into your\npersonal desk",
+          "description": "Turned the Enchanting Table into your personal desk",
           "title_color": "#673A93",
           "unbreakable": false
         }
@@ -10631,7 +10631,7 @@
           "id": "minecraft:golden_pickaxe",
           "count": 1,
           "title": "Golden Infused Pickaxe",
-          "description": "The master who created it put all his\nefforts into efficiency",
+          "description": "The master who created it put all his efforts into efficiency",
           "title_color": "#F6FFBC",
           "enchantments": {
             "efficiency": 6
@@ -10841,7 +10841,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Mr. Sheep",
-          "description": "A miniature arc, acknowledging your\nanimal breeding prowess",
+          "description": "A miniature arc, acknowledging your animal breeding prowess",
           "title_color": "#FFBBCF",
           "unbreakable": false,
           "player_head_data": {
@@ -11050,7 +11050,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Golden Hourglass",
-          "description": "You spent quite a long time in the\npsychiatric hospital",
+          "description": "You spent quite a long time in the psychiatric hospital",
           "title_color": "#FFFFEA",
           "unbreakable": false,
           "player_head_data": {
@@ -11092,7 +11092,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Christmas Chest",
-          "description": "Santa's worst nightmare: a kid who opens\n25,000 presents in one sitting",
+          "description": "Santa's worst nightmare: a kid who opens 25,000 presents in one sitting",
           "title_color": "#FF8E27",
           "unbreakable": false,
           "player_head_data": {
@@ -11130,7 +11130,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Strider",
-          "description": "Your personal lava-walker and\nspontaneous thrill ride",
+          "description": "Your personal lava-walker and spontaneous thrill ride",
           "title_color": "#E5535C",
           "unbreakable": false,
           "player_head_data": {
@@ -11174,7 +11174,7 @@
           "id": "minecraft:lectern",
           "count": 1,
           "title": "Executive Desk",
-          "description": "You are clearly driving the economy forward\nby creating so many jobs. But what are the\nconditions like for these workers...?",
+          "description": "You are clearly driving the economy forward by creating so many jobs. But what are the conditions like for these workers...?",
           "title_color": "#FFCD98",
           "unbreakable": false
         }
@@ -11314,7 +11314,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Horse Pet",
-          "description": "Have you heard about this horse? They say it\nexceeded the speed of light!",
+          "description": "Have you heard about this horse? They say it exceeded the speed of light!",
           "title_color": "#FFB09C",
           "unbreakable": false,
           "player_head_data": {
@@ -11352,7 +11352,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Gold Chest",
-          "description": "For every thousand crafts, a new unorganized\nchest is born",
+          "description": "For every thousand crafts, a new unorganized chest is born",
           "title_color": "#FFF665",
           "unbreakable": false,
           "player_head_data": {
@@ -11442,7 +11442,7 @@
           "id": "minecraft:chest",
           "count": 1,
           "title": "Treasure Trove",
-          "description": "A miniature chest trophy that's\nsurprisingly empty",
+          "description": "A miniature chest trophy that's surprisingly empty",
           "title_color": "#FFC975",
           "unbreakable": false
         }
@@ -11659,7 +11659,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Private Pool",
-          "description": "You treated the entire global ocean like your\npersonal lap pool",
+          "description": "You treated the entire global ocean like your personal lap pool",
           "title_color": "#A2D5FF",
           "unbreakable": false,
           "player_head_data": {
@@ -11693,7 +11693,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Big Firework Star",
-          "description": "Craft a big firework rocket.\nYou deserve it",
+          "description": "Craft a big firework rocket. You deserve it",
           "title_color": "#78FFC0",
           "unbreakable": false,
           "player_head_data": {
@@ -11845,7 +11845,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "PigTrain",
-          "description": "You have a specific taste in\ntransportation",
+          "description": "You have a specific taste in transportation",
           "title_color": "#FFA3AC",
           "unbreakable": false,
           "player_head_data": {
@@ -11992,7 +11992,7 @@
           "id": "minecraft:player_head",
           "count": 1,
           "title": "Infinite Shulker Box",
-          "description": "One hundred thousand openings later, the\nright mouse button finally gave up",
+          "description": "One hundred thousand openings later, the right mouse button finally gave up",
           "title_color": "#FFBAE3",
           "unbreakable": false,
           "player_head_data": {
@@ -12041,7 +12041,7 @@
           "id": "minecraft:pink_shulker_box",
           "count": 1,
           "title": "FreeBox",
-          "description": "The Freebox is an ADSL-VDSL-FTTH modem\nand a set-top box that the French\nInternet service provider named Free\n(part of the Iliad group) provides to\nits DSL-FTTH subscribers",
+          "description": "The Freebox is an ADSL-VDSL-FTTH modem and a set-top box that the French Internet service provider named Free (part of the Iliad group) provides to its DSL-FTTH subscribers",
           "title_color": "#FF8DC9",
           "unbreakable": false
         }
@@ -12378,7 +12378,7 @@
           "id": "minecraft:birch_boat",
           "count": 1,
           "title": "Lost Ancient Technology",
-          "description": "You ignored the simplest and most reliable\nwatercraft just to float around on a... shell",
+          "description": "You ignored the simplest and most reliable watercraft just to float around on a... shell",
           "title_color": "#45C8FF",
           "unbreakable": true
         }
@@ -12485,7 +12485,7 @@
           "id": "minecraft:chainmail_boots",
           "count": 1,
           "title": "Running Shoes",
-          "description": "This is only 1/40 of the perimeter of\nour planet",
+          "description": "This is only 1/40 of the perimeter of our planet",
           "title_color": "#F4FFA7",
           "unbreakable": false
         }
@@ -12693,7 +12693,7 @@
           "id": "minecraft:firework_rocket",
           "count": 1,
           "title": "Big Firework",
-          "description": "Experience a dazzling symphony of lights\nand colors, igniting joyous celebrations!",
+          "description": "Experience a dazzling symphony of lights and colors, igniting joyous celebrations!",
           "title_color": "#D9BAFF",
           "unbreakable": false
         }
@@ -12743,7 +12743,7 @@
           "id": "minecraft:shield",
           "count": 1,
           "title": "Tree Shield",
-          "description": "You spent 3 stacks of wood on this\nshield",
+          "description": "You spent 3 stacks of wood on this shield",
           "title_color": "#67FF6D",
           "unbreakable": false
         }
@@ -12809,7 +12809,7 @@
           "id": "minecraft:shield",
           "count": 1,
           "title": "Unbreakable Barrier",
-          "description": "You didn't just block the damage;\nyou mocked it",
+          "description": "You didn't just block the damage; you mocked it",
           "title_color": "#BF7960",
           "unbreakable": true
         }
