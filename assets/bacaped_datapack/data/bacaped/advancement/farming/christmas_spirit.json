@@ -60,10 +60,7 @@
             ]
           },
           {
-            "items": [
-              "minecraft:honey_bottle",
-              "minecraft:potion"
-            ]
+            "items": "minecraft:honey_bottle"
           }
         ]
       }
