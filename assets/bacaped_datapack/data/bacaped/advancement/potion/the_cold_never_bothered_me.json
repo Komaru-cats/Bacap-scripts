@@ -32,6 +32,9 @@
                   "head": {
                     "items": "minecraft:leather_helmet"
                   }
+                },
+                "minecraft:effects": {
+                  "minecraft:freezing": {}
                 }
               }
             },
@@ -43,6 +46,9 @@
                   "chest": {
                     "items": "minecraft:leather_chestplate"
                   }
+                },
+                "minecraft:effects": {
+                  "minecraft:freezing": {}
                 }
               }
             },
@@ -54,6 +60,9 @@
                   "legs": {
                     "items": "minecraft:leather_leggings"
                   }
+                },
+                "minecraft:effects": {
+                  "minecraft:freezing": {}
                 }
               }
             },
@@ -65,6 +74,9 @@
                   "feet": {
                     "items": "minecraft:leather_boots"
                   }
+                },
+                "minecraft:effects": {
+                  "minecraft:freezing": {}
                 }
               }
             }
