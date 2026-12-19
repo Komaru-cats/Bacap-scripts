@@ -205,21 +205,21 @@ datapacks:
     # scoreboard players operation @s <scoreboard> <operation> <tier> <source_scoreboard>
     custom_points:
 
-        # Points assignment based on advancement tiers
-        # Corresponds to: $scoreboard players operation @s bac_advancements_points += $(tier) bac_points
-        - id: "ed_points"
-          # Target objective updated on player
-          scoreboard: "bacaped_advancements_points"
-          # Source objective holding points per tier dummy player (defaults to "bac_points")
-          source_scoreboard: "bac_points"
-          # Operation applied to the scoreboard (defaults to "+=")
-          operation: "+="
-          # Relative file path inside data/<reward_namespace>/function/
-          file_path: "update_bacaped_points.mcfunction"
-          filter:
-            # Automatically targets 'bacaped' advancements because 'datapacks' is omitted
-            exclude_root: true
-            hidden: all
+      # Points assignment based on advancement tiers
+      # Corresponds to: $scoreboard players operation @s bac_advancements_points += $(tier) bac_points
+      - id: "ed_points"
+        # Target objective updated on player
+        scoreboard: "bacaped_advancements_points"
+        # Source objective holding points per tier dummy player (defaults to "bac_points")
+        source_scoreboard: "bac_points"
+        # Operation applied to the scoreboard (defaults to "+=")
+        operation: "+="
+        # Relative file path inside data/<reward_namespace>/function/
+        file_path: "update_bacaped_points.mcfunction"
+        filter:
+          # Automatically targets 'bacaped' advancements because 'datapacks' is omitted
+          exclude_root: true
+          hidden: all
 
     # Checklists
     # Defines interactive checklist systems (/trigger callbacks and advancement validation functions)
